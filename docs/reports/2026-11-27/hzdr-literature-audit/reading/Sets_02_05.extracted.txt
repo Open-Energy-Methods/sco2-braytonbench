@@ -1,0 +1,467 @@
+Source: HZDR_Full_Resolution_Reading_Sets_02_05.pdf
+Representation: extracted report text, not original PDF; figures/layout not preserved.
+Status: historical audit, not new independent verification.
+
+<PARSED TEXT FOR PAGE: 1 / 8>
+ Full-resolution scientific reading: continuation
+ (sets 02–05)
+ HZDR sCO₂ waste-heat recovery literature | 27 November 2026
+
+ Abstract
+ Seven complete publications and 122 individually rendered pages were examined in this
+ continuation. Cumulative attested reading is 183/1166 canonical pages and 12/57 distinct relevant
+ publications. The original archive contains 1,189 pages; 23 are excluded or duplicated. The scope is
+ visual and scientific reading plus selected analytical checks; full solver reproduction remains
+ separate.
+
+ 1. Findings and research implications
+ 1.1 Conservation equations. In Ma (2024), Eqs. 2–3 (p. 5) print enthalpy accumulation with no
+ pressure-storage term and the cold-stream heat term has the wrong sign relative to Eqs. 4 and 6.
+ Olumayegun (2019), p. 5, also uses enthalpy storage without an explicit pressure derivative. Qin
+ (2023), p. 9, uses M dh/dt with mass accumulation in the same model; its tank balance p. 13 correctly
+ uses d(Mh)/dt and V dp/dt. For a rigid volume, ignoring kinetic and potential energy, d(Mu)/dt =
+ sum(m_in h_in) - sum(m_out h_out) + Q - W. As Mu = Mh - pV, the enthalpy formulation requires + V
+ dp/dt on the right of d(Mh)/dt. With M dh/dt on the left, a further -h dM/dt is required on the right.
+ Printed equations may be approximations or transcription errors; software implementation is not
+ disclosed. Ma and Olumayegun are not independent evidence for these assumptions.
+
+ 1.2 Experiment vs model. Bae uses measured compressor efficiencies with an electrical-power
+ denominator, while GAMMA uses enthalpy rise. Park has a conflicting generation-test speed and
+ fitted component loss coefficients. Qin excludes its main startup trace from validation because
+ venting and two-phase states are not accurately represented. These papers still offer valuable
+ experimental observations.
+
+ 1.3 Control evidence. Marchionni demonstrates negative output under fixed TIT when heat
+ availability falls; idealized inventory regulator limits applicability. Albright specifies 0.72 MW/min
+ actual commanded ramp and compares several simulated controllers, but data are unavailable. Ma
+ reports settling improvements whose arithmetic agrees, although transient performance cannot be
+ independently reproduced from the article alone.
+
+ 2. Page-by-page observations
+ B2-07 — Bae 2016 | 11 pages
+ DOI: 10.1016/j.applthermaleng.2016.01.075 | source: 587a4e6a-903c-426b-b07c-f6950c1436c0.pdf
+ p. 1 | Abstract and introduction: SCO2PE compressor loop is the experimental basis for a cooling reduction test;
+ not a complete power-generating Brayton plant.
+ p. 2 | Fig. 1; Table 1: 26 kW canned motor compressor, spiral exchanger, 1.76 t water tank; globe expansion
+ valve; RTD ±0.2 C, pressure ±0.025%, CO2 flow ±0.16%. Percentage basis not specified in table.
+ p. 3 | Figs. 2–3: Facility P&I and property curves; cooling water flow 0.25 to 0.17 kg/s (32% reduction); measured
+ P–T and T–s state trajectories provide basis.
+ p. 4 | Figs. 4–5; Eqs. 1–7: Three measured locations stay above critical pressure during chosen transient.
+ GAMMA conservation equations and semi-implicit staggered scheme are described; not a complete input deck.
+ p. 5 | Figs. 6–8: GAMMA directly linked to NIST REFPROP after older property approach failed; near-flat updated
+ density and enthalpy curves versus erratic older code are software comparison, not independent EOS
+ measurement.
+ p. 6 | Fig. 9; Tables 2–3; Fig. 10: Measured compressor efficiency map supplied as input. At test cases 1/2 model
+ discharge temperature overshoots 3.9/0.7 K; pressure and efficiency reported identical. Map agreement is not an
+ independent efficiency prediction.
+ p. 7 | Figs. 11–13; Eqs. 8–9; Table 4: Experimental efficiency denominator electrical power, GAMMA
+ denominator fluid enthalpy rise; motor/mechanical/thermal losses can bias transfer. Spiral HX simplified to 20
+
+
+HZDR | Individual reading sets 02–05                                                                                  1
+<PARSED TEXT FOR PAGE: 2 / 8>
+ axial nodes per side. Table 4 inputs disclosed.
+ p. 8 | Figs. 14–17: Steady component cooler comparisons within 0.3 K and 0.05 MPa according to authors.
+ Whole-loop model uses measured cooling-side inlet boundary conditions, not an independently predicted
+ secondary loop.
+ p. 9 | Table 5; Figs. 18–21: Cooling reduction at 50 s; CO2 flow near 1.58 kg/s; measured compressor outlet and
+ water outlet temperature offsets persist. Table 5 rounded states previously gave negative enthalpy change in
+ CoolProp; uncertainty and nonadiabatic losses unresolved.
+ p. 10 | Conclusion and nomenclature: Authors acknowledge convergence failures near two-phase dome, which
+ code cannot simulate correctly, initial-state sensitivity and remaining compressor outlet error. No general
+ two-phase validation.
+ p. 11 | References: Relevant dependencies: compressor uncertainty study [17], precooler work [22], REFPROP
+ 9.1 [23]. No additional data on this page.
+
+ B2-08 — Park 2018 | 14 pages
+ DOI: 10.1016/j.energy.2017.12.092 | source: 3300f9d3-3432-43c8-8d17-6e29ae8723db.pdf
+ p. 1 | Abstract and introduction: SCIEL compressor/component tests and whole-loop comparisons underpin
+ MARS simulations. Later 50% power reduction and load following/heat-sink scenarios are simulated, not all
+ experimentally validated.
+ p. 2 | Eqs. 1–3; facility review: MARS two-field nonequilibrium conservation framework with CO2 property tables
+ generated from REFPROP. Intended final recompression system differs from simple phase-two test loop.
+ p. 3 | Table 1; Fig. 1: Target design parameters 20/7.78 MPa, 500 C TIT and recuperator effectiveness 85%;
+ actual second-phase schematic has no recuperator. Distinguish design target from tested loop.
+ p. 4 | Tables 2–3; Fig. 2: Twin impeller compressor nominal 70,000 rpm; actual tests 15–30 krpm described.
+ Reported electrical generation 1.1–1.3 kW; independent motor and turbine shaft. Homologous map extrapolated
+ outside experimental range.
+ p. 5 | Fig. 3; modelling section: Secondary water and oil loops omitted; heat flux boundary conditions substituted.
+ Loss coefficients fitted to pressure-drop data. Text assigns 35,000 rpm compressor test and 24,500 rpm
+ generation simulation, turbine 13,000 rpm.
+ p. 6 | Figs. 4–5; Table 4: Pressure BCs prescribed at open-loop endpoints; 1.7 and 0.7 K positive
+ discharge-temperature biases. Pressure match conditional on boundary conditions and map; split flows are half
+ total.
+ p. 7 | Figs. 6–7; sections 5.2, 6.1: Precooler discretized with five axial nodes. Valve step uses second compressor
+ inlet case (7.85 MPa, 40.7 C). Measured generation test at 24,500 rpm compressor, 13,000 rpm turbine; 1.1–1.35
+ kW.
+ p. 8 | Tables 5–7; Fig. 8: Precooler outlet temperatures match 0 and -0.1 K; outlet pressures match to reported
+ digits. Measured bypass valve schedule 90% to 60%, turbine isolated; table 6 outlet biases 0.7 and 0.5 K.
+ p. 9 | Figs. 9–11: Measured branch mass flow tracks stepwise valve closure; model compressor outlet
+ pressure/temperature diverge at lower openings. Fig. 11 shows actual generation fluctuations, not simulated
+ control response.
+ p. 10 | Table 8; Figs. 12–13: 1.193 kW simulated versus 1.2 kW representative measured (1.1–1.35 range); Table
+ 8 lists compressor speed 35,000 rpm, conflicting with pp. 5 and 7 generation speed 24,500 rpm. Bypass
+ scenarios are simulation.
+ p. 11 | Figs. 14–16: Simulation drops power from ~1.193 to ~0.6 kW via bypass; 40% heat-input reduction yields
+ roughly 10% power swing. Heat-sink cases omit protection action; not measured control tests.
+ p. 12 | Figs. 17–20; Eqs. 4–6: Cooling reduction increases pressure/temperature; transient mass flow initially
+ spikes then declines. Eq. 5 V=sqrt(deltaP/rho) is dimensionally consistent but not a universal friction law;
+ geometry/loss coefficient omitted. Use remaining-cooling fractions as plotted.
+ p. 13 | Conclusions and references: Authors recommend additional compressor data; warns bypass may require
+ higher pressure to stay in permitted phase regime. Their warning is specific to facility, not proof that all
+ subcritical compression is impossible.
+ p. 14 | References and nomenclature: Trace MARS manuals [20,27], SCIEL compressor model [28], prior
+ measured generation [18]. Full MARS deck and raw experimental signals not included.
+
+ B2-10 — Marchionni 2021 | 16 pages
+ DOI: 10.1016/j.applthermaleng.2020.116214 | source: 555790b8-fca6-410e-92c2-4ec8fe9b1dcc.pdf
+ p. 1 | Abstract and introduction: 50 kWe Brunel facility component-calibrated 1-D model; simulated source
+ variation and inventory control, not measured full-loop dynamic validation. 20–60 kg inventory range.
+
+
+HZDR | Individual reading sets 02–05                                                                                   2
+<PARSED TEXT FOR PAGE: 3 / 8>
+ p. 2 | Nomenclature; Fig. 1: Facility photograph and schematic establish single-shaft CGT, receiver, primary
+ heater, recuperator, cooler and two bypass valves. Nomenclature calls nu dynamic viscosity although m2/s is
+ kinematic viscosity; Eq. 7 uses kinematic units.
+ p. 3 | System description: Brunel facility under commissioning; microtube flue-gas heater, PCHE recuperator,
+ PHE cooler, 500 kW dry cooler. Heat-up to supercritical conditions not simulated. Industrial-scale applicability is
+ an extrapolation.
+ p. 4 | Fig. 2; Table 1; Fig. 3; Eqs. 1–3: GT-SUITE staggered-grid mass, momentum, total enthalpy form; V dp/dt
+ term consistent with rigid-volume internal-energy conversion. Turbomachine maps and imposed shaft-speed
+ boundary; reference property backend REFPROP.
+ p. 5 | Figs. 4–5: Turbomachinery maps from 3-D RANS method validated against other Sandia measurements, not
+ these machines' experimental maps; compressor four reference pressures at 308.15 K; linear speed
+ extrapolation outside calibration. Heater geometry four modules.
+ p. 6 | Tables 2–4; Eqs. 4–6: Heater 388.3 kW, PCHE 630 kW and cooler 237.5 kW are component specifications,
+ not necessarily simultaneous cycle duties. PCHE hydraulic diameter 4A/P agrees 1.22 mm. Fanning factor
+ modified Colebrook valid turbulent regime Re>2100; C1 calibrated.
+ p. 7 | Tables 5–7; Eqs. 7–8: Manufacturer Nu calibration table; first heater interpolation error printed 1.3%
+ whereas 73.4 vs 73.0 gives 0.55%. Pipe losses neglected, electrical conversion not detailed, ancillary parasitics
+ excluded. Receiver 0.165 m3 almost 50% system volume. Nominal net thermal power 50 kW, eta 0.2.
+ p. 8 | Fig. 6: At fixed 40 kg inventory, 90k to 50k rpm changes TIT by 50 K; at 86k rpm, 30 to 55 kg gives 150 K
+ change, but sensitivities depend on operating point. Text calls 60 kg inventory '60 kg/s', a unit typo.
+ p. 9 | Fig. 7: Compressor inlet pressure principally inventory-driven; heat-source variation simulated. Startup
+ speed from 0 to 86,000 rpm in 900 s, plateau 1200 s, shutdown 700 s; rates given as maximum 100 and 130
+ rpm/s, not identical to average ramp rates.
+ p. 10 | Figs. 8–10: Steady maps and 2800 s heat-source ramps/plateaus. Small apparent lag specific to slow
+ disturbances and chosen component model. Some plotted compressor-inlet pressures ~72.5 bar are below
+ critical pressure; not all modeled states supercritical.
+ p. 11 | Figs. 11–12: Turbine bypass only reduces modeled TIT earlier than opening both bypasses. Shaft-speed
+ profile imposed; plot trajectory may extend outside validated machine maps. Operational guidance not hardware
+ qualification.
+ p. 12 | Figs. 13–14; Table 8: PI inventory control with anti-windup; idealized single infinite-capacity tank (55–110
+ bar), regulator and three-way valve dynamics omitted. Table 8 controlled cold inlet 55 bar/330.15 K; not
+ supercritical. Text identifies low source plateau as 623.15 K although figure and Table 8 identify 723.15 K.
+ p. 13 | Discussion and conclusions: TIT control at low waste heat drives negative ~-10 kW net output and eta
+ -0.05; optimal energy recovery requires supervisory constraint/variable setpoint. Text repeats low-source 623.15
+ K vs 723.15 K discrepancy; commercial extrapolation conditional.
+ p. 14 | Appendix A; Table A1; Fig. A1: Different design state temperatures (673.15 K turbine inlet vs 753.15 K
+ Table 7); Appendix A uses 75% water/25% glycol, simulation assumes water. Treat as separate design
+ specifications unless authors reconcile. T-Q profiles support pinch calculations.
+ p. 15 | References: Key dependencies: Brunel design [42], GT-SUITE [43], REFPROP [44], turbomachinery
+ [45,46], PCHE model [50]. Exact proprietary tables and deck not published here.
+ p. 16 | References continued: Valve data [55] and lambda tuning [56], prior cycle control [57]; no new
+ quantitative results.
+
+ B2-16 — Albright 2023 | 23 pages
+ DOI: 10.1016/j.apenergy.2023.121922 | source: 2d6ac537-3923-44ce-863d-04839bf6ea41.pdf
+ p. 1 | Abstract and introduction: 10 MWe STEP-like Aspen dynamic model, not full plant measurements. IGV and
+ cooler bypass studied for faster load ramps and oscillation mitigation.
+ p. 2 | Literature review: Oscillation periods around 60–80 s in cited studies approximate loop circulation time.
+ Earlier 0-D cooler did not show oscillations; model fidelity can change conclusions.
+ p. 3 | Fig. 1: RCBC architecture and cooler bypass plus split-range water-side valves. Fuel-fired external heater
+ model, not free industrial waste heat source. Inventory tank connected to high and low pressure sides.
+ p. 4 | Table 1; model assumptions: 10 MWe, 23.5 MWt, 42.7% reported; 16.0 minus 2.67 minus 2.86 = 10.47
+ MW, not 10.0. This may reflect unreported losses/net basis; 10/23.5 = 42.55%. 70% of 104 kg/s = 72.8 vs cooler
+ flow 71.5, clarify streams. Preliminary vendor maps and fan-law corrections, not validated full plant.
+ p. 5 | Eq. 1; Fig. 2: Manual PID tuning (not optimal), cascaded pressure controller for inventory and gain
+ scheduled COT/water flow. Main load defined as turbine minus compressors; additional loss basis in Table 1
+ unresolved. Primary heat exchanger geometry/size not disclosed.
+
+
+HZDR | Individual reading sets 02–05                                                                                    3
+<PARSED TEXT FOR PAGE: 4 / 8>
+ p. 6 | Figs. 3–4: Water-side split-range controller, IGV trim responds to cooler outlet temperature with strong
+ derivative action; can mitigate oscillations but not remove all coupling.
+ p. 7 | Fig. 5; Sec. 4.1: CO2 cooler bypass mixes warm and cold flow; separate MCIT and cooler outlet setpoints
+ permit decoupling. Minimum normal load of 4 MWe is based on bypass compressor surge margin in model.
+ Open-loop 2% inventory decrease and 20% water-flow increase.
+ p. 8 | Figs. 6–7: Inventory impulse lowers total cycle flow, causes decaying MCIT/net load oscillations largely in
+ phase opposition; plotted response is simulated, not an identified experimental transfer function.
+ p. 9 | Figs. 8–9: Cooling water step increases from about 261 to 314 kg/s; net load initially rises as compressor
+ work falls, then declines toward new steady value. Text calls 5%/min ramp 0.48 MW/min (4.8% of 10 MW).
+ p. 10 | Figs. 10–11: Aggressive base tuning drives 60 s oscillations; text calls 7.5%/min ramp 0.72 MW/min (7.2%
+ of 10 MW); both are approximate labels.
+ p. 11 | Figs. 12–13; Table 2: Detuning reduces oscillations at expense of tracking. MWC gain 0.75 to 0.4, COT
+ gain 2.75 to 2; integral times unchanged. Ramp and settling duration different metrics.
+ p. 12 | Fig. 14; Sec. 4.3: IGV mitigates oscillations and reduces offset; near end of ramp-up a reset is needed for
+ suboptimal vane setting. Settling defined as reaching within 2% of final setpoint after ramp.
+ p. 13 | Fig. 15; Tables 3–4: IGV settling 4.38 vs base 15.4 min, offsets 0.31 vs 0.61 MW. Plot labels IGV position
+ difference rad despite magnitude ~10; if literal ~573 degrees, physical actuator units need clarification. MWC
+ gain 1.5 vs base 0.75 and integral time 1.5 vs 2.
+ p. 14 | Figs. 16–17: Derivative tuning sensitivity; larger derivative reduces some oscillatory behavior but can
+ worsen final tracking. Select COT 34 C versus MCIT 35 C to provide bypass authority.
+ p. 15 | Tables 5–6; Figs. 18–19: Table 6 final column repeats IGV-RD after BYP-RU; context indicates likely
+ IGV-RU. Bypass ramp-down settling 5.33 vs IGV 4.38 min, ramp-up 3.27 vs likely IGV 4.93 min. Bypass saturation
+ visible near ramp-up.
+ p. 16 | Figs. 20–21: Lowering COT setpoint to 34 C removes substantial temperature spikes associated with valve
+ closing at 35 C. Similar load curves can conceal different thermal excursions.
+ p. 17 | Fig. 22; Table 7: Derivative effect small for bypass. White Gaussian noise levels ±0.15, ±0.3, ±0.7 C;
+ definition of ± level not specified. Bypass high-noise convergence failure means noise levels unequal between
+ strategies. Filtered rather than raw MCIT shown.
+ p. 18 | Figs. 23–24: Bypass load tracking little affected by tested low/medium noise, but medium-noise MCIT dips
+ near 33.3 C; do not infer safety from net-load agreement alone.
+ p. 19 | Figs. 25–26; conclusion: IGV medium noise increases oscillations, high noise appears damped through
+ filtering; result not evidence that more noise improves physical stability. Both control methods simulated.
+ p. 20 | Conclusion; data availability: Bypass efficiency penalty about 0.3 percentage points at minimum load.
+ Authors cannot share data, so full Aspen model and raw traces cannot be independently reproduced from article.
+ p. 21 | Appendix A: Four comparative load responses confirm base oscillation, detuned lag, IGV reset and smooth
+ bypass response; comparative plot not additional independent evidence.
+ p. 22 | Appendix B; references: Four MCIT plots summarize same cases; IGV angle unit ambiguity repeated.
+ Links to Liese 2020 and PCHE model [17].
+ p. 23 | References continued: Dependencies include REFPROP [26], real-gas compressor scaling [28,29], Aspen
+ Custom Modeler [30]; no further measurements.
+
+ B2-18 — Olumayegun and Wang 2019 | 14 pages
+ DOI: 10.1016/j.fuel.2019.03.078 | source: 853a9b0b-ecb7-446b-b91e-a4d5a33125a5.pdf
+ p. 1 | Abstract; graphical abstract: 5 MW cement waste-heat system is a proposed single-recuperator
+ recompression model, not an operating plant.
+ p. 2 | Nomenclature; Fig. 1: U is described as impeller tip speed but labelled rad/s; N is revolutions/s.
+ Supercritical versus transcritical paths distinguished.
+ p. 3 | Literature; cycle selection: Claims regarding absence of pinch limitations require qualification:
+ single-phase heat transfer can still have an internal pinch.
+ p. 4 | Figs. 2–3; topology: Flow splits after recuperator hot side; recompressor joins main stream at mixer.
+ REFPROP 9.1 and Simulink used.
+ p. 5 | Fig. 4; Eqs. 1–9: Fixed-volume enthalpy accumulation equations 2–3 appear to omit V dp/dt when expressed
+ as V d(rho h)/dt. Eq. 9 uses pressure ratio rather than pressure rise in scaling; dimensional convention requires
+ clarification.
+
+
+
+
+HZDR | Individual reading sets 02–05                                                                                   4
+<PARSED TEXT FOR PAGE: 5 / 8>
+ p. 6 | Table 1; Fig. 5; Eq. 18: Steady comparison is against literature model; transient comparison is with a
+ transcritical loop. Turbine enthalpy efficiency has conventional sign.
+ p. 7 | Tables 2–4; Fig. 6; Eq. 20: Recompressor enthalpy/power and mixing mismatch confirmed. Shaft balance
+ uses J N dN/dt although N is rev/s in nomenclature; physical inertia requires angular speed rad/s or factor 4 pi
+ squared.
+ p. 8 | Fig. 8; Eqs. 22–24: Distributed temperature profiles and quasi-steady valve pressure-drop law; no
+ critical-flow criterion in valve expression. First-order actuator and PID.
+ p. 9 | Fig. 9; validation discussion: Open-loop source disturbance produces extreme pressure excursion, making
+ enthalpy-storage pressure term consequential. Transcritical comparison substitutes valve/pump; component
+ inputs assumed. Fig. 9(c) caption describes inlet but plot labels outlet.
+ p. 10 | Fig. 10; design assumptions: Controlled flow reduction at fixed source temperature; main compressor
+ inlet near 32 C; turbine inlet allowed to fall. Connecting duct losses neglected.
+ p. 11 | Fig. 11; Sec. 5.1.2: Bypass TIT control for source flow 100 to 70 kg/s drives net output almost to zero.
+ Claim of no HRHX pinch because no phase change is too broad; PCHE size and wall mass affect dynamics.
+ p. 12 | Fig. 12; Secs. 5.3–5.4: Cooling-water and throttle control hold main compressor inlet at 32 C and 79 bar.
+ Maintaining fixed TIT by bypass restricts usable flow range; temperature fluctuation simulation reduces net
+ output.
+ p. 13 | Sec. 6; references: Authors report net-power loss 2.8 MW with regulation versus 4.8 MW open loop for
+ source temperature disturbance. Their preferred constant flow conclusion is conditional on this simulated
+ architecture and controls.
+ p. 14 | References 34–44: References include Park SCIEL, Carstens and Gong map methodology; no additional
+ numerical results or model input deck.
+
+ B1R-05 — Ma 2024 | 20 pages
+ DOI: 10.3390/en17061343 | source: energies-17-01343.pdf
+ p. 1 | Abstract; introduction: Nominal 5 MW system; comparison of simulated PI and ADRC, not plant tests. CC
+ BY.
+ p. 2 | Prior work; reference 6: Explicitly describes Olumayegun and Wang cement WHR work; hybrid ORC
+ references contextual.
+ p. 3 | Literature; GT-WHR: Reviews combined, partial heating and cascaded concepts; not an experimental data
+ set.
+ p. 4 | Model objective; Sec. 2: MATLAB/Simulink 2020a model; gas-turbine dynamics not coupled in this study.
+ p. 5 | Fig. 1; Eqs. 1–5: Single regenerator topology. Eqs. 2–3 omit pressure storage V dp/dt in enthalpy
+ formulation; cold equation subtracts Qwc despite wall losing Qwc to cold stream. Sign contradicts Eq. 4 and Eq.
+ 6.
+ p. 6 | Eqs. 6–10; Table 1: Qwc=kAc(Tw-Tc) positive toward cold fluid. Darcy friction definition; Table 1 is
+ geometry rather than promised correlation table. Segment density constant in space; temporal variation needs
+ clear definition.
+ p. 7 | Eqs. 11–14: Nu and f correlations; compressor isentropic enthalpy sign conventional. Maps borrowed from
+ ref. 35. Nomenclature viscosity inconsistency checked on p.19.
+ p. 8 | Eq. 15; Tables 2–4: Printed turbine expression increases enthalpy for usual isentropic outlet; turbine cubic
+ evaluated at 80.4 kg/s does not match Table 4 pressure ratio. RC polynomial typography ambiguous. Literature
+ validation below 3% is comparison not independent test. Same mass flow split as Olumayegun.
+ p. 9 | Figs. 2–3: Open-loop +10 K exhaust disturbance. TIT transient starts near 636.7 K, not Table 4 632.72 K.
+ Net output plot ~5420 to 5580 kW; these are simulations.
+ p. 10 | Figs. 4–5: Prose 5.42 to 5.58 kW contradicts Fig. 3 thousands of kW and 5 MW scale. Fig. 5 net plot
+ similarly appears labelled kW on MW-valued axis. Source flow step 100 to 80 kg/s.
+ p. 11 | Eqs. 16–17; control design: Three loops: gas bypass for TIT, CO2 heater/turbine bypass for load and
+ cooling water for MIT. PI has two gains, despite text saying three. SIMC uses identified FOPDT transfer function.
+ p. 12 | Fig. 6; Sec. 5.1: First-order LADRC block diagram and specified gains; 103 vs 46 s settling time yields
+ 55.34% decrease. No complete transfer functions, observer implementation or controller saturation data
+ supplied.
+ p. 13 | Figs. 7–9: Load step 5 to 4.5 MW. Closed-loop PI/ADRC both settle; open-loop remains offset. MIT about
+ 305 K; water flow around 97 kg/s.
+ p. 14 | Figs. 10–11: Source mass-flow steps and simulated tracking. 171 vs 98.2 s yields 42.57% decrease. MIT
+ near 305 K; temperature alone does not certify all phase/pressure/surge limits.
+
+
+HZDR | Individual reading sets 02–05                                                                                   5
+<PARSED TEXT FOR PAGE: 6 / 8>
+ p. 15 | Figs. 12–13: Exhaust temperature disturbances; 118.9 vs 70.6 s gives 40.62% shorter response.
+ Cooling-water flow traces similar; not physical actuator validation.
+ p. 16 | Fig. 14; case 3: Three-controller case; Fig. 14 is TIT response, not net-power response despite wording;
+ 34.4% claim lacks both explicit times in text.
+ p. 17 | Figs. 15–16; conclusions: 5 MW simulated load and bypass traces; MIT insets show sub-millikelvin
+ variation, beyond ordinary unqualified instrument resolution; simulation comparison not measured disturbance
+ rejection.
+ p. 18 | Conclusion; data statement: Paper says data contained in article but executable Simulink deck absent.
+ Coupled dynamic gas turbine is expressly future work.
+ p. 19 | Nomenclature; references 1–14: Mu listed as kinematic viscosity in cm2/s, but Re Eq.7 requires dynamic
+ viscosity in Pa s. Olumayegun and Wang is explicitly reference 6.
+ p. 20 | References 15–39: Reference 35 gives borrowed compressor curves; ref. 36 literature comparison.
+ Bibliography no further numerical model data.
+
+ B1R-04 — Qin 2023 | 24 pages
+ DOI: 10.3390/app13063566 | source: applsci-13-03566.pdf
+ p. 1 | Abstract; introduction: Commissioning experiments reached 309 C; cold/warm startup optimization to
+ turbine pre-start is simulated, not measured rated generation. CC BY.
+ p. 2 | Prior work: Near-critical and coupled-cycle behaviour motivates transient research. Liese 2 C/min
+ constraint described as TIT here; original Liese paper specifically applies it to PHX inlet.
+ p. 3 | Prior startup/shutdown experiments: Literature reports Sandia, BMPC and Sunshot operating experiences.
+ Avoid comparing ratings with achieved net power across experiments.
+ p. 4 | Table 1; Sec. 2.1: Distinguishes experimental and simulation studies. Facility nominal simple recuperated 1
+ MWe; actual joint commissioning tests at low parameters.
+ p. 5 | Fig. 1; Tables 2–3: 18 kg/s rated, 30,000 rpm compressor, 600 C TIT, 1 MW nominal. Turbine hydraulic
+ dynamometer, motor-driven compressor. Rated component power difference 1881-562=1319 kW, not
+ necessarily net electricity; boundaries differ.
+ p. 6 | Table 4; Fig. 2: Pressure uncertainty 0.075% FS; temperature 0.15 C; mass flow entry 0.2 FS lacks percent
+ sign. Four phase trace and pressure-density path; some points close to saturation envelope.
+ p. 7 | Table 5; experimental phases: Venting counts 2,1,0,1; conclusion claiming all phases is inconsistent with
+ phase 3. Phase 1 max TIT 212 C, phase 2 309 C, phase 3 115 C.
+ p. 8 | Fig. 3; model: MATLAB/REFPROP, vendor-based component models, five listed buffer volumes including
+ tank. Phase path and thermal gradients matter; inventory not constant during venting.
+ p. 9 | Fig. 4; Eqs. 1–7: Heat-exchanger mass accumulation explicit but Eqs. 3–4 use M dh/dt rather than d(Mh)/dt
+ - V dp/dt; missing h dM/dt and pressure term under general fixed-volume balances. Wall signs consistent. Eq.7
+ heat-flow equality appropriate to steady state, not transient wall storage.
+ p. 10 | Table 6; Fig. 5: 40 HTR/LTR cells, 80 cooler cells; outlet-temperature comparisons include both
+ experiment and simulations. Hot outlet curve approaches lower 1% bound; near-steady initial/final offset.
+ Relative temperature error depends on Celsius/K basis.
+ p. 11 | Fig. 6; Table 7: Nonlinear LTR/cooler profiles justify distributed model; Olumayegun map expressions
+ reproduced, pressure-ratio normalization dimensional issue inherited.
+ p. 12 | Table 7; Eqs. 8–10: Modified Dyreby nondimensional compressor map: geometric diameter included;
+ fitted exponents differ from prior model. No assumption of universal map transfer.
+ p. 13 | Fig. 7; Eqs. 11–15: Valve flow formula simplified; buffer tank Eq.12 correctly includes V dP/dt with
+ d(Mh)/dt, contrasting HX Eqs.3–4. Authors explicitly exclude Fig.2 startup trace from validation due to
+ two-phase property handling and unknown vented inventory.
+ p. 14 | Fig. 8: Validation uses separate speed/heating tests. Heating case assumes 50 kW steps per 100 s; initial
+ and sustained mass-flow mismatch; unknown leakage and heat input, cooler temperature constrained in model.
+ p. 15 | Table 8; phase 1: Five simulated rate/speed schedules; 20,000 rpm startup ceiling 2/3 rated. Cold startup
+ rate trade-off, not measured optimized operation.
+ p. 16 | Fig. 9; phase 2: Greater speed increments offset density rise but cause local oscillations. Tank
+ temperature and compressor bypass controls studied; causality specific to model.
+ p. 17 | Fig. 10; Tables 9–10: Tank temperature dominates pressure change; density curves reflect model. No
+ dedicated storage vessel for inventory; venting cases compared in simulation.
+
+
+
+
+HZDR | Individual reading sets 02–05                                                                                  6
+<PARSED TEXT FOR PAGE: 7 / 8>
+ p. 18 | Fig. 11; phase 3: Simulated density/pressure excursions and surge margin trade off against lost CO2
+ inventory. Text cites Fig.3 as pressure-density plot, but Fig.3 is system schematic.
+ p. 19 | Fig. 12a–b; phase 4: Simulated final TIT 261 C vs stated target 250 C; first vent 749 kg; final system
+ inventory 2065 kg. No turbine synchronization or rated-power validation.
+ p. 20 | Fig. 12c–d; Table 11: Phase 5 baseline stated same as phase 1 case 3 but Table 11 uses 1000 rpm steps
+ rather than 2000 in Table 8. Warm restart begins 159 C and 13,000 rpm; only selected case reaches target
+ within speed range.
+ p. 21 | Fig. 13; conclusions: Warm-start heat regeneration changes tank inlet enthalpy and speed-control
+ authority; conclusion conditional on retained temperature gradient and simulated startup cases.
+ p. 22 | Conclusions; declarations: 60% rated mass and 67% rated speed refer to simulation; all-phase venting
+ statement contradicts Table 5. Data statement not applicable, no raw commissioning time series attached.
+ p. 23 | Nomenclature; references 1–24: Includes Liese, Marchionni, Sandia and warm-start literature; no
+ independent new test data.
+ p. 24 | References 25–40: Cites Olumayegun, Dyreby, Trinh and Wright; component modelling lineage important
+ for non-independent evidence.
+
+ 3. Reproducible numerical ledger
+ The accompanying script evaluates each formula. Results include comparisons, dimensional
+ diagnostics, approximate labels and rechecks of earlier findings. Rechecks are not new independent
+ evidence; unresolved boundaries are not proof of an error. No new CoolProp run or CFD/transient
+ rerun is claimed.
+
+ B2-07, p. 3: Cooling-flow reduction. 100*(.25-.17)/.25 = 32 %; printed/reference 32. [agreement]
+ B2-07, p. 6: Discharge-temperature bias, case 1. 42.2-38.3 = 3.9 K. [diagnostic]
+ B2-07, p. 6: Discharge-temperature bias, case 2. 46.5-45.8 = 0.7 K. [diagnostic]
+ B2-07, p. 9: Pressure ratio from rounded points. 8.6/8.29 = 1.037394 1. [diagnostic] Not an EOS work
+ reconstruction.
+ B2-08, p. 6: Discharge-temperature bias, case 1. 42.5-40.8 = 1.7 K. [diagnostic]
+ B2-08, p. 6: Discharge-temperature bias, case 2. 46.1-45.4 = 0.7 K. [diagnostic]
+ B2-08, p. 10: Simulated power difference from representative measured power. 100*(1.193/1.2-1) = -0.5833333
+ %. [diagnostic] Reference is representative of fluctuating 1.1–1.35 kW.
+ B2-08, p. 5,7,10: Generation-test speed difference. 35000-24500 = 10500 rpm; printed/reference 0.
+ [discrepancy] Text vs Table 8, same stated generation test.
+ B2-08, p. 5,7,10: Relative speed difference. 100*(35000/24500-1) = 42.85714 %. [diagnostic]
+ B2-10, p. 6: Hydraulic diameter. 4*1.57/5.14 = 1.22179 mm; printed/reference 1.22. [agreement]
+ B2-10, p. 7: First heater interpolation relative error. 100*abs(73.4-73)/73 = 0.5479452 %; printed/reference 1.3.
+ [discrepancy] Using calibrated value denominator; using predicted denominator also gives about 0.55%.
+ B2-10, p. 9: Average startup shaft speed ramp. 86000/900 = 95.55556 rpm/s. [diagnostic] Not the stated
+ maximum instantaneous rate.
+ B2-10, p. 9: Average shutdown shaft speed ramp. 86000/700 = 122.8571 rpm/s. [diagnostic]
+ B2-10, p. 9: Total simulated time. 900+1200+700 = 2800 s; printed/reference 2800. [agreement]
+ B2-10, p. 12–13: Low heat-source plateau label difference. 723.15-623.15 = 100 K; printed/reference 0.
+ [discrepancy] Figure/Table 8 versus prose.
+ B2-16, p. 4: Turbomachinery power difference. 16-2.67-2.86 = 10.47 MW; printed/reference 10. [boundary
+ unresolved] May involve electrical conversion or other loss/basis; do not identify as physical violation.
+ B2-16, p. 4: Nominal net-to-thermal efficiency. 100*10/23.5 = 42.55319 %; printed/reference 42.7.
+ [rounding/basis] Rounded design numbers.
+ B2-16, p. 9: Nominal-load ramp fraction. 100*.48/10 = 4.8 %/min; printed/reference 5. [approximate label]
+ B2-16, p. 10: Nominal-load ramp fraction. 100*.72/10 = 7.2 %/min; printed/reference 7.5. [approximate label]
+ B2-16, p. 10: Ideal commanded 4-to-10 MW ramp time. 6/.72 = 8.333333 min. [diagnostic] Excludes settling.
+ B2-16, p. 13: IGV settling time reduction. 100*(15.4-4.38)/15.4 = 71.55844 %. [recheck] Previously derived in
+ consolidated ledger, not a new independent evidence point.
+ B2-16, p. 13: IGV demand offset reduction. 100*(.61-.31)/.61 = 49.18033 %. [recheck]
+
+
+
+HZDR | Individual reading sets 02–05                                                                                 7
+<PARSED TEXT FOR PAGE: 8 / 8>
+ B2-16, p. 15: Bypass versus IGV down-ramp settling-time difference. 5.33-4.38 = 0.95 min. [diagnostic]
+ B2-18, p. 7: Mass balance across split. 53.98+26.42 = 80.4 kg/s; printed/reference 80.4. [agreement]
+ B2-18, p. 7: Recompressor enthalpy rise power. 26.42*(541.40-484.31)/1000 = 1.508318 MW; printed/reference
+ 1.99. [recheck discrepancy] Previously flagged; printed states only.
+ B2-18, p. 7: Recompressor outlet enthalpy required by mixing. (80.4*606.98-53.98*630.21)/26.42 = 559.5176
+ kJ/kg; printed/reference 541.4. [recheck discrepancy] Not a correction to the source.
+ B2-18, p. 7: Shaft speed conversion factor. (2*pi)**2 = 39.47842 1. [dimensional] For N in rev/s, J in kg m2,
+ P=4*pi**2*J*N*dN/dt.
+ B2-18, p. 13: Reduction in net-power loss. 100*(4.8-2.8)/4.8 = 41.66667 %. [diagnostic] From reported
+ simulation losses.
+ B1R-05, p. 8: Turbine pressure ratio from printed cubic. 0.005349*m**3-1.262*m**2+99.31*m-2601 = 5.728144
+ 1; printed/reference 3.0900004082829478. [recheck discrepancy] At m=80.4; compare Table 4. Polynomial
+ cancellation amplifies rounding.
+ B1R-05, p. 8: Turbine pressure ratio from tabulated pressures. 24975.33/8082.63 = 3.09 1. [diagnostic]
+ B1R-05, p. 9–10: Net power unit inconsistency. 5420/5.42 = 1000 ratio; printed/reference 1. [discrepancy] Fig.3
+ shows ~5420 kW; prose p.10 states 5.42 kW, likely MW typo.
+ B1R-05, p. 12: ADRC load-step settling reduction. 100*(103-46)/103 = 55.33981 %; printed/reference 55.
+ [agreement]
+ B1R-05, p. 14: ADRC mass-flow disturbance settling reduction. 100*(171-98.2)/171 = 42.5731 %;
+ printed/reference 42.6. [agreement]
+ B1R-05, p. 15: ADRC temperature disturbance settling reduction. 100*(118.9-70.6)/118.9 = 40.62237 %;
+ printed/reference 40.6. [agreement]
+ B1R-04, p. 5: Rated component power difference. 1881-562 = 1319 kW; printed/reference 1000. [boundary
+ unresolved] Component ratings need not be simultaneous net electrical output.
+ B1R-04, p. 7: Venting count in phase 3. 0 = 0 events; printed/reference all phases. [discrepancy] Table 5 and
+ prose agree; conclusion p.22 generalizes incorrectly.
+ B1R-04, p. 5,22: Pre-start compressor speed fraction. 100*20000/30000 = 66.66667 %; printed/reference 67.
+ [agreement]
+ B1R-04, p. 5,22: Pre-start flow implied by 60% nominal. 0.60*18 = 10.8 kg/s. [diagnostic]
+ B1R-04, p. 15,19: Final TIT versus target. 261-250 = 11 K. [diagnostic] Final reported simulated 261 C is close to
+ but not exactly target.
+ B1R-04, p. 15,20: Warm baseline versus phase 1 case 3 speed increment. 1000-2000 = -1000 rpm;
+ printed/reference 0. [discrepancy] Table 11 versus Table 8; text says same baseline.
+
+ 4. Outstanding work and exact continuation point
+ 983 canonical pages in 45 publications remain open for this individual reading protocol. The master
+ register preserves every prior observation and identifies each pending page. The next priority is Xie
+ 2024 (B1R-01), page 1, followed by Zhu 2023 and Zhang 2025; thereafter all other open canonical
+ records. Full transient/CFD reproduction is a distinct milestone and may require raw data and model
+ files. Earlier presentation and source PDFs are unchanged.
+
+
+
+
+HZDR | Individual reading sets 02–05                                                                                  8

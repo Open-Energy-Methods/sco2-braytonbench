@@ -1,0 +1,285 @@
+Source: HZDR_Critical_Literature_Review_Academic.pdf
+Representation: extracted report text, not original PDF; figures/layout not preserved.
+Status: historical audit, not new independent verification.
+
+<PARSED TEXT FOR PAGE: 1 / 6>
+         Supercritical CO2 Brayton Cycles for Industrial
+                       Waste-Heat Recovery
+                                                  Abhijith Sivaprasadan
+        Critical literature review | HZDR, Fluid Dynamics: PhD vacancy 2026/129 | 22 November 2026
+
+Abstract. Supercritical-carbon-dioxide (sCO2 ) Brayton cycles can convert industrial waste heat to useful
+power in compact, high-pressure equipment, but design-point eﬀiciency does not establish recoverable work,
+transient controllability, or economic superiority. This critical review integrates the CARBOSOLA facility
+description, turbine and pre-cooler design studies, dynamic Brayton modelling, experimental control research,
+and comparative ORC/steam techno-economics. It distinguishes sCO2 industrial bottoming cycles from tran-
+scritical CO2 electrothermal/geological storage, identifies the limits of the available evidence, and develops a
+measurement-oriented agenda for model validation, control and flexible operation. The results are a synthesis
+of supplied primary sources and the accompanying evidence audit, not new cycle simulations.
+
+
+1 Selection of evidence and terminology
+The starting point is the specific research brief, Dynamic Modeling and Experimental Analysis of Supercriti-
+cal CO2 Brayton Cycles in Waste Heat Recovery (HZDR vacancy 2026/129). The advertised work combines:
+characterization of variable industrial waste-heat profiles; a review of sCO2 control; steady and transient exper-
+iments on CARBOSOLA; a measurement-informed dynamic model; flexible operation and supervisory control;
+techno-economics; and modularity. The sources were selected for their ability to illuminate different links of
+this chain, not as a pooled quantitative performance ranking.
+The reviewed corpus comprises 18 PDF files (304 pages), an HZDR institutional CARBOSOLA description
+supplied as page text, a TPMS/Fluent research archive, and an evidence workbook. Of the PDFs, a file-
+name/content mismatch was identified and excluded from engineering evidence. A Siemens Energy slide pre-
+sentation overlaps with the Glos conference paper and must not be counted as an independent experimental
+replication. The full source register, page references and audit limitations are in the companion Source-by-Source
+Evidence Audit and Academic Evidence Atlas.
+A critical terminology distinction follows. In an industrial bottoming application, an sCO2 power block can
+recover heat from an upstream gas turbine or hot industrial process. An ORC below the sCO2 plant is a
+further cascade option, but it is not established by the HZDR vacancy or CARBOSOLA description. Separately,
+transcritical CO2 charging/discharging systems with condensation, thermal reservoirs and geological storage
+are not interchangeable with a closed, single-phase recuperated Brayton power cycle.
+Table 1. Selected direct evidence, its methodological basis and its main limitation. These studies do not share
+a common heat source, system scale, eﬀiciency definition or validation boundary.
+
+Study / type                                Evidence relevant to HZDR                   Limitation for the advertised PhD
+Glos (2021), Siemens Energy turbine         Conceptual high-pressure turbine          A 51 MW industrial turbine design, not
+design [1]                                  scaling, inlet losses, seals, leakage and measured output of the CARBOSOLA
+                                            exergy penalties                          laboratory facility
+Unger et al. (2021), coupled cycle and      Waste-source matching, recuperation       Design-point and component CFD; not
+pre-cooler CFD [2]                          penalty, CoolProp/CFX heat-transfer       a complete dynamically validated
+                                            and pressure-loss modelling               power loop
+Alsawy et al. (2026), dynamic cycle         Architecture-dependent transient          Model outcomes depend on
+simulation [3]                              responses to imposed disturbances         heat-exchanger, machine and control
+                                                                                      assumptions
+Wang et al. (2025), experimental            Startup, loading, transients, constraints Specific apparatus and tested operating
+all-regime control [4]                      and near-critical operating               region, not universal controller
+                                            considerations                            qualification
+
+
+HZDR vacancy 2026/129 | Critical literature evidence                                                                        1/6
+<PARSED TEXT FOR PAGE: 2 / 6>
+Study / type                                Evidence relevant to HZDR                   Limitation for the advertised PhD
+Danieli et al. (2019), ORC / sCO2 / air Finite glass-furnace waste heat,      Historical cost and machine
+comparison [5]                          conditional power ranking, costs and  assumptions; mainly alternative plants,
+                                        source variability                    not an ORC below sCO2
+Heller et al. (2022), particle-CSP      Minimum-LCOE cycle differs from       Solar receiver and particle storage
+techno-economics [6]                    maximum-eﬀiciency cycle; steam can be conditions, not directly industrial WHR
+                                        preferable                            transient operation
+
+
+2 Why sCO2 is relevant—and why ideal-cycle eﬀiciency is insuﬀicient
+Near the CO2 critical point (approximately 31.0 °C and 7.38 MPa), high density can lower the specific
+work needed to raise pressure in a closed cycle. However, the compressor inlet region also exhibits sharp
+thermophysical-property variation; cooler boundary conditions, pressure losses and accurate real-fluid EOS
+values affect both the operating point and dynamic response. High pressure and density can reduce turboma-
+chinery size, while increasing the importance of sealing, mechanical stresses, bearings, windage and compact
+heat-exchanger pressure-drop design [1,2]. “Compact” does not mean “low-complexity.”
+The system-level metric for recovered shaft power is
+
+                                                       𝑊̇ net = 𝜂cycle 𝑄̇ recovered ,
+
+where the cycle eﬀiciency and external heat transfer depend on distinct temperature profiles. A recuperator
+reduces the external heater duty required for a given working-fluid state; under a finite sensible heat source it can
+simultaneously raise the CO2 inlet temperature to the external heater, leaving more exhaust heat unrecovered.
+Thus maximizing stand-alone cycle eﬀiciency can be a different objective from maximizing power extracted from
+a fixed industrial source.
+Unger et al. [2] is an unusually direct example. Their nominal gas-compressor-station source is about 48.1 kg/s
+at 525 °C, supplying an estimated 28.5 MW waste-heat stream. In their illustrative simple-versus-recuperated
+sCO2 comparison (PDF p. 4, Figs. 2–3), recuperation yields only about 5% greater net output. They
+explain that higher external-heater inlet temperatures increase the waste-gas outlet temperature, reducing
+recoverable source heat. The stated cycle assumptions include a 75 bar minimum pressure, 35 °C minimum
+cycle temperature, 5 K terminal difference, 90% turbine isentropic eﬀiciency, 85% compressor eﬀiciency and
+90% recuperator eﬀiciency. These are assumptions, not facility calibration results.
+A correct optimization therefore considers the source/cold sink and machines jointly. It also explicitly includes
+design limits: pressure, metal temperature, heat-exchanger area/UA, approach temperatures, flow capacity,
+compressor map, allowable pressure drop and auxiliaries. The governing objective may be net electric energy
+over time, not nominal thermal eﬀiciency at a single point.
+
+3 CARBOSOLA: facility, component design and experimental evidence
+HZDR’s supplied CARBOSOLA webpage (site footer, 7 May 2026) describes a technical-scale sCO2 facility with
+stated capabilities up to 520 °C, 300 bar and 1.32 kg/s. The page names compressor part-load operation,
+close-to-critical condensation/cooling phenomena, thermal-fluid and heat-transfer behaviour, dynamic seals,
+measurements, safety, startup, shutdown, and load-curve experiments as research interests. The individual
+upper limits should not be assumed to be simultaneous achievable test conditions. Nor does the webpage prove
+a particular installed turbine, actuator, sensor list or complete instrumentation diagram.
+The associated Siemens Energy/Glos conceptual turbine study [1] describes much larger industrial designs. A
+worked turbine point uses 240 bar, 350 °C, 427 kg/s, a 64 bar exit and 51 MW nominal shaft power (Siemens
+presentation p. 9). The 427 kg/s conceptual machine must not be conflated with HZDR’s 1.32 kg/s laboratory
+loop. The same design material details losses that cannot be inferred from ideal cycle balances: inlet velocity
+and pressure drop (presentation p. 11), labyrinth leakage and windage heating (pp. 12–13), thrust-piston leakage
+optimization (p. 14), and rotor design constraints.
+Unger et al. [2] couples thermodynamic boundary conditions to ANSYS CFX conjugate heat transfer for
+a printed-circuit pre-cooler. The study varies channel geometry, validates representative heat transfer and
+
+HZDR vacancy 2026/129 | Critical literature evidence                                                                        2/6
+<PARSED TEXT FOR PAGE: 3 / 6>
+pressure loss against literature measurements/correlations, and performs a mesh sensitivity exercise. Its stated
+selected mesh contains approximately 2.5 million nodes, with near-wall 𝑦+ < 1. However, comparison to existing
+experiments at two separate test points is not equivalent to independent validation of the complete pre-cooler
+or the whole sCO2 power cycle under transient loads.
+A source-quality discrepancy requires explicit annotation. The pre-cooler paper’s abstract reports an
+optimized internal fin height of 4 mm, while its studied fin range and conclusions identify 0.04 mm (40 𝜇m);
+a section of the body also mentions 0.4 mm. This is a factor-of-ten to factor-of-one-hundred discrepancy in
+reported dimensions. A defensible reading follows the actual analysed geometry and figures, flags the inconsistent
+text, and seeks author clarification before using the figure as a fabrication specification. It does not silently
+repair the original source.
+
+4 Dynamic modelling and control under variable heat supply
+Steady-state source/cycle calculations are necessary for a dynamic model, but are not themselves a dynamic
+model. A predictive transient formulation typically requires, at minimum, spatially resolved or lumped accu-
+mulation states, a thermodynamically consistent real-fluid property closure, and algebraic representations of
+component and actuator constraints. Illustrative control-volume balances are
+
+                                                   𝑑𝑚𝑖
+                                                       = ∑ 𝑚̇ in − ∑ 𝑚̇ out ,
+                                                    𝑑𝑡
+
+                                      𝑑(𝑚𝑖 𝑢𝑖 )
+                                                = ∑ 𝑚̇ in ℎin − ∑ 𝑚̇ out ℎout + 𝑄̇ 𝑖 − 𝑊̇ 𝑖 ,
+                                        𝑑𝑡
+
+                                                          𝑑𝑇𝑤
+                                                𝑀𝑤 𝑐𝑝,𝑤       = 𝑄̇ ℎ→𝑤 − 𝑄̇ 𝑤→𝑐 .
+                                                           𝑑𝑡
+A physically useful model must distinguish fluid mass and pressure dynamics, exchanger wall thermal
+inertia, turbomachinery shaft dynamics, and slower external process disturbances, according to what the
+facility can measure. The correct level of detail is a research question: full transient CFD may be unnecessary for
+controller design, whereas an overly coarse algebraic power block can miss compressor-pressure and temperature
+constraints.
+Alsawy et al. [3] provide layout-dependent simulation results, and Wang et al. [4] provide experimentally
+informed all-regime control evidence. Neither source makes arbitrary dynamic-controller performance transfer-
+able to HZDR. Controller merit should be evaluated against matched operating scenarios and facility safety
+envelopes, with transparent baselines, calibration-versus-validation splits, disturbance classes, numerical set-
+tings and controller actuator limits.
+An appropriate staged evaluation is (1) instrument/sensor timing and uncertainty, (2) independent steady state
+balances, (3) deliberately selected step and ramp experiments, (4) parameter estimation with identifiability
+diagnostics, (5) validation on withheld transients, and finally (6) disturbance rejection and techno-economic
+comparisons of baseline and advanced controls. Measured quantities should include temperatures, pressures,
+mass flows and power or shaft work where available; numerical response times alone do not provide independent
+evidence.
+
+5 The assigned ORC presentation and the possible combined-cycle link
+The HZDR invitation requires a 5–7-minute presentation on fundamentals of the Organic Rankine Cycle.
+The assigned presentation is technically justified even if the advertised research operates only an sCO2 Brayton
+plant. Both technologies require finite-source heat-exchanger reasoning, working-fluid properties, mechanical
+eﬀiciency, source/cold-sink boundary choices and first-/second-law balances.
+Danieli et al. [5] evaluate ORC, air Brayton and sCO2 options for glass-furnace exhaust around 450 °C, with
+source ratings of about 1.2–4 MW thermal. In their investigated configurations, sCO2 offers relatively high
+power, whereas mature ORC hardware can be more economically attractive for smaller furnaces. These are
+comparative alternatives under a shared waste-heat resource, not an experiment in which an ORC is definitely
+placed after an sCO2 turbine.
+
+HZDR vacancy 2026/129 | Critical literature evidence                                                            3/6
+<PARSED TEXT FOR PAGE: 4 / 6>
+Figure 1. Three possible system boundaries. (A) A hot industrial exhaust supplies an sCO2 power block; (B) the same
+heat source instead drives an ORC; (C) a hypothetical heat cascade uses an ORC downstream. Conceptual diagram only;
+arrangement C is not established as CARBOSOLA hardware.
+
+
+Three engineering layouts must remain distinct:
+ 1. Gas turbine or furnace → sCO2 bottoming cycle: confirmed as a relevant CARBOSOLA application
+    concept.
+ 2. Waste source → ORC instead of sCO2 : directly addressed by comparative literature [5].
+ 3. Waste source → sCO2 → residual-heat ORC: thermodynamically possible, but not specified in the
+    vacancy or established by the supplied facility sources.
+If a cascaded ORC is considered, it must be evaluated at the integrated boundary, especially the sCO2 recu-
+perator and compressor cooler. Diverting CO2 exhaust heat to an ORC could weaken internal recuperation.
+Recovering heat from the main pre-cooler could adversely affect compressor inlet conditions. The incremental
+ORC gross power must be assessed against those penalties, auxiliary loads, pinch constraints and additional
+capital cost. Thus a combined cycle should not be presumed superior from a temperature cascade diagram
+alone.
+
+6 Adjacent CO2 storage literature: useful methods, different system boundaries
+The Carro/CEEGS papers [7–9] consider transcritical CO2 charge/discharge cycles, hot- and cold-temperature
+storage and—in some models—CO2 injection or extraction from geological formations. Several papers include
+HZDR collaborators and numerical heat-transfer/thermodynamic methods. They should not be characterized
+as measurement results from a complete waste-heat Brayton generator.
+Carro et al. (2025) [7] models thermal storage staging and recuperative charge variants and reports eﬀiciency
+changes whose definitions depend on the storage system boundary. Carro et al. (2026) [8] addresses long-horizon
+salt-cavity pressure and thermal interaction, describing hundreds to thousands of hours and an approximately
+800–1,000 h transition under studied conditions. That time scale belongs to a geological reservoir, not
+a Brayton heat exchanger or turbine. Marques-Valderrama et al. (2026) [9] uses a stated 1 MWh delivered-
+electricity functional unit for an early-stage LCA with 5 and 100 MW scenarios; its results strongly depend on
+charging electricity assumptions and are not an environmental inventory of CARBOSOLA.
+A 2026 SSRN site-selection manuscript is explicitly not peer reviewed and addresses spatial MCDA of CO2
+storage sites rather than thermal-fluid dynamics. A short CCUS conference study develops a risk framework
+based on elicited factors and Monte Carlo propagation; its simulations do not establish measured equipment
+failure probabilities. An unrelated philosophy paper supplied under a misleading Carro filename was correctly
+excluded from the engineering corpus. These provenance distinctions are central to reproducible research rather
+than incidental administrative details.
+
+
+
+
+HZDR vacancy 2026/129 | Critical literature evidence                                                            4/6
+<PARSED TEXT FOR PAGE: 5 / 6>
+7 Critical synthesis and doctoral research questions
+The literature already supports many steady and dynamic sCO2 models. The prospective research contri-
+bution is more credibly framed as a facility-validated model and control assessment under clearly
+defined operating limits, not the invention of transient sCO2 modelling or proof of universal superiority over
+ORC/steam.
+RQ1—Boundary conditions. Which real industrial waste-heat temperature, capacity-rate and load profiles
+should CARBOSOLA reproduce, and which thermal source/sink time scales dominate useful power recovery?
+The experimental forcing signal must be documented and separated from arbitrary numerical disturbances.
+RQ2—Model fidelity and identifiability. Which states and components are necessary to reproduce mea-
+sured transients: fluid inventory, heat-exchanger walls, compressor map, turbomachinery inertia, valve dynam-
+ics, and near-critical property behaviour? Which parameters can be uniquely inferred from available sensors
+and operating perturbations?
+RQ3—Independent validation. How accurately does the calibrated model predict withheld operating points
+and step/ramp tests, including pressure, temperature, flow, power, overshoot, settling time and energy-balance
+residuals, with uncertainty rather than only visual curve agreement?
+RQ4—Constraint-aware control. Under identical measured source/load profiles, how do existing regulation,
+PI/PID, gain-scheduled or supervisory/model-predictive strategies compare for annual recovered net energy, safe
+temperature and pressure limits, actuator use and robustness? More complex control should earn its complexity
+through demonstrated advantage.
+RQ5—Techno-economics and scale. When do the benefits of operational flexibility and modularity justify
+exchanger, turbomachinery, control and auxiliary costs? Heller et al. [6] show why maximum power-block
+eﬀiciency is not synonymous with minimum electricity cost, while Danieli et al. [5] show why competing
+technology rankings depend on plant scale and vendor assumptions.
+
+8 Reproducibility boundary and preparation
+This review is derived from inspected published PDFs, the supplied institutional HZDR page description, and
+preserved ZIP/workbook audit records. Source screenshots were captured and original page numbers indexed;
+the companion academic evidence atlas points to the relevant figures. No new full-cycle CoolProp/Ebsilon
+model, CFD mesh convergence study, CARBOSOLA experiment, economic model or independent literature-
+data reproduction was performed for this manuscript. In particular, ZIP CRC checks and reading Fluent HDF5
+arrays certify file readability, not experimental validity or CFD predictive accuracy.
+The most productive additional document would be the full Unger et al. (2024) CARBOSOLA facility
+paper, DOI 10.1115/GT2024-122133, together with any publicly shareable, current facility P&ID, sensor layout,
+commissioning record or validation dataset. These could clarify actual process elements and achievable experi-
+mental methods, but should not be assumed available.
+
+9 Selected references
+[1] Glos, S. (2021). Design Considerations of sCO2 Turbines Developed Within the CARBOSOLA Project. 4th
+European sCO2 Conference for Energy Systems. DOI: 10.17185/duepublico/73952. See also original Siemens
+Energy presentation (uploaded companion source).
+[2] Unger, S., Müller, J., Bangalore Mohankumar, M., Rath, S., & Hampel, U. (2021). Numerical dimen-
+sioning of a pre-cooler for sCO2 power cycles to utilize industrial waste heat. Energies, 14, 8278. DOI:
+10.3390/en14248278.
+[3] Alsawy, M., et al. (2026). Dynamic performance comparison of supercritical CO2 Brayton cycle layouts using
+an enhanced dynamic model. Journal of Supercritical Fluids, 232, 106896. DOI: 10.1016/j.supflu.2026.106896.
+[4] Wang, C., et al. (2025). Experimental investigation of all-regime control for supercritical CO2 Brayton cycle
+system. Applied Energy, 392, 126027. DOI: 10.1016/j.apenergy.2025.126027.
+[5] Danieli, P., Rech, S., & Lazzaretto, A. (2019). Supercritical CO2 and air Brayton–Joule versus ORC
+systems for heat recovery from glass furnaces: Performance and economic evaluation. Energy, 168, 295–309.
+DOI: 10.1016/j.energy.2018.11.089.
+
+
+HZDR vacancy 2026/129 | Critical literature evidence                                                          5/6
+<PARSED TEXT FOR PAGE: 6 / 6>
+[6] Heller, L., Glos, S., & Buck, R. (2022). Techno-economic selection and initial evaluation of supercritical CO2
+cycles for particle technology-based concentrating solar power plants. Renewable Energy, 181, 833–842. DOI:
+10.1016/j.renene.2021.09.007.
+[7] Carro, A., et al. (2025). Surface processes optimisation in a novel CO2 -based electrothermal energy and
+geological storage trigeneration system. Applied Energy, 395, 126165. DOI: 10.1016/j.apenergy.2025.126165.
+[8] Carro, A., et al. (2026). Operational dynamics and long-term stability in the novel CO2 -based electrothermal
+energy and geological storage system in salt cavities. Energy Conversion and Management, 365, 121768. DOI:
+10.1016/j.enconman.2026.121768.
+[9] Marques-Valderrama, A., et al. (2026). Life cycle assessment of a novel CO2 -based electrothermal energy
+and geological storage system. Journal of Energy Storage, 175, 123290. DOI: 10.1016/j.est.2026.123290.
+[10] Unger, S., Fogel, S., Schütz, P., et al. (2024). The sCO2 Facility CARBOSOLA: Design, Purpose and Use
+for Investigating Geological Energy Storage Cycles. ASME Turbo Expo, GT2024-122133. DOI: 10.1115/GT2024-
+122133. Full paper not inspected in this source batch.
+
+
+
+
+HZDR vacancy 2026/129 | Critical literature evidence                                                          6/6

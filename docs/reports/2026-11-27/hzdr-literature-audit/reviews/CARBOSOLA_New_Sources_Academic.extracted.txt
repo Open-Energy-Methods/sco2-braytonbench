@@ -1,0 +1,395 @@
+Source: HZDR_CARBOSOLA_New_Sources_Academic.pdf
+Representation: extracted report text, not original PDF; figures/layout not preserved.
+Status: historical audit, not new independent verification.
+
+<PARSED TEXT FOR PAGE: 1 / 7>
+         CARBOSOLA and Recent CO2 Energy-System
+                      Evidence
+                                                  Abhijith Sivaprasadan
+             Supplementary critical literature review | HZDR vacancy 2026/129 | 22 November 2026
+
+Abstract. Supplementary source review of the oﬀicial CARBOSOLA description and eight additional PDFs
+published or circulated between 2021 and 2026. It assesses the pre-cooler design, industrial turbine design and
+cycle techno-economics separately from transcritical CO2 electrothermal and geological energy storage. The
+report records the conflicting fin-height values in Unger et al. and distinguishes analytical/model results from
+measured experimental evidence.
+
+Audited on: 22 November 2026
+Parent report: HZDR sCO2 PhD — source-by-source literature and dataset audit, original version dated 22
+November 2026.
+Scope of extension: Eight exact uploaded PDFs (161 PDF pages, individually rendered and indexed), plus
+the HZDR CARBOSOLA page supplied as text. The prior ten PDFs (143 pages), the TPMS archive and
+the FlexBIT/CEEGS workbook remain in the original report. In total, the expanded PDF corpus now spans
+18 PDFs and 304 pages. The 21-page Siemens Energy presentation is companion material to the previously
+reviewed Glos (2021) paper, not an independent experiment.
+
+1 Executive judgement and evidence hierarchy
+The new sources materially strengthen our interpretation of HZDR vacancy 2026/129. CARBOSOLA’s pub-
+lic description explicitly connects supercritical-CO2 Brayton-cycle technology with bottoming-cycle
+applications and documents experimental interests in part-load compression, near-critical thermal-fluid be-
+haviour, start-up/shutdown, mixtures/impurities, seals, measurement and safety. In this context, bottoming
+normally means recovering usable waste heat from an upstream industrial process or gas turbine. It
+does not establish that HZDR plans to place an ORC downstream of an sCO2 Brayton cycle. Those two
+arrangements must not be conflated.
+Unger et al. (2021) is the most directly applicable new journal paper. Its finite waste-heat example finds that
+recuperation provides only around 5% more net power even though recuperation improves internal thermal
+recovery, because less heat can be taken from the external hot stream. This validates the importance of the
+source–cycle interface already emphasized in our ORC talk. The new Siemens source provides direct evidence
+of turbine inlet and sealing penalties that may not appear in ideal thermodynamic studies. Heller et al. (2022)
+challenges universal assertions of sCO2 competitiveness: in its specific particle-CSP techno-economic
+model, the least-cost sCO2 configurations remain more expensive than the steam references.
+The five CEEGS papers and abstracts document a different research strand: transcritical CO2 heat-
+pump/heat-engine cycles, thermal storage and geological CO2 reservoirs, sometimes under long-term dynamic
+operation. Their methodologies may inform coupled-system models, exergy, thermal buffering, and research
+evidence assessment, but they are not measurements of a complete CARBOSOLA Brayton cycle.
+Explicitly separate these strands when preparing an interview answer.
+
+1.1 Additional-source classification
+Table 1. Relevance to the HZDR vacancy, evidence type and principal limitation.
+
+ID                                          Contribution                             Evidence limitation
+HZDR institutional page                     Experimental facility limits and remit   Provided as webpage text; no verified
+                                                                                     P&ID
+H11 Unger (2021)                            Waste-source and pre-cooler CFD          Numerical study, not whole plant
+                                                                                     validation
+
+HZDR vacancy 2026/129 | Critical literature evidence                                                                     1/7
+<PARSED TEXT FOR PAGE: 2 / 7>
+ID                                          Contribution                          Evidence limitation
+H12 Heller (2022)                           Cycle layout and LCOE                 Particle-CSP model; different source
+H17 Siemens presentation                    Turbine losses and sealing            Same design programme as Glos P01
+H13 Carro (2025)                            Transcritical surface storage         CEEGS, not single-phase Brayton
+                                                                                  WHR
+H14 Carro (2026)                            Reservoir operating dynamics          Geological time scales
+H15 Marques-Valderrama (2026)               Functional-unit and LCA sensitivity   Early-stage proxy inventories
+H16 Fogel SSRN                              Geospatial energy-storage siting      Unreviewed preprint
+H18 Singh (2025)                            Risk propagation method               Assumed/elicited risk weights
+
+
+Reproducibility boundary: An image of a published chart is an evidence capture of what the author reported,
+not independent verification. We rendered all 161 pages, inspected their extracted textual and visual structure,
+and examined key figures at native-size in the companion evidence atlas. We did not rerun CFX, Ebsilon,
+CoolProp, numerical cycle optimizers, geological models, SimaPro or the risk Monte Carlo studies, and did not
+receive the underlying numerical files for these eight PDFs. The public HZDR webpage could not be captured
+in-browser by the accessible web tool; the supplied oﬀicial excerpt is cross-checked with the separately accessible
+CARBOSOLA community description on RODARE. The atlas explicitly labels that page as a user-provided
+excerpt, not an authentic webpage screenshot.
+
+
+
+2 HZDR CARBOSOLA webpage — facility-level source
+Provided URL: https://www.hzdr.de/db/Cms?pOid=63555&pNid=54
+Page: CARBOSOLA, HZDR Institute of Fluid Dynamics / Thermal Energy and Process Technology; footer
+dated 7 May 2026. Status: User-supplied page text; institutional description corroborated by HZDR’s
+RODARE CARBOSOLA community page. Facility contact listed: Dr Sebastian Unger, head of Thermal
+Energy and Process Technology.
+Report of existing capability: CO2 temperatures up to 520 °C, pressures up to 300 bar, and flow
+rates up to 1.32 kg/s. Do not assume maxima are simultaneously feasible, or that every published high-
+temperature design point was demonstrated. The website identifies component performance and durability,
+fluid dynamics, compressor part-load behaviour, heat transfer, near-critical condensation, material integrity
+above 500 °C, seals, measurement systems and safety technology as experimental topics. The text also identifies
+planned investigations of operating transients, start-up, shutdown, different load curves and impurity/mixture
+effects.
+Critical distinction from Siemens paper: The Glos conceptual 51 MW industrial turbine design is
+not the 1.32 kg/s experimental loop. Likewise, 2024 ASME descriptions of a 200 kW-class experimental
+demonstration should not be identified with the published Siemens 51 MW conceptual turbine. The HZDR
+source supports a modular research test facility rather than establishing the exact current as-built P&ID,
+installed control valves, sensor list, turbine map or usable power envelope.
+Connection to vacancy: The advertised transient model should be informed by the installed test configuration,
+instrument time constants and operational constraints. We must still obtain or confirm a current facility
+schematic and available experiments before proposing a detailed controller.
+Screenshot/evidence note: No original browser screenshot of this oﬀicial page was obtained owing to re-
+mote access restrictions. The atlas contains a clearly marked documentary transcription of the user-supplied
+institutional facts and a URL, rather than a forged site screenshot.
+
+
+
+3 H11 — Unger et al. (2021): numerical pre-cooler design for waste-heat sCO2
+Uploaded file: energies-14-08278-v2.pdf, 15 pages.
+Citation: Sebastian Unger, Jonas Müller, Malini Bangalore Mohankumar, Sebastian Rath and Uwe Hampel,
+Numerical Dimensioning of a Pre-Cooler for sCO2 Power Cycles to Utilize Industrial Waste Heat, Energies
+14(24), 8278 (2021), DOI 10.3390/en14248278.
+
+HZDR vacancy 2026/129 | Critical literature evidence                                                                 2/7
+<PARSED TEXT FOR PAGE: 3 / 7>
+Type: Journal numerical-methods study with comparison to external experimental/correlation data; not a
+measured CARBOSOLA power-cycle campaign.
+Research question and boundary conditions. The chosen industrial case is waste heat from a gas-
+compressor-station gas turbine, with hot exhaust at 525 °C, 48.1 kg/s, and heat flow 28.5 MW (p3). The
+authors modeled simple and recuperated power-cycle configurations in MATLAB and then used the resulting
+precooler boundary conditions in ANSYS CFX. The cycle comparison uses 75 bar minimum pressure, 35
+°C minimum temperature, 5 K terminal approach, turbine eﬀiciency 90%, compressor 85%, recuperator 90%.
+The recuperated cycle yields only about 5% additional net power in this selected case because it leaves higher-
+temperature residual exhaust (p4, Figs 2–3). These are simulation assumptions and results, not general
+sCO2 performance ratings.
+CFD details. The pre-cooler comprises paired semi-circular passages and a 316L solid body (assumed thermal
+conductivity 16.2 W/(m·K)), with conjugate heat transfer. The coolant inlet is 35 °C / 1 bar. The
+CO2 passage uses SST turbulence closure at the reported Re of approximately 7,000–14,000; the water side
+is modeled laminar near Re 450. CoolProp supplies CO2 properties. Eight grids were compared, with a
+2.5-million-node mesh used and y+ < 1 (pp5–7). Local heat transfer and pressure drop are compared
+against published Kruizenga measurements and standard friction correlations rather than new experiments by
+the authors.
+Design result. The reported channel-diameter trade-off selects approximately 0.5 mm CO2 and 0.8 mm
+water; increasing fin size increases area and heat transfer but can penalize hydraulic performance (pp9–13).
+The paper’s conclusion recommends 0.04 mm internal fin height (p13).
+Critical publication inconsistency — do not copy the abstract uncritically: The abstract on p1
+states 4 mm optimum, but the investigated range on p10 is 0.04–0.12 mm, the analysis of the dimensionless
+performance objective on p12 identifies 0.04 mm, and the conclusion on p13 again identifies 0.04 mm.
+The associated HZDR 2021 conference slides also label 0.04 mm. This is an apparent 100-fold abstract
+units/numerical typo. It is defensible to say “the full paper recommends 0.04 mm; the abstract appears
+inconsistent,” not to silently choose 4 mm.
+Page-by-page focal evidence: p3 Fig 1 waste-heat levels; p4 Figs 2–3 cycle architectures and net power
+versus heat capture; p5 Fig 4 geometry/boundaries; p6 Fig 5 validation and p7 Fig 6 mesh; pp8–10 Figs 7–10
+fluid field/channel-diameter and global criterion; pp11–12 Figs 11–14 fins; p13 Fig 15 design plus conclusion;
+pp14–15 bibliography/data link.
+Interpretation and limitations: The model deliberately assumes fully developed inlet passages, whereas
+actual manifolds can introduce entrance and maldistribution effects. CFD mesh comparison and literature
+correlation checks support numerical credibility over the investigated envelope, but do not prove dynamic plant
+prediction, experimental geometrical qualification, manufacturing tolerances or pressure-vessel integrity. The
+particularly relevant PhD question is whether static heat-transfer and pressure-drop correlations remain
+valid when compressor flow, cooling-water temperature and CO2 thermophysical properties change quickly near
+the pseudocritical region.
+
+
+
+4 H12 — Heller, Glos & Buck (2022): particle-CSP sCO2 vs steam economics
+Uploaded file: Heller2021_sCO2_preselection_published_paper.pdf, 10 pages.
+Actual publication: Lukas Heller, Stefan Glos and Reiner Buck, Techno-economic selection and initial eval-
+uation of supercritical CO2 cycles for particle technology-based concentrating solar power plants, Renewable
+Energy 181, 833–842 (2022), DOI 10.1016/j.renene.2021.09.007. Published online 2021, journal issue 2022.
+Method. The authors examine ten sCO2 cycle configurations in a particle-solar receiver / thermal-storage
+concept, with two steam reference configurations. They use Ebsilon steady-state power-cycle modelling and
+simplified annual output / cost modelling. The plant reference is approximately 115 MWe semi-net power
+block, with 12 hours of particle storage (pp2–3). The annual calculation applies aggregate eﬀiciency factors
+rather than an hourly dynamic or off-design simulation (p3). The equipment-cost factors include confidential
+elements and substantial economic assumptions.
+Main result. Under their modeled particle-CSP and economic conditions, the least-cost sCO2 variants
+have roughly 10% higher LCOE than steam references, and achieving cost parity would require an
+
+HZDR vacancy 2026/129 | Critical literature evidence                                                        3/7
+<PARSED TEXT FOR PAGE: 4 / 7>
+estimated 30–50% reduction in major sCO2 equipment costs (abstract p1, conclusion p8). Higher
+eﬀiciency designs can reach >49% nominal power-block eﬀiciency but may be economically worse due to
+recuperator/turbine/heat-exchanger and storage costs. Net eﬀiciency is not equivalent to annual electricity
+value or lower LCOE.
+Focal figures: p3 Fig 1 solar particle loop; p4 Fig 2 candidate Brayton layouts; p5 Fig 3 economic methodology
+and Fig 4 eﬀiciency versus LCOE; p6 Figs 5–8 optimization/temperature constraints; p7 Fig 9 component and
+total plant costs; p8 Fig 10 sensitivity and conclusions.
+Limitations: This is concentrating solar power at high temperature, not the exact industrial gas-
+turbine-exhaust waste-heat case. The reported relative costs are highly model-year and scale dependent, and
+the authors recommend future off-design and solar-system optimization. It directly refutes simplistic interview
+claims that sCO2 is always cheaper or always more eﬀicient than steam, but cannot establish 2026 equipment
+prices or CARBOSOLA-specific financial returns.
+
+
+
+5 H13 — Carro et al. (2025): surface CEEGS process optimization
+Uploaded file: 2025.10CarroSurfaceprocessesoptimisationinanovelCO2-basedelectrothermalenergy.pdf, 17 pages.
+Citation: A. Carro and co-authors (including HZDR’s Sebastian Unger and Uwe Hampel), Surface pro-
+cesses optimisation in a novel CO2 -based electrothermal energy and geological storage trigeneration system,
+Applied Energy 395, 126165 (2025), DOI 10.1016/j.apenergy.2025.126165.
+System identity. CEEGS is a transcritical CO2 electrothermal storage / Carnot battery using
+charging and discharging cycles, high-temperature sensible storage, low-temperature phase-change storage, and
+optional geological CO2 storage; it is not a conventional pure single-phase closed sCO2 Brayton waste-heat
+power plant. The paper evaluates stage-wise matching of storage-fluid and CO2 heat-transfer profiles, LT-
+TES phase-change temperature, charge-side recuperation and multistage compression/expansion. Python and
+CoolProp were used in modelling (p3).
+Reported conditional results: Four HT storage stages raise round-trip eﬀiciency from 52.8 to 55.4% in the
+cited example (pp15–16). With −40 °C LT-TES phase change, the modeled electric-to-electric conversion
+eﬀiciency range reaches 56.6–67.7%, depending on configuration (p16); a separate ammonia-refrigeration-
+assisted example is 58.7% RTE at −30 °C. These values do not all use the same scenario and must not
+be pooled or compared as independent validations. Recuperative charge and multi-stage designs alter
+operating temperatures and equipment demands, not simply maximum eﬀiciency.
+Figures: pp4–5 Figs 1–3 concept and charging/discharging schematic; p7 Fig 4 T–s/T–Q properties; pp9–10
+Figs 6–9 temperature-matching and staged HT-TES; pp11–15 Figs 10–15 cycle variants, recuperative scheme,
+sensitivity and modelled performance. Method caveat: Multiple eﬀiciency definitions appear; always identify
+RTE, ECE and temperature boundary before quoting numerical percentages.
+PhD relation: Excellent analogue for finite heat-transfer matching, energy storage buffering and model ar-
+chitecture. Not direct proof of CARBOSOLA control performance. The CEEGS paper says that additional
+research is required on coupling surface cycles to underground storage (pp14–16).
+
+
+
+6 H14 — Carro et al. (2026): long-horizon CEEGS dynamics
+Uploaded file: Carro_CEEGS_ECM_final.pdf, 18 pages.
+Citation: A. Carro and co-authors (including HZDR’s Sebastian Unger and Stefan Fogel), Op-
+erational dynamics and long-term stability in the novel CO2 -based electrothermal energy and geologi-
+cal storage system in salt cavities, Energy Conversion and Management 365, 121768 (2026), DOI
+10.1016/j.enconman.2026.121768.
+What is dynamic here? A coupled thermal-hydraulic numerical model of transcritical surface energy-storage
+cycles, wells and an underground salt cavern. It examines underground pressure/temperature response to
+cyclic injection/production over long horizons, with geothermal interaction and mass-flow regulation. The
+article reports transition toward a cyclic dynamic steady state after roughly 800–1,000 h under its investigated
+scenarios (abstract p1, pp10–11 and conclusion p15–16). Reported cycle electricity-to-electricity eﬀiciency can
+
+HZDR vacancy 2026/129 | Critical literature evidence                                                         4/7
+<PARSED TEXT FOR PAGE: 5 / 7>
+span approximately 50.3–65.6% at the specified higher-pressure conditions (p1). These are model results,
+not CARBOSOLA power-turbine response-time measurements.
+Figures and tables: p4 Fig 1 surface/subsurface architecture; pp5–8 equations, assumptions and model vali-
+dation discussion; pp9–10 thermodynamic performance and sensitivities; pp11–12 long-term injected/produced
+streams, pressures and cavern response; pp14–15 depth/geothermal profiles. Investigate p7–8 model validation
+claims as literature/subsystem benchmarks, not proof of independent whole-site experimental validation.
+Caution: The 800–1,000 h characteristic time belongs to geological reservoir stabilization. It must not
+be imported as the characteristic time of an sCO2 recuperator, compressor, temperature controller, or plant
+load-following system. It illustrates that the relevant physical model states and time scales depend on the
+system boundary.
+
+
+
+7 H15 — Marques-Valderrama et al. (2026): CEEGS lifecycle assessment
+Uploaded file: Marques-Valderrama_CEEGS_JoES_final.pdf, 14 pages.
+Citation: A. Marques-Valderrama and co-authors (including HZDR’s Unger and Fogel), Life cycle assessment
+of a novel CO2 -based electrothermal energy and geological storage system, Journal of Energy Storage 175,
+123290 (2026), DOI 10.1016/j.est.2026.123290.
+Declared scope. Attributional LCA with a functional unit of 1 MWh electricity delivered, comparing 5
+MW versus 100 MW designs under three electricity-sourcing assumptions, giving six scenarios. The
+authors describe the boundary as cradle-to-gate while including assumptions concerning charging electricity:
+the named boundary and exact accounting choices should be represented as the authors define them, not
+silently interpreted as universal LCA standards. The study uses SimaPro and ReCiPe and includes equipment,
+infrastructure and CO2 transport. The LCA has a 20-year life assumption; model parameters include 1,800 m
+well depth, approximately 10 km CO2 transportation, and a 4°C minimum exchanger approach in the concept
+model (pp3–6). The thermodynamic simulation replaces the ice slurry with a numerical R-22 surrogate for
+phase-change representation; it is not a physical R-22 inventory (p4).
+Results and caveats. The charging electricity mix dominates several environmental metrics, while assumed
+surplus renewable charging produces a lower-bound impact scenario; the authors expressly warn this is not
+consequential marginal-displacement analysis. Scaling from 5 to 100 MW reduces modelled per-unit impacts
+of transport by >50% and electrothermal equipment by ~5–10% in the abstract’s comparison (p1), but cannot
+establish economic or environmental competitiveness across all storage technologies. Important limitations
+(p11): low-TRL proxies, excluded carbon capture process, multifunctional service compressed into one electricity
+functional unit, sensitivity to source assumptions, and lack of full cross-technology comparison.
+Focal pages: p3 Fig 1 concept; p5 Figs 2–3 LCA workflow and system boundary; pp7–10 scenario and
+midpoint/endpoint results; p11 limitations; p12 conclusions.
+PhD relation: Relevant to how techno-economic or lifecycle assessment should normalize service and dis-
+tinguish assumptions from measured operational performance. It is not evidence of the Brayton pilot plant’s
+emissions or sCO2 fluid properties.
+
+
+
+8 H16 — Fogel et al., SSRN manuscript: spatial site selection
+Uploaded file: ssrn-7548369.pdf, 61 pages.
+Title: Spatial Multi-Criteria Decision-Making for Preliminary Siting of CO2 -based Electrothermal Energy Stor-
+age Systems. Authors: Stefan Fogel, Andrés Carro, Mrityunjay Singh, Cornelia Schmidt-Hattenberger, Júlio
+Carneiro, Ricardo Chacartegui and Sebastian Unger. Source: SSRN preprint abstract 7548369. Status:
+Every page states not peer reviewed. This audit does not imply later publication or peer review.
+Method: Geospatial multi-criteria decision framework for Germany and Spain. Candidate salt formations
+and renewable resources are ranked using AHP, entropy weighting, game-theoretic combination and WSM
+/ TOPSIS / VIKOR, with Monte Carlo perturbation/sensitivity for ranking stability. It addresses site
+availability, CO2 source proximity, geology, infrastructure, land constraints and deployment suitability. It is a
+spatial suitability study, not a fluid-dynamic simulation or evidence of an installed CEEGS facility.
+
+HZDR vacancy 2026/129 | Critical literature evidence                                                          5/7
+<PARSED TEXT FOR PAGE: 6 / 7>
+Visual review highlights: p4 Fig 1 conceptual CEEGS; pp9–11 study area/method workflow; pp34–43
+weighting, rankings and stability plots; pp44–45 Fig 12 Germany maps; pp47 and 51 detailed site/formation
+maps; pp53–54 conclusions, data availability, disclosure and limitations. Methodological issue to dis-
+cuss: map/rank stability depends on input datasets, thresholds, subjective expert comparisons and chosen
+ranking rule; MC perturbations do not turn those structural choices into independently verified geoscience
+predictions. The p54 disclosure says AI-assisted Python synthesis was used for data processing/visualization
+during methodology development, not AI-generated article text; record exactly if discussed, without inference
+of scientific inadequacy.
+PhD relation: Peripheral—useful for discussing broader modular deployment and site selection, but not a
+priority compared with the HZDR test-loop papers and transient control literature.
+
+
+
+9 H17 — Glos / Siemens Energy: 21-page CARBOSOLA engineering slide deck
+Uploaded file: 58199810-1b71-482e-acb2-fc889e3c290b.pdf, 21 pages.
+Actual source: Stefan Glos, Design Considerations of sCO2 Turbines Developed Within the CARBOSOLA
+Project, 4th European sCO2 Conference for Energy Systems, 23–24 March 2021. The slides carry Siemens
+Energy’s October 2020 internal-version footer. Companion to original Glos 2021 paper P01: not counted
+as a second independent 2021 experiment.
+Scope: The source discusses power cycles for two SGT-A65 gas-turbine exhausts with stated example
+source conditions 432°C, 337 kg/s, 1.04 bar, exhaust lower-temperature limit ≥75°C, heater/recuperator
+pinch ≥10K (p5). p6 depicts 1–3 heater configurations with zero to two recuperators; p7 gives idealized exergy-
+loss waterfalls and a reminder that the most complex thermodynamically superior design need not be cheapest.
+p9 uses a conceptual scaled axial turbine design at 240 bar, 350°C, 427 kg/s, 64 bar outlet, 51 MW nominal
+shaft power. p10 and p11 analyze original exergy accounting and inlet-diameter trade-offs, with 200mm /
+≈33m/s selected in the conceptual inlet; pp12–15 cover labyrinth leakage, windage heating, thrust piston
+optimization and sealing; p16 compares selected design dimensions. pp18–20 distinguish future demo activity
+and project outlook.
+Critical interpretation: The 51MW turbine is conceptual industrial design. It must never be assigned
+to the 1.32 kg/s CARBOSOLA HZDR loop. The same author’s conference slides and paper share results,
+so do not cite them as independent experimental replications. The material is directly relevant to compres-
+sor/turbine modelling and the user’s Siemens Energy experience (pressure loss, pressure sensor calibration,
+sealing considerations), without implying participation in this actual CARBOSOLA project.
+
+
+
+10 H18 — Singh et al. (2025): CEEGS risk framework
+Uploaded file: aa1587e3-bbf0-4c58-aaa6-0d0a3c4845a5.pdf, 5 pages.
+Source: M. Singh, C. Schmidt-Hattenberger and M.P. Farkas, A feature-event-process framework for mitigating
+risks in CO2 energy storage and sequestration systems, World CCUS Conference, Bergen, 1–4 September 2025.
+Method: A feature–event–process (FEP) matrix analysis organized around geological, technical, environmental,
+social and economic categories; the paper reports 90 risk factors, elicited weights and one million Monte
+Carlo draws with Gaussian perturbation of feature scores. p3 Fig 1 shows the algorithm and 90 risk definitions;
+p4 Fig 2 displays FE/EP influence heatmaps.
+Interpretation: Results identify geologic stability and equipment reliability as high-influence model factors
+within their assumed matrices. The results are conditional model scores, not measured turbine failure
+probabilities, validated absolute frequency of seismic events or empirically calibrated plant safety factors. A
+million samples reduces sampling noise within the chosen model, not uncertainty from biased elicited inputs.
+The format is a short conference paper, not a comprehensive test-loop safety analysis.
+PhD relevance: Related to structured hazard review and the need to separate uncertainty from observable
+failure modes. It should not displace conventional process safety, high-pressure equipment qualification, sensor
+fault analysis or protection-system requirements in interview preparation.
+
+
+
+HZDR vacancy 2026/129 | Critical literature evidence                                                         6/7
+<PARSED TEXT FOR PAGE: 7 / 7>
+11 Combined scientific findings and revised interview interpretation
+Thermodynamic source matching: The HZDR pre-cooler paper’s p4 is a particularly clear physical demon-
+stration that recuperation and maximum net power are not interchangeable objectives. A more
+eﬀicient internally recuperated Brayton power block may reject a larger share of the upstream source’s sensible
+heat because of a higher primary-heater inlet temperature. This is analogous to, but not numerically identical
+to, the finite-source pinch constraint in the ORC example. That is the strongest evidence-based bridge between
+the requested ORC fundamentals and the actual sCO2 WHR PhD.
+Combined cycles: A conventional upstream gas turbine followed by an sCO2 bottoming cycle is supported
+by both the HZDR description and Glos/Unger literature. An sCO2 topping cycle followed by an ORC
+bottoming cycle is a separate, physically plausible architecture requiring its own source/recuperator/cooler
+integration analysis. The current vacancy does not establish that this configuration will be built or modelled.
+Time scales: The 2026 underground reservoir paper resolves months-long salt-cavern evolution. Fast
+compressor surge, sensor dynamics, thermal-wall lag and controller dynamics on CARBOSOLA would require
+different state variables and test procedures. Do not cite the 800–1,000-hour result as evidence for fast power-
+cycle transient behaviour.
+Research maturity: Unger CFD and Heller steady thermo-economics are published model studies, not CAR-
+BOSOLA experimental turbine data. Carro/Marques modelling is largely TRL-stage CEEGS concept analysis.
+Fogel is explicitly an unreviewed SSRN preprint. Singh reports conditional FEP Monte Carlo scores. Nu-
+merical detail and polished charts do not substitute for independent validation.
+
+11.1 Technical questions to raise with HZDR after the ORC talk
+ 1. Which actual CARBOSOLA configuration (compressor, turbine or surrogate expansion valve, recuper-
+    ator, pre-cooler, inventory-control hardware) will the PhD study, and how does it differ from the conceptual
+    high-power Siemens turbine layouts?
+ 2. Which measured signals support independent identification of CO2 -side heat-transfer/pressure-loss
+    correlations and thermal-wall capacitance under changes in mass flow and cooling conditions? Are
+    HZDR’s earlier CFX pre-cooler results used to initialize the reduced-order dynamic model?
+ 3. Are source-disturbance profiles and load curves based on measured industrial heat-source records,
+    or generated laboratory boundary profiles, and how will calibration and independent transient-validation
+    datasets be separated?
+ 4. Will techno-economic optimization compare power, annual dispatch performance, pressure-loss/UA
+    costs and flexibility, rather than nominal thermal eﬀiciency alone?
+
+12 Data integrity and provenance record
+ • Uploaded PDF files inspected: 8, comprising 161 pages; cumulative PDF corpus including previous audit:
+   18 PDFs, 304 pages.
+ • Each new page was rendered to screenshots/H11...H18/page_NNN.jpg; a corresponding manifest includes its
+   source SHA-256, page number, detected figure/table mentions, text length and screenshot path.
+ • Reproducible overview contact sheets are provided for all new sources. Key figure pages and their original
+   numbering are incorporated in an illustrated atlas supplement; the original 12-page atlas is retained
+   unchanged at the front of the combined atlas.
+ • No raw paper data, CFD mesh or solver files for the eight new papers were supplied, beyond the separately
+   audited historical TPMS ZIP. The prior TPMS archive check is not an independent reproduction of
+   Unger’s 2021 pre-cooler numerical model; different geometries and case setups are involved.
+ • Webpage screenshot limitation: HZDR CARBOSOLA site text came directly from the user’s pasted
+   page; RODARE’s associated community page supports the facility operating-envelope figures and scope. Do
+   not describe the atlas’s factual excerpt page as a direct browser capture of the HZDR site.
+ • Published discrepancy register: H11 p1 4 mm versus p10–13 0.04 mm optimum fin height; H17’s
+   conceptual 51 MW turbine versus HZDR facility’s separately reported 1.32 kg/s flow bound; H12 CSP-
+   specific modeled LCOE vs general WHR economics; H14 geological timescale vs Brayton controller
+   timescales; H15 environmental model surplus electricity vs observed displacement; H16 not peer re-
+   viewed; H18 simulated risk scores vs actual failure rates.
+
+
+
+HZDR vacancy 2026/129 | Critical literature evidence                                                        7/7

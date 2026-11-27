@@ -1,0 +1,342 @@
+Source: HZDR_Full_Resolution_Reading_Sets_06_07.pdf
+Representation: extracted report text, not original PDF; figures/layout not preserved.
+Status: historical audit, not new independent verification.
+
+<PARSED TEXT FOR PAGE: 1 / 6>
+ Full-resolution scientific reading: sets 06–07
+ HZDR sCO₂ waste-heat recovery literature | 27 November 2026
+
+ Abstract
+ Three complete publications and 58 individually rendered pages were examined in this continuation.
+ Cumulative attested reading is 241/1166 canonical pages and 15/57 relevant publication records.
+ Original archive: 1,189 pages. Visual reading plus selected arithmetic checks is not full independent
+ mathematical or CFD reproduction.
+
+ 1. Findings and research implications
+ Xie (2024). Phase-change CFD is compared with independent nozzle visualization and compressor
+ maps, but local condensation in the new two-stage design is not experimentally measured. Printed
+ entropy and entropy-ratio values conflict for case 5. The saturation-onset prose and plot merit an
+ independent EOS check. The nozzle calibration and mesh comparison do not validate the entire
+ machine.
+
+ Zhu (2023). The actual tested compressor did not reach design speed because of vibration, and its
+ efficiency uncertainty is approximately ±0.1 absolute. The measured and simulated maps differ in
+ clearance, inlet state, speed and volute modelling. The printed condensation-limit velocity expression
+ omits the usual factor of two under the stagnation-to-static energy relation and requires consistent
+ enthalpy units. Do not silently substitute the proposed interpretation for the original equation.
+
+ Zhang (2025). The apparatus is a pump–heater–recuperator–valve loop rather than a shaft-power
+ demonstration. The printed uncertainty equation lacks squared input increments; the pressure
+ accuracy specifications, reported cooling command limits and heat-balance definitions require
+ clarification. Several steady-state comparison errors reproduce; the transient model is not
+ independently validated. The valve efficiency is not measured turbine efficiency.
+
+ 2. Page-by-page observations
+ B1R-01 — Xie 2024 | 18 pages
+ DOI: 10.3390/en17040854 | source: energies-17-00854.pdf
+ p. 1 | Abstract; introduction: Steady CFD study of nonequilibrium condensation and cavitation, with nozzle and
+ Sandia comparisons followed by a separately designed two-stage compressor; local phase-change predictions in
+ the new machine are not experimentally validated. CC BY article.
+ p. 2 | Fig. 1; Eq. 1: Pressure-temperature equilibrium and metastability trajectories illustrate how local
+ acceleration can reach saturation even if total inlet conditions are supercritical. The mixture model uses net
+ evaporation minus condensation, with homogeneous-flow assumptions.
+ p. 3 | Eqs. 2–11: Lee relaxation coefficients have inverse-time units. The linearized pressure-temperature relation
+ in Eq. 5 and the flux relation Eq. 6 imply a minus sign relative to Eq. 7 if all fluxes share the same direction
+ convention; clarification is needed rather than silently correcting the model. Temperature ratios in Eqs. 10–11
+ approximate saturation-temperature scaling.
+ p. 4 | Nozzle geometry; mesh study: Three nozzle meshes contain 327124, 1176277 and 2293147 cells; middle
+ mesh selected. Assuming comparable volumes and systematic 3-D refinement, medium-to-fine nominal
+ refinement ratio is only 1.249, below Celik's desirable 1.3; no GCI is established. This mesh test is for the nozzle,
+ not the full compressor.
+ p. 5 | Table 1; Fig. 4: NIST-based Span–Wagner property range 220–400 K and 0.1–30 MPa; nominal 500 grid
+ points per variable as described. Lee condensation coefficient 10000 per second calibrated to the s/sc
+ approximately 1.18 case (100 microsecond nominal relaxation). Table ratios are approximate:
+ 1634/1433.6=1.1398, not 1.13 at conventional rounding. Fig. 4 caption labels the evaporation coefficient despite
+ the condensation calibration discussion.
+ p. 6 | Fig. 5; nozzle comparisons: Numerical liquid-fraction images are compared with qualitative experimental
+ visualization. Larger condensation coefficient advances onset and increases predicted liquid fraction. The
+ authors acknowledge case 5 disagreement. The calibrated case is not an independent validation case.
+ p. 7 | Figs. 6–7; saturation onset: Equilibrium onset is stated as 294.97 K, 5.96 MPa; nonequilibrium onset as
+ 286.47 K, 5.31 MPa. The text references saturation pressure at a different temperature, 286.74 K, and says onset
+
+
+HZDR | Individual reading sets 06–07                                                                                     1
+<PARSED TEXT FOR PAGE: 2 / 6>
+ pressure is lower; the red marker in Fig. 6 appears above the saturation curve. Check same-temperature
+ saturation pressure and phase definition. Fig. 7 shows onset farther downstream with larger entropy ratio,
+ unlike the preceding prose.
+ p. 8 | Fig. 8; Table 2: Wilson-line comparisons show imperfect subcooling prediction. Sandia design conditions
+ are 7.678 MPa, 305.3 K, 3.53 kg/s, 75000 rpm, pressure ratio 1.818 and efficiency 66.38%. Clearance/exit width
+ is 0.254/1.954, approximately 13%. The geometry is reconstructed, not the complete tested assembly.
+ p. 9 | Figs. 9–10: Volute omitted; map comparison uses 50000 rpm and 7.687 MPa. Different pressure from the
+ design table does not by itself imply a typo. Prose defines pressure ratio in inverse order (inlet/outlet) relative to
+ plotted ratios greater than unity. Efficiency axis percent label uses fractional ticks.
+ p. 10 | Fig. 11; Table 3: Maximum predicted liquid fraction 2.91e-5 is 0.00291%; discussion cites Fig. 10 rather
+ than the phase contour in Fig. 11. Separate designed compressor has 26 kg/s, 8 to 24 MPa, 306.15 K and 25000
+ rpm, with reported choking and surge estimates 30.5 and 17.5 kg/s.
+ p. 11 | Figs. 12–13: Two-stage geometry and steady numerical maps at five speeds. Model excludes the volute;
+ steady CFD convergence does not independently demonstrate physical surge or choke boundaries.
+ p. 12 | Fig. 14; Table 4: Entropy column units appear to be J/(kg K) although magnitudes are kJ/(kg K). Case 5
+ printed 1.324/1.4336=0.92355, not printed ratio 0.936; the ratio instead implies 1.34185, close to the earlier
+ CoolProp result. Case 8 also conflicts with the earlier EOS audit. Entropy ratios depend on reference convention;
+ s-sc is invariant under a common shift.
+ p. 13 | Figs. 15–16: Predicted cavitation reduces relative choke flow for case 5, approximately 1.24 to 1.17 read
+ from curves; condensation slightly raises pressure ratio in some cases. Curves at different temperatures and
+ pressures do not establish a universal monotonic relationship with entropy ratio alone.
+ p. 14 | Figs. 17–18: Local density, acoustic speed and Mach number vary strongly near the blade leading edge.
+ Phase contour panels have different scales; similar colors cannot be interpreted as equal phase fraction.
+ Transonic local acceleration motivates the phase-change model.
+ p. 15 | Fig. 18 continued: Panels label vapor volume fraction even for gas-like inlet cases where condensation
+ would normally be plotted as liquid volume fraction; the blue far-field appearance warrants verification of the
+ phase variable. Case 9 legend reaches 0.676, far above other condensation panels; do not compare until variable
+ and scale are clarified. Case 10 contains a malformed mass-flow label.
+ p. 16 | Fig. 19; two-stage comparison: Higher-temperature case at 313.15 K and lower case at 306.15 K are said
+ to have comparable entropy; high-state pressure is not separately specified, and case 4 in Table 4 is 307.15 K.
+ The exact pair cannot be reconstructed without clarification. First-stage ratio approximately 1.95; absence of
+ second-stage phase change is a CFD prediction.
+ p. 17 | Conclusions: Conclusions state onset moves upstream as entropy approaches the critical value, consistent
+ with Fig. 7 and contrary to the earlier directional wording. Further aerodynamic-loss work is needed. No full
+ CFD input deck or local compressor phase-change measurements are provided.
+ p. 18 | References: Primary benchmark sources include Lettieri's nozzle experiments, Sandia compressor
+ experiments and Fluent methodology. These are upstream evidence sources, not additional validation tests
+ within this article.
+
+ B1R-02 — Zhu 2023 | 19 pages
+ DOI: 10.3390/app13010385 | source: applsci-13-00385.pdf
+ p. 1 | Abstract; licence: Designed 1 MWe-cycle compressor (40000 rpm, pressure ratio 2.5, 16.3 kg/s); measured
+ range 13.5–18 kg/s and pressure ratio near 2.0 at roughly 31000 rpm, not full design-speed validation. CC BY.
+ p. 2 | Fig. 1; Table 1: Architecture is labelled simple reheat but the schematic has one heater and one turbine
+ plus recuperator; this is a simple recuperated cycle in conventional terminology. Design heat input >5 MWth,
+ efficiency >21%, 550 C and 20 MPa turbine inlet; separate motor and hydraulic dynamometer rather than
+ electrical net-output demonstration.
+ p. 3 | Tables 2–3: 8 MPa, 35 C, 16.3 kg/s, PR 2.5, approximately 500 kW; stated optimal 49000 rpm reduced to
+ 40000 for mechanical reasons. Impeller radius 48 mm, 15 blades, trailing-edge height 3.5 mm, clearance 0.25
+ mm (7.14% of trailing-edge height, loosely described as near 10%). CFD omits volute.
+ p. 4 | Figs. 2–3: Impeller angle and thickness distributions support geometry reconstruction, not full CAD
+ equivalence. Simulated 40000 rpm design marker is near PR 2.6 and efficiency 0.829 at 16.5 kg/s, versus
+ nominal PR 2.5 in Table 2; distinguish target from model prediction.
+ p. 5 | Figs. 4–5: Real mechanical layout uses stepped labyrinth seal and angular-contact bearings; photograph
+ supports compactness claim. First bending critical speed stated above 40000 rpm, but later vibration limits test
+ speed. No modal test or rotor-dynamics curve provided.
+ p. 6 | Table 4; Fig. 6: Facility capability 40000 rpm, 25 kg/s, 800 kW, 10 MPa inlet, 22 MPa outlet. Diagram
+ distinguishes filling, lubrication, cooling and compressor circuits; rated capabilities do not imply simultaneous
+
+
+HZDR | Individual reading sets 06–07                                                                                      2
+<PARSED TEXT FOR PAGE: 3 / 6>
+ operation.
+ p. 7 | Figs. 7–8: CAD layout and test-loop diagram show buffer, surge tank, water cooler, heater and valves. Text
+ uses EV017 for vent while Fig. 8 labels PV017; similarly EV007/EV010/EV014 are yellow pneumatic symbols
+ despite EV prefix. Confirm instrument tags before reproducing control topology.
+ p. 8 | Tables 5–7; Eqs. 1–2: Pressure accuracy ±0.075% FS gives 0.0075 MPa inlet and 0.01875 MPa outlet;
+ PT100 ±0.15 C. Table 6 density range 400–1000 g/cm3 is physically inconsistent for CO2; likely kg/m3, but verify
+ instrument. Density uncertainty 0.002 g/cm3 equals 2 kg/m3. Mass reference 16 kg/s differs from design 16.3;
+ temperature normalization subtracts 273.13 rather than 273.15 (empirical normalization, not thermodynamic
+ absolute-temperature ratio). Total-to-total efficiency Eq. 2 uses enthalpy rise.
+ p. 9 | Fig. 9: Vibration limits target to 31000 rpm, 77.5% of design. Historical trace crosses gas, liquid-gas,
+ supercritical-liquid-like and subcritical-liquid regions as operating conditions change. Pressure/mass-flow points
+ near surge/choke are approached, not direct proof of dynamic instability thresholds.
+ p. 10 | Figs. 10–11: Map combines 30000, 31000 and 32000 rpm points, not a single fixed-speed map. Pressure
+ ratio approximately 1.77–1.97; efficiency peak about 0.8 but plotted uncertainty roughly ±0.1 absolute; source
+ explicitly cautions against quantitative analysis. Some plotted efficiency points have asymmetric implications
+ relative to fitted curve.
+ p. 11 | Fig. 12; Eqs. 3–4: Test inlet points are on liquid-like side of pseudocritical line, unlike nominal gas-like
+ design. Flow coefficient uses inlet volumetric flow divided by impeller exit area times tip speed; isentropic head
+ coefficient uses enthalpy rise/U2 squared. Density normalization mitigates but does not eliminate real-gas
+ similarity differences.
+ p. 12 | Figs. 13–14: Measured head coefficient approximately 0.38–0.46, flow coefficient 0.019–0.025; fitted
+ efficiency peak near 0.022–0.023, individual highest point near 0.024. Lower-bound peak efficiency 0.72 is
+ reported using measurement uncertainty; not a precise calibrated map.
+ p. 13 | Table 8; Fig. 15: Measured clearances 0.43 and 0.45 mm vs 0.25 mm nominal (72% and 80% increase).
+ Experimental and design head maps differ in clearance, inlet state, speed and volute inclusion; cannot isolate
+ effect of clearance from this comparison alone. Fig. 15 supports a sizable head deficit and narrowed measured
+ flow range.
+ p. 14 | Eq. 5; Fig. 16: Condensation-limit speed printed sqrt(h01-hlimit), whereas energy conservation for
+ negligible initial velocity gives sqrt(2*(h01-hlimit)) in SI units. Nomenclature uses kJ/kg, requiring conversion to
+ J/kg. Published expression is dimensionally scalable but has a factor-of-two ambiguity in squared speed. Fig. 16
+ comparison also confounds clearance and state. Text repeats gas-like region in two contrasting statements; likely
+ second should be liquid-like.
+ p. 15 | Figs. 17–18: Contour dryness predictions near choke and surge use different scales (0–1 vs about 0.85–1),
+ so colors cannot be compared directly. Fig. 17 marked points are 29000/30000/31000 rpm rather than Fig. 10
+ map's 30000/31000/32000; exact matching of points needs raw data. Local condensation is numerical, not
+ measured.
+ p. 16 | Figs. 19–20: Expansion-density curves illustrate stronger density decrease for liquid-like initial conditions.
+ Post-test impeller appears smooth in photograph; short tests do not establish fatigue life or absence of erosion
+ under extended condensation operation. Conclusions introduce 30000 ±1000 rpm rather than 31000 ±1000 rpm
+ stated earlier.
+ p. 17 | Conclusions; data statement: Confirmed compressor testing near 30000 rpm, not at 40000 rpm design.
+ Narrowing attributed to clearance and phase phenomena, but causal isolation is absent. Data availability not
+ applicable; no raw map time series in article.
+ p. 18 | Nomenclature; references: Enthalpies explicitly listed as kJ/kg and limit velocity as m/s, reinforcing Eq. 5
+ conversion requirement. Sandia and Park benchmark papers are also in corpus; avoid double-counting.
+ p. 19 | References; publisher note: References include Monge's acceleration-margin method and property-table
+ CFD numerical stability work. No further experimental details or independent uncertainty data supplied on this
+ page.
+
+ B1R-03 — Zhang 2025 | 21 pages
+ DOI: 10.3390/en18112986 | source: energies-18-02986.pdf
+ p. 1 | Abstract; licence: Recuperative loop with four manipulated variables, nominal pressure range 8–15 MPa
+ and temperature 70–150 C; abstract reports model comparison within 20%, not experimental proof of electrical
+ efficiency. CC BY.
+ p. 2 | Introduction: Review cites Sandia, Bechtel, TIT, KIER, TPRI and SWRI. Historical scale claims are
+ secondary and should not be treated as independently verified facility status. Source's reactor context differs
+ from industrial waste heat.
+
+
+
+
+HZDR | Individual reading sets 06–07                                                                                      3
+<PARSED TEXT FOR PAGE: 4 / 6>
+ p. 3 | Introduction; Section 2.1: Research motivation is whole-loop operating characteristics. Generic
+ turbine-based conceptual cycle is described before the actual valve-based apparatus; these two boundaries are
+ distinct.
+ p. 4 | Figs. 1–2: Conceptual layout uses compressor/turbine and helium heating. Actual rig uses three-piston
+ plunger pump, electric heater (15 kW maximum), two recuperators, refrigeration-assisted condenser and
+ expansion valve. Valve is not a work-producing turbine; numbered states differ from conceptual figure.
+ p. 5 | Table 1; Fig. 3: 99% CO2 purity; 220 kg/h flowmeter, 0.2% accuracy; PT100 class A; pressure range 0–100
+ MPa, accuracy 0.3% with unspecified basis. Five-minute pressure stability criterion alone cannot establish
+ thermal equilibrium or mass-inventory stationarity; example plateau lasts substantially longer.
+ p. 6 | Uncertainty equation; Tables 2–3: Printed root-sum-square expression squares sensitivity coefficients but
+ not the input uncertainty increments; dimensionally inconsistent if delta x is ordinary uncertainty. Table 2
+ pressure uncertainty 10 kPa is not explained by Table 1 accuracy: 0.3% of 100 MPa full scale would be 300 kPa,
+ while 0.3% of 12 MPa reading is 36 kPa. Reported 3.56% heat-duty uncertainty needs raw sensitivities. Max
+ cooling-water display 60%, 9.2 L/min; heater maximum 15 kW. Temperature 324.3 C for sensitivity tests needs
+ distinction from 150 C steady cases.
+ p. 7 | Tables 4–5: Sensitivity tests use 35 Hz, 55% valve, 58% heat, 11% cooling command initially. Thirteen
+ listed steady states span 9–14 MPa and 70–150 C, narrower than claimed broad 8–15 MPa and 60–160 C. Two
+ 65% cooling commands exceed 60% control range in Table 3; clarify range/actual setting.
+ p. 8 | Fig. 4: Cooling flow decreases strongly with increasing high-pressure setpoint; maximum plotted value
+ about 9.6 L/min also exceeds Table 3 9.2 L/min. Some low-flow error bars approach zero, so relative heat-duty
+ uncertainty can be large. Grouped cooling regimes co-vary with several other actuators.
+ p. 9 | Fig. 5; pressure analysis: 13 versus 14 MPa example at 100 C describes pump increase and valve decrease
+ in the wrong comparison direction: Table 5 shows 35 to 40 Hz and 42.5 to 37% when moving FROM 13 TO 14
+ MPa (5 Hz, 5.5 percentage points, not stated 5%/4%). Flow declines along that comparison. No isolated causal
+ inference from multi-actuator steady points.
+ p. 10 | Fig. 6; Table 6: High-side pressure decreases across recuperators but rises slightly across heater (13, 37
+ and 40 kPa). Such static pressure rises may reflect instrumentation, density/velocity changes or elevation; at
+ listed uncertainty they are not evidence of a heater providing compression work.
+ p. 11 | Figs. 7–8: Valve outlet and condenser outlet are below critical pressure for several operating points, so
+ not all loop states are supercritical. Cooling effects and varying valve/pump commands jointly determine
+ pressure response; 9-to-12 MPa comparison is not a same-actuator experiment.
+ p. 12 | Table 7; Fig. 9: Large low-temperature recuperator low-side pressure drop: 7.385−6.055=1.330 MPa at 9
+ MPa high-side condition, but condenser drop only 0.003 MPa. At 12 and 13 MPa condenser outlet slightly
+ exceeds inlet; differences within reported uncertainty. Heater outlet measured below internal maximum; 150 C
+ condition is not turbine/valve inlet temperature.
+ p. 13 | Figs. 10–11: Valve outlet temperature generally decreases with higher pressure for mode 2 but changes
+ across different cooling settings. Pressure drop near 4 MPa is plausible: 13.092−8.730=4.362 MPa at nominal
+ 13 MPa. Temperature decrease alone does not imply mechanical work; real-gas Joule–Thomson effect matters.
+ p. 14 | Figs. 12–13: Condenser outlet temperatures are generally below 31 C at high cooling flows, so
+ compressed-liquid or subcritical conditions occur. Prose says certain Fig. 13 values are higher than Fig. 12, but
+ plotted outlet temperatures at 10 and 11 MPa are below upstream recuperator outlet values. Distinguish
+ absolute values from trends.
+ p. 15 | Figs. 14–15: Plunger outlet and high-pressure recuperator temperatures generally rise with high
+ pressure. Control changes prevent interpretation as independent pressure sensitivity. High-pressure cold stream
+ enters the recuperators from the pump.
+ p. 16 | Figs. 16–17: Fig. 17 cold-side heat positive and hot-side negative; prose calls low-pressure side
+ heat-absorbing and high-pressure side heat-releasing, opposite the actual Fig. 2 topology (hot low-pressure
+ return releases heat). At 150 C/9 MPa the plotted cold-side duty about 4.9 kW exceeds hot-side magnitude about
+ 3.3 kW; needs state-point and loss/uncertainty reconciliation.
+ p. 17 | Fig. 18; Table 8: Heat duty is not identical to heat-exchanger effectiveness. The reported generally
+ greater hot-side heat magnitude conflicts with several plotted cases where cold duty is larger; stated -14% to
+ 20% mismatch cannot be confirmed for Fig. 17 150 C/9 MPa using either hot or cold denominator (approx 48%
+ or 33%). Table 8 reports valve apparent efficiencies 0.372, 0.210, 0.143 and potential work 0.219, 0.140, 0.095
+ kW; no shaft power measurement.
+ p. 18 | Section 3.6; Table 9 (12 MPa): Text says ideal entropy increases in isentropic expansion and refers to
+ ideal enthalpy rise; isentropic entropy is constant and ideal expansion enthalpy decreases. Adiabatic throttling
+ gives h_out≈h_in and no shaft work. RELAP5 comparison is steady state; heater 3708 vs 3268.5 W (11.853%),
+ condenser 3711.6 vs 3067.5 W (17.354%). Apparent global loop balance using heater + pump − condenser =
+ 296.4 W, not a validated loss budget.
+
+
+HZDR | Individual reading sets 06–07                                                                                  4
+<PARSED TEXT FOR PAGE: 5 / 6>
+ p. 19 | Table 9 (13 MPa); conclusions: Mass flow 0.025 vs 0.0294 kg/s implies 17.6% using rounded entries; table
+ 18.63% may reflect unrounded data. Recuperator power 1323.4 vs 1564.6 W gives 18.225%. Heater + pump −
+ condenser = 316.96 W from measured-column values; basis and losses unknown. Model error below 20% does
+ not imply transient validation.
+ p. 20 | Conclusion; data availability; nomenclature: Authors explicitly acknowledge valve substitution limits
+ overall thermodynamic performance claims. Data available upon reasonable request, but raw records, full
+ RELAP5 deck and exact valve-efficiency definition not provided in PDF. Use for thermal-hydraulic trends rather
+ than turbine efficiency or net-power validation.
+ p. 21 | References: Primary lineage includes Sandia demonstrations, Dostal and transcritical valve-based
+ waste-heat experiments. The bibliography does not provide the missing experimental time series or RELAP5
+ input files.
+
+ 3. Reproducible numerical ledger
+ The accompanying script evaluates each formula. Results include comparisons, dimensional
+ diagnostics, approximate labels and rechecks of earlier findings. Rechecks are not new independent
+ evidence; unresolved boundaries are not proof of an error. No new CoolProp run or CFD/transient
+ rerun is claimed.
+
+ B1R-01, p. 4: Nominal medium-to-fine grid refinement. (2293147/1176277)**(1/3) = 1.249225 1. [diagnostic]
+ Assumes equal domain volume and 3-D grids; not a complete GCI.
+ B1R-01, p. 4: Nominal coarse-to-medium grid refinement. (1176277/327124)**(1/3) = 1.532025 1. [diagnostic]
+ B1R-01, p. 5: Lee coefficient inverse timescale. 1e6/1e4 = 100 microseconds. [diagnostic] Nominal inverse
+ coefficient, not a measured phase-change time.
+ B1R-01, p. 5: Printed entropy ratio. 1634/1433.6 = 1.139788 1; printed/reference 1.13. [rounding/basis]
+ Conventional rounding is 1.14.
+ B1R-01, p. 8: Sandia clearance to exit-width ratio. 100*.254/1.954 = 12.99898 %. [diagnostic]
+ B1R-01, p. 10: Maximum liquid fraction in percent. 100*2.91e-5 = 0.00291 %. [diagnostic]
+ B1R-01, p. 10: Design pressure ratio. 24/8 = 3 1; printed/reference 3. [agreement]
+ B1R-01, p. 12: Case 5 entropy ratio. 1.324/1.4336 = 0.9235491 1; printed/reference 0.936. [discrepancy] Printed
+ entropy and printed ratio conflict.
+ B1R-01, p. 12: Case 5 entropy inferred from printed ratio. 1.4336*.936 = 1.34185 kJ/(kg K); printed/reference
+ 1.324. [discrepancy] Inferred value is not a corrected source value.
+ B1R-02, p. 3: Nominal clearance ratio. 100*.25/3.5 = 7.142857 %; printed/reference 10. [approximate label]
+ Trailing-edge blade height basis.
+ B1R-02, p. 3: Design tip speed. 2*pi*.048*40000/60 = 201.0619 m/s. [diagnostic]
+ B1R-02, p. 8: Inlet pressure sensor accuracy. 10*.00075 = 0.0075 MPa. [diagnostic]
+ B1R-02, p. 8: Outlet pressure sensor accuracy. 25*.00075 = 0.01875 MPa. [diagnostic]
+ B1R-02, p. 8: Density uncertainty conversion. 0.002*1000 = 2 kg/m3. [diagnostic]
+ B1R-02, p. 9: Target speed fraction. 100*31000/40000 = 77.5 %. [diagnostic]
+ B1R-02, p. 13: Leading edge clearance growth. 100*(.43/.25-1) = 72 %. [recheck]
+ B1R-02, p. 13: Trailing edge clearance growth. 100*(.45/.25-1) = 80 %. [recheck]
+ B1R-02, p. 14: Speed ratio from kinetic energy identity. sqrt(2) = 1.414214 1. [dimensional] If the enthalpy
+ difference is stagnation minus static and initial speed negligible; missing factor in printed Eq. 5.
+ B1R-03, p. 6: Pressure accuracy if full-scale basis. 100*1000*.003 = 300 kPa; printed/reference 10. [boundary
+ unresolved] Table 1 percentage basis unspecified; compare Table 2.
+ B1R-03, p. 6: Pressure accuracy if 12 MPa reading basis. 12*1000*.003 = 36 kPa; printed/reference 10.
+ [boundary unresolved]
+ B1R-03, p. 7: Cooling command above listed range. 65-60 = 5 percentage points; printed/reference 0.
+ [discrepancy]
+ B1R-03, p. 9: Pump frequency difference, 13 to 14 MPa. 40-35 = 5 Hz. [diagnostic] Table 5, prose reverses
+ comparison.
+ B1R-03, p. 9: Valve opening difference, 13 to 14 MPa. 37-42.5 = -5.5 percentage points. [diagnostic]
+ B1R-03, p. 12: LTR low-side pressure loss at nominal 9 MPa. 7.385-6.055 = 1.33 MPa. [diagnostic]
+
+
+
+
+HZDR | Individual reading sets 06–07                                                                                5
+<PARSED TEXT FOR PAGE: 6 / 6>
+ B1R-03, p. 13: Valve pressure drop at nominal 13 MPa. 13.092-8.730 = 4.362 MPa; printed/reference 4.
+ [approximate label]
+ B1R-03, p. 17: Approximate Fig.17 mismatch, hot-side denominator. 100*(4.9-3.3)/3.3 = 48.48485 %;
+ printed/reference 20. [plot diagnostic] Approximate readings, not digitized raw data. Published mismatch
+ convention is unspecified.
+ B1R-03, p. 17: Approximate Fig.17 mismatch, cold-side denominator. 100*(4.9-3.3)/4.9 = 32.65306 %;
+ printed/reference 20. [plot diagnostic]
+ B1R-03, p. 18: Heater power absolute relative deviation. 100*abs(3268.5/3708-1) = 11.85275 %;
+ printed/reference 11.85. [agreement]
+ B1R-03, p. 18: Condenser power absolute relative deviation. 100*abs(3067.5/3711.6-1) = 17.3537 %;
+ printed/reference 17.35. [agreement]
+ B1R-03, p. 18: Measured-column heater plus pump minus condenser. 3708+300-3711.6 = 296.4 W. [diagnostic]
+ Not a closed loss budget without consistent boundaries.
+ B1R-03, p. 19: Rounded mass-flow absolute relative deviation. 100*abs(.0294/.025-1) = 17.6 %;
+ printed/reference 18.63. [rounding/basis]
+ B1R-03, p. 19: LTR power absolute relative deviation. 100*abs(1564.6/1323.4-1) = 18.22578 %;
+ printed/reference 18.23. [agreement]
+ B1R-03, p. 19: Measured-column heater plus pump minus condenser. 3023.63+83.93-2790.60 = 316.96 W.
+ [diagnostic]
+
+ 4. Outstanding work and exact continuation point
+ 925 canonical pages in 42 publications remain open for this individual reading protocol. The master
+ register preserves every prior observation and identifies each pending page. The next priority is
+ Tong 2022 (B1R-08, page 1), followed by Kim 2026 and remaining open canonical records. Full
+ transient/CFD reproduction is a distinct milestone and may require raw data and model files. Earlier
+ presentation and source PDFs are unchanged.
+
+
+
+
+HZDR | Individual reading sets 06–07                                                                        6

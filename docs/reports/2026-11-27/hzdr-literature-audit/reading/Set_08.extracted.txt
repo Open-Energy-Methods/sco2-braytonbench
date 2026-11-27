@@ -1,0 +1,267 @@
+Source: HZDR_Full_Resolution_Reading_Set_08.pdf
+Representation: extracted report text, not original PDF; figures/layout not preserved.
+Status: historical audit, not new independent verification.
+
+<PARSED TEXT FOR PAGE: 1 / 5>
+ Full-resolution scientific reading: set 08
+ HZDR sCO₂ waste-heat recovery literature | 27 November 2026
+
+ Abstract
+ Three complete publications and 36 individually rendered pages were examined in this continuation.
+ Cumulative attested reading is 277/1166 canonical pages and 18/57 relevant publication records.
+ Original archive: 1,189 pages. Visual reading plus selected arithmetic checks is not full independent
+ mathematical or CFD reproduction.
+
+ 1. Findings and research implications
+ Tong (2022). The temperature trend in the abstract conflicts with the property tables and CFD plots.
+ Both metrics in Table 4 increase with mesh refinement, contrary to the prose; the small final
+ equivalent refinement ratios are not a formal GCI assessment. The nominal choking volume flow is
+ inconsistent between the temperature and pressure sweeps. Steady CFD divergence is not measured
+ surge or choke. The Sandia reference compressor is not the target 10 MW design.
+
+ Kim (2026). The measured compressor operates at a subcritical inlet and reaches the reported peak
+ efficiency, but the physical test loop is compressor–throttle–cooler, not a generating plant. Equation
+ 13 explicitly includes the factor of two in the condensation-limit velocity missing from Zhu 2023. The
+ Mach margin is an inlet calculation, not measured throat margin. Normalized performance and seal
+ curves cannot be reconstructed fully without proprietary data and geometry. The source reports a
+ short-duration component test, not lifetime reliability.
+
+ Nikitin (2006). Both heat-loss allocation fractions reproduce from Table 3, but their cold/hot ratio is
+ 1.825 rather than greater than two. The reported maximum power density needs clarification against
+ the external core dimensions and plotted duty. The pressure factor in Eq. 10 follows the Fanning
+ convention. Local heat-transfer correlations are fitted to CFD and overall heat-transfer
+ measurements and have distinct Reynolds validity ranges; they are not direct local measurements.
+
+ 2. Page-by-page observations
+ B1R-08 — Tong 2022 | 12 pages
+ DOI: 10.3390/machines10050359 | source: machines-10-00359.pdf
+ p. 1 | Abstract; introduction: Six inlet conditions for a centrifugal compressor in a nominal 10 MW context;
+ results are steady CFD, not new 10 MW machine measurements. Abstract temperature trend contradicts Tables
+ 5 and Fig. 7. CC BY 4.0.
+ p. 2 | Literature; property table rationale: Sandia, KAERI and CAS experiments are secondary context. REFPROP
+ table resolution is identified as important; the duplicated inlet-pressure wording in the Chen summary is
+ ambiguous.
+ p. 3 | Figs. 1–2: Density profiles for 7.5, 8.0 and 8.5 MPa show pronounced gradients. At pressure above critical,
+ crossing critical temperature is continuous in the single-fluid region, not a first-order phase transition. The
+ quasi-critical line is schematic.
+ p. 4 | Tables 1–2; Fig. 3: Nominal 75 kg/s, 16,500 rpm, 8 MPa, 308.15 K and ratio 2.0. Vaneless diffuser and eight
+ main/eight splitter blades; tip clearance 0.4 mm, outlet blade height 9.81 mm. Nominal cycle scale must not be
+ equated with measured compressor shaft power.
+ p. 5 | Table 3; Eqs. 1–2: Set 3 property grid (301 x 301, 1–40 MPa, 220–1000 K) selected. Steady SST RANS,
+ periodic one-eighth passage, prescribed outlet mass flow, adiabatic no-slip walls and y+ around 30. The reported
+ dissipation-rate unit m²/s² should be m²/s³ for epsilon. The actual interpolation method and near-critical grid
+ error need checking.
+ p. 6 | Fig. 4; Table 4: Text says pressure ratio decreases and efficiency first rises then falls with refinement; both
+ tabulated metrics increase monotonically. Selected 1.62 million grid differs from 1.93 million by 0.147% in ratio
+ and 0.05 percentage points in efficiency. Mesh sequence does not establish a formal GCI; equivalent 3D
+ refinement ratios for last three levels are only about 1.063 and 1.060. Sandia reconstructed validation geometry
+ is distinct from target compressor; reported overprediction 3.25–7.99%.
+
+
+
+
+HZDR | Individual reading set 08                                                                                          1
+<PARSED TEXT FOR PAGE: 2 / 5>
+ p. 7 | Figs. 5–6: Sandia comparison is systematically high and different from 10 MW design. At design mass flow,
+ text gives ratio 1.955 and efficiency 88.45%; Table 3 gives 87.95%, and Table 4 ratio 2.032 and efficiency
+ 89.33% for selected grid. Same nominal conditions appear inconsistent unless numerical setups differ.
+ p. 8 | Table 5; Fig. 7: Cooling at 8 MPa increases density and lowers Z; plotted pressure ratio rises as
+ temperature decreases. One sentence states the reverse and another contradicts the plotted wider mass-flow
+ range at lower temperature. Z= p/(rho R T) reproduces the printed property factors.
+ p. 9 | Fig. 8; surge and choke ranges: Volumetric-flow normalization reduces scatter relative to mass-flow maps;
+ BEP about 0.18 m³/s. Surge/choke inferred from steady CFD divergence, not measured rotating stall or
+ instability. Printed choking flows appear inconsistent with Fig. 8b ordering and stated narrowing of choking
+ margin on cooling.
+ p. 10 | Table 6; Fig. 9: At 308.15 K, density increases and Z decreases as inlet pressure rises from 7.5 to 8.5 MPa;
+ pressure-ratio curves shift upward. Text reverts to temperature rather than pressure when explaining changes in
+ operating range.
+ p. 11 | Fig. 10; conclusions: Higher pressure raises efficiency at equal volumetric flow in Fig. 10b; conclusion
+ item 2 instead says decreasing pressure gives liquid-like state. Nominal 8 MPa/308.15 K choke flow here is
+ 0.2189 m³/s versus 0.1988 m³/s on p. 9. Conclusion item 1 agrees with figure rather than abstract.
+ p. 12 | References: Primary Sandia report, REFPROP-table and compressor CFD sources are traceable; no
+ additional data or executable CFD model provided on this page.
+
+ B2-03 — Kim 2026 | 16 pages
+ DOI: 10.1016/j.energy.2026.141088 | source: 42fda9df-00b4-4ba2-b6d1-89f49cc15df6.pdf
+ p. 1 | Abstract; introduction: Experimental MW-scale centrifugal compressor for a 2 MWe partial-heating WHR
+ system; target inlet 28 °C, 8 MPa, 38,000 rpm, 2.79 pressure ratio and 70% peak efficiency. Abstract describes
+ operation through two-phase region but methods describe avoiding vapor dome.
+ p. 2 | Table 1; earlier facilities: Distinguishes prior kW tests from MW demonstrations and identifies seal,
+ condensation and stability challenges. Prior design and experimental claims are secondary evidence.
+ p. 3 | Table 2; scope: Table compares compressor and system power ratings, which are not interchangeable.
+ Study limits scope to compressor; turbine design reserved for future study. 2 MWe partial-heating system is a
+ proposed system design, not the measured complete cycle.
+ p. 4 | Fig. 1; Tables 3–4: Two exhaust exchangers and a recuperator in partial-heating layout. At 90% load each
+ engine provides 13.9 kg/s exhaust at 339.2 °C; three total 41.7 kg/s, consistent with rounded system inputs.
+ Reported compression power increase 6% at 31 °C, 11.4% at 33 °C is a model result.
+ p. 5 | Figs. 2–3; Table 5–6; Eqs. 1–5: Ebsilon design schematic gives about 2.118 MWe electrical output versus 2
+ MWe target. Dimensionless specific speed and tip speed equations require rotational units consistent with Balje
+ convention; N labeled rpm but U=pi D N requires rev/s, and Cp requires W not MW if SI. Detailed vendor
+ dimensions are not disclosed.
+ p. 6 | Table 7; Figs. 4–5; Eqs. 6–7: Final design 3.5 MW gross expander and 2.3 MW net shaft imply 1.2 MW
+ difference; design map distinct from actual measurements. Corrected mass flow formula requires absolute
+ temperature and pressure; ideal-gas-style correction is not generally complete near critical region. Rotor
+ photograph confirms integrated machine hardware, not turbine work validation.
+ p. 7 | Fig. 6–7; Eqs. 8–9: Air mechanical run test at rated speed; CO2 test rig has compressor, throttle and cooler.
+ Efficiency based on fluid enthalpy differences from REFPROP, not electrical-input efficiency. Rectangular input
+ uncertainties converted to standard uncertainty with z/sqrt(3); RSS assumes independence.
+ p. 8 | Figs. 8–9; Tables 8–9: Test range 4–8 MPa suction, 28–40 °C, discharge 11–22.3 MPa. Temperature
+ accuracy ±0.18 °C, pressure ±0.007 MPa, mass flow ±1.6%. Efficiency expanded uncertainty ±0.028 (4%
+ relative at 0.70); pressure ratio uncertainty below 0.15%. Startup trajectory goes around saturation dome, not
+ deliberately through coexistence.
+ p. 9 | Fig. 10; Eqs. 10–15: Two roughly six-hour tests, 3.5 h ramp and 2.5 h steady operation reported; figure is a
+ shorter plotted trace. Correct mass/energy Eq. 11 includes sqrt(2 delta h), as does condensation-limit Eq. 13,
+ corroborating the Zhu correction. Reference to Eq. 9 for iterative inlet state appears to mean Eq. 11. Margin
+ 0.268−0.205=0.063, or 23.51% of limiting Mach; throat geometry proprietary and true throat margin narrower.
+ p. 10 | Figs. 11–13: Measured inlet/outlet path around dome; Fig. 12 uses calculated stagnation/isentrope states
+ for condensation margin, not directly measured local Mach. Measured speed approximately 38,200–38,300 rpm,
+ slightly above rounded 38,000 rating. Published map data sparse at flow coefficient above 1.2.
+ p. 11 | Figs. 14–16: Normalized measured head, power and isentropic efficiency curves near BEP. Head and
+ power curves use separate normalized bases; raw data not tabulated. Efficiency 70% peak; relative efficiency
+ around 0.74 at normalized flow 1.2 corresponds to ~52% absolute, approximate plot reading only.
+
+
+
+HZDR | Individual reading set 08                                                                                        2
+<PARSED TEXT FOR PAGE: 3 / 5>
+ p. 12 | Fig. 17; Tables 10–11: Seal factory test uses normalized data; actual absolute leakage and limits not
+ disclosed. Comparison against CAS Zhu, Sandia and other machines mixes design/test data; Table 11 identifies
+ present compressor 1.3 MW and system 2 MW.
+ p. 13 | Scalability; conclusions: Subcritical inlet is liquid-like at 28 °C and 8 MPa; discharge supercritical.
+ Short-duration operation and mechanical tests are evidence of feasibility, not commercial system durability. Full
+ turbine and long-term industrial tests remain future work.
+ p. 14 | Nomenclature; acknowledgements: Vendor and KEPCO roles stated; nomenclature confirms N in rpm, h
+ in kJ/kg and W in MW, so SI conversions must be explicit in dimensionless and kinetic-energy equations.
+ p. 15 | Data availability; references: Authors lack permission to share data. Independent full compressor-map
+ regression, seal leakage curve and exact local throat-risk reconstruction are blocked by this limitation and
+ proprietary geometry.
+ p. 16 | References: Links the study to Zhu 2023, Sandia 2010 and Monje condensation-margin work. No
+ additional dataset or full-cycle test evidence supplied.
+
+ B2-01 — Nikitin 2006 | 8 pages
+ DOI: 10.1016/j.ijrefrig.2005.11.005 | source: e1494d71-db67-47f4-a317-cab12b226438.pdf
+ p. 1 | Abstract: Experimental PCHE performance: hot side 280–300 °C at 2.2–3.2 MPa; cold side 90–108 °C at
+ 6.5–10.5 MPa. Thus not all states are supercritical. Reported 300–650 W/m²K U, 1050 m⁻¹ compactness.
+ p. 2 | Eqs. 1–2; facility: Colburn j relation assumes heat-transfer/NTU conventions; cannot interpret pressure
+ drop as irrelevant just because absolute pressure is high. Test section nominal heat load 3 kW; pressure reducer
+ instead of turbine.
+ p. 3 | Figs. 1–2; Table 1: Core 71 x 76 x 896 mm, dry mass 40 kg; 144 hot and 66 cold zigzag semicircular
+ channels. Pressure sensor ±0.25% FS 13 MPa and differential ±0.15% FS 100 kPa. T-type ±0.5 °C, K-type ±1.5
+ °C, flow meter ±5% as stated. Sampling 0.5 Hz. Geometry from manufacturer.
+ p. 4 | Fig. 3; Table 2; Eqs. 3–8: Hot/cold zigzag angles and dimensions differ. Reported results specifically at
+ 280/108 °C despite broader inlet ranges. Enthalpy-based mean temperature difference Eq. 7 integrates 1/local
+ delta T, reducing to LMTD with constant capacity rates. Pressure assumed linear in transferred heat. Radiation
+ Eq. 8 requires absolute temperature.
+ p. 5 | Figs. 4–5; Eqs. 9–12: Losses estimated at 110–120 W by surface balance; 100–150 W by stream balances.
+ Eq. 10 uses Fanning pressure factor, four times smaller than Darcy for the same length/diameter and dynamic
+ pressure. Effectiveness Eq. 11 is a temperature-based approximation (hot stream identified as smaller capacity
+ rate). Signed stream duty conventions need care.
+ p. 6 | Table 3; Figs. 6–7; Eqs. 13–18: CFD no-loss duty 3534.3 W each; with loss hot 3572.5 and cold 3464.6 W.
+ Loss split 38.2/107.9=0.354 and 69.7/107.9=0.646, matching table; cold/hot ratio 1.825, not more than two as
+ described. U uncertainty ~20%. Reported maximum power density 4.4 MW/m³ does not reconcile with external
+ core volume and plotted ~4.2 kW unless another effective-volume definition applies.
+ p. 7 | Figs. 8–10; Eqs. 19–25: Local h correlations inferred from CFD and fitted to measured overall U with
+ exponents and coefficient ratio fixed; not direct local h measurements. Separate hot Re 2800–5800 and cold Re
+ 6200–12100 validity ranges; pressure factor decreases with Re. Hot/cold correlation coefficients reflect distinct
+ geometry.
+ p. 8 | Conclusions; references: MUSE wavy-fin model substitutes equivalent areas and adjusts Colburn j by 1.48;
+ agreement is calibration rather than blind validation. The 1050 m⁻¹ compactness and 4.4 MW/m³ density require
+ clear volume/area conventions before reuse.
+
+ 3. Reproducible numerical ledger
+ The accompanying script evaluates each formula. Results include comparisons, dimensional
+ diagnostics, approximate labels and rechecks of earlier findings. Rechecks are not new independent
+ evidence; unresolved boundaries are not proof of an error. No new CoolProp run or CFD/transient
+ rerun is claimed. The earlier EOS property checks are separate from the new algebraic checks.
+
+ B1R-08, p. 8: Z at 304 K, 8 MPa. 8e6/(683.31*R_CO2*304) = 0.2038501 -; printed/reference 0.204. [agreement]
+ Algebraic check from printed density; not an independent EOS evaluation.
+ B1R-08, p. 8: Z at 306 K, 8 MPa. 8e6/(620.55*R_CO2*306) = 0.2229996 -; printed/reference 0.223. [agreement]
+ Algebraic check from printed density; not an independent EOS evaluation.
+ B1R-08, p. 8: Z at 308 K, 8 MPa. 8e6/(436.24*R_CO2*308) = 0.3151563 -; printed/reference 0.315. [agreement]
+ Algebraic check from printed density; not an independent EOS evaluation.
+ B1R-08, p. 8: Z at 308.15 K, 8 MPa. 8e6/(419.09*R_CO2*308.15) = 0.3278935 -; printed/reference 0.328.
+ [agreement] Algebraic check from printed density; not an independent EOS evaluation.
+
+
+HZDR | Individual reading set 08                                                                                     3
+<PARSED TEXT FOR PAGE: 4 / 5>
+ B1R-08, p. 10: Z at 308.15 K, 7.5 MPa. 7.5e6/(272.97*R_CO2*308.15) = 0.4719505 -; printed/reference 0.472.
+ [agreement] Algebraic check from printed density; not an independent EOS evaluation.
+ B1R-08, p. 10: Z at 308.15 K, 8.5 MPa. 8.5e6/(612.12*R_CO2*308.15) = 0.2385242 -; printed/reference 0.239.
+ [agreement] Algebraic check from printed density; not an independent EOS evaluation.
+ B1R-08, p. 6: Equivalent 3D grid ratio. (1.62/1.35)**(1/3) = 1.062659 -; printed/reference 1.3. [diagnostic] 1.3 is
+ Celik recommended refinement ratio, not a published result from Tong.
+ B1R-08, p. 6: Equivalent 3D grid ratio. (1.93/1.62)**(1/3) = 1.060101 -; printed/reference 1.3. [diagnostic] 1.3 is
+ Celik recommended refinement ratio, not a published result from Tong.
+ B1R-08, p. 6: Pressure ratio finest vs selected relative difference. 100*(2.035-2.032)/2.035 = 0.1474201 %.
+ [diagnostic]
+ B1R-08, p. 6: Efficiency finest vs selected. 89.38-89.33 = 0.05 percentage points. [diagnostic]
+ B1R-08, p. 7: Selected grid ratio vs nominal map. 2.032-1.955 = 0.077 -. [boundary unresolved] Table 4 and p.7;
+ configuration or property-table differences may explain.
+ B1R-08, p. 7: Table 3 vs stated map efficiency. 88.45-87.95 = 0.5 percentage points. [boundary unresolved] Table
+ 3 set 3 vs Fig. 6 prose.
+ B1R-08, p. 8: Density decrease 304 to 308.15 K. 100*(683.31-419.09)/683.31 = 38.66766 %. [diagnostic]
+ B1R-08, p. 4: Nominal volumetric flow. 75/419.09 = 0.1789592 m3/s; printed/reference 0.18. [approximate label]
+ Compare nominal BEP prose p.8.
+ B1R-08, p. 11: Conflicting nominal choke volume flow. 0.2189-0.1988 = 0.0201 m3/s. [discrepancy] p.9 vs p.11 at
+ 8 MPa, 308.15 K.
+ B1R-08, p. 7: Nominal map high-flow endpoint volume flow. 89.92/419.09 = 0.2145601 m3/s. [diagnostic]
+ Reported mass-flow endpoint is not necessarily exact onset of choke.
+ B2-03, p. 4: Three engine exhaust mass flow. 3*13.9 = 41.7 kg/s; printed/reference 42. [rounding/basis] Table 3
+ vs Table 5 rounded system boundary.
+ B2-03, p. 6: Design outlet pressure. 8*2.79 = 22.32 MPa; printed/reference 22.3. [rounding/basis] Rounded
+ pressure ratio and test maximum.
+ B2-03, p. 6: Gross expander less net shaft power. 3.5-2.3 = 1.2 MW. [diagnostic] Difference includes any shaft
+ losses; not necessarily exact compressor shaft demand.
+ B2-03, p. 8: Standard pressure uncertainty. 0.007/sqrt(3) = 0.004041452 MPa. [diagnostic]
+ B2-03, p. 8: Expanded pressure-ratio relative uncertainty. 100*2/sqrt(3)*sqrt((.007/8)**2+(.007/22.3)**2) =
+ 0.1073411 %; printed/reference 0.15. [bound agreement] Two independent equal absolute pressure accuracy
+ limits, k=2; below stated bound.
+ B2-03, p. 8: Expanded efficiency relative uncertainty. 100*.028/.70 = 4 %; printed/reference 4. [agreement]
+ B2-03, p. 9: Condensation Mach margin. 0.268-0.205 = 0.063 -; printed/reference 0.063. [agreement]
+ B2-03, p. 9: Relative Mach margin. 100*(.268-.205)/.268 = 23.50746 %; printed/reference 24. [rounding/basis]
+ Relative to limiting Mach, not a measured throat margin.
+ B2-03, p. 10: Measured speed range spread. 100*(38300-38200)/38000 = 0.2631579 %. [diagnostic]
+ B2-03, p. 9: Velocity ratio if sqrt(2) omitted. sqrt(2) = 1.414214 -. [diagnostic] Comparison with Zhu 2023 Eq.5
+ under consistent enthalpy units.
+ B2-01, p. 3: Absolute inlet pressure accuracy. 13e6*.0025/1000 = 32.5 kPa. [diagnostic]
+ B2-01, p. 3: Absolute differential pressure accuracy. 100*.0015 = 0.15 kPa. [diagnostic]
+ B2-01, p. 3: Core external volume. 0.071*0.076*0.896 = 0.004834816 m3. [diagnostic]
+ B2-01, p. 6: Approximate plot maximum duty / external core volume. 4200/(0.071*0.076*0.896)/1e6 = 0.868699
+ MW/m3; printed/reference 4.4. [boundary unresolved] 4.2 kW approximate Fig.4 maximum; published power
+ density may use a different effective volume.
+ B2-01, p. 6: Volume implied by reported density and approximate duty. 4200/4.4e6 = 0.0009545455 m3.
+ [diagnostic] Diagnostic only; actual power-density basis unavailable.
+ B2-01, p. 6: Hot side heat loss allocation. (3572.5-3534.3)/107.9 = 0.3540315 -; printed/reference 0.354.
+ [agreement]
+ B2-01, p. 6: Cold side heat loss allocation. (3534.3-3464.6)/107.9 = 0.6459685 -; printed/reference 0.646.
+ [agreement]
+ B2-01, p. 6: Cold/hot heat loss contribution ratio. 69.7/38.2 = 1.824607 -; printed/reference >2. [discrepancy]
+ Narrative vs Table 3; allocation itself agrees.
+
+
+
+HZDR | Individual reading set 08                                                                                       4
+<PARSED TEXT FOR PAGE: 5 / 5>
+ B2-01, p. 6: Net heat loss from CFD table. 3572.5-3464.6 = 107.9 W; printed/reference 107.9. [agreement]
+ B2-01, p. 7: hot h at Re=4000. 2.52*4000**0.681 = 715.1603 W/m2/K. [diagnostic] In-range evaluation of
+ correlation; not a fit to raw data.
+ B2-01, p. 7: hot Fanning pressure factor at Re=4000. -1.402e-06*4000+0.04495 = 0.039342 -. [diagnostic] Do
+ not use as Darcy factor without multiplying by four.
+ B2-01, p. 7: cold h at Re=10000. 5.49*10000**0.625 = 1736.09 W/m2/K. [diagnostic] In-range evaluation of
+ correlation; not a fit to raw data.
+ B2-01, p. 7: cold Fanning pressure factor at Re=10000. -1.545e-06*10000+0.09318 = 0.07773 -. [diagnostic] Do
+ not use as Darcy factor without multiplying by four.
+
+ 4. Outstanding work and exact continuation point
+ 889 canonical pages in 39 publications remain open for this individual reading protocol. The master
+ register preserves every prior observation and identifies each pending page. The next priority is
+ Marchionni 2019 (B2-09, page 1), then Cheng 2021 (B3-03) and Katz 2021 (B3-04), followed by other
+ outstanding canonical records. Full transient/CFD reproduction is a distinct milestone and may
+ require raw data and model files. Earlier presentation and source PDFs are unchanged.
+
+
+
+
+HZDR | Individual reading set 08                                                                                5

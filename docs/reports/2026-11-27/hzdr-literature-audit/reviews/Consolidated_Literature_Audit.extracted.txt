@@ -1,0 +1,479 @@
+Source: HZDR_Consolidated_Literature_Audit.pdf
+Representation: extracted report text, not original PDF; figures/layout not preserved.
+Status: historical audit, not new independent verification.
+
+<PARSED TEXT FOR PAGE: 1 / 7>
+     Dynamic modelling and experimental analysis of sCO₂
+           Brayton cycles for waste-heat recovery
+ Consolidated literature audit · Batches 1–3 · Working research document
+
+ Abstract
+ The three acquisition batches contain 59 PDFs and one XML companion (1,189 PDF pages). This consolidation
+ includes a source/page manifest, a complete screenshot archive, 59 selected evidence plates, a claim-level source
+ synthesis, and 58 executable arithmetic and analytical checks. Of 31 checks with reference values, 26 agree at
+ declared tolerances and five require investigation; another 27 are derived diagnostics. Previous selected CoolProp
+ 8.0.0 runs are retained as historical numerical evidence, not represented as freshly executed here. The bibliographic
+ duplicate and an unrelated philosophy article are excluded from engineering synthesis; the 11 repeats of earlier
+ historical uploads are counted once within the present three-batch inventory. Exhaustive page-by-page scientific
+ reading and full model replication are not certified.
+
+ 1. Corpus and audit method
+ Batch 1: 19 PDFs / 381 pages, plus XML; Batch 2: 20 PDFs / 414 pages; Batch 3: 20 PDFs / 394 pages. Within the
+ three batches there are 58 distinct publication records (including the unrelated paper), giving 57 relevant records after
+ exclusion, not 57 independent experiments. Batch 1 identifiers are reconstructed as B1R-01 through B1R-19; B2/B3
+ identifiers preserved. The earlier 18-document collection is not added to this count. The PDF page number, not
+ journal pagination, is the locator.
+ All original PDFs were reopened, their hashes recalculated, and page images reused or regenerated. The page register
+ indexes text length and figure/table/numbered-expression mentions. These automated matches are navigation aids, not
+ a verified equation inventory. Five contact sheets containing one selected evidence page per PDF were visually
+ inspected. A selection plate is not a claim of full-resolution reading of all remaining pages. Original figures are
+ retained for private study; external reuse requires licence/third-party attribution review.
+
+ 2. Critical synthesis
+ Thermodynamic objective. For a finite sensible source, net power is the product of the heat captured and cycle
+ efficiency, not cycle efficiency alone. Manente and Fortuna [B3-14], Gotelip [B2-11], Yu [B3-10], Vivian [B3-11]
+ and Quoilin [B3-08] support this distinction within stated conditions. A recuperator may improve cycle efficiency
+ while reducing external heat uptake; the active pinch and source outlet constraint determine whether power improves.
+ Dynamic modelling. Model conserved mass and internal energy in finite volumes with real-fluid EOS; retain
+ pressure losses, thermal wall storage and shaft inertia. Use measured compressor and turbine maps where available.
+ Liese [B2-17] and Albright [B2-16] show simulated coupled cooler/inventory oscillations; Marchionni [B2-10]
+ provides component-informed inventory control. None proves the same ramp capability for the HZDR loop.
+ Near-critical operation. Span–Wagner [B3-20], Bell [B3-19], Tong [B1R-08], Xie [B1R-01] and Kim [B2-03]
+ motivate property derivatives and phase-aware compression. Z = p/(rho R T) is distinct from isothermal
+ compressibility. Subcritical temperature at supercritical pressure is not evidence of two-phase flow by itself.
+ Experimental boundaries. CARBOSOLA [B2-12, B2-19] includes measured thermal-hydraulic operation and
+ control-valve expansion in the reported CEEGS tests. The 200 kW and 20 kW abstract descriptions require
+ definition-level reconciliation. Do not confuse inferred expansion work with measured shaft output, or extrapolate
+ industrial 51 MW conceptual design to lab capacity.
+ Validation design. Separate calibration from withheld validation. Desideri [B3-09] fitted parameters from
+ steady-state data and imposed measured mass flow; Park [B2-08] includes measured and additional simulated cases.
+ Evaluate transient errors with predeclared windows, signal uncertainty, and time alignment. A component correlation
+ fit or CFD-to-CFD match is not independent experimental validation.
+
+ 3. Reproducible numerical audit
+
+
+HZDR literature evidence audit | 27 November 2026                                                                            1
+<PARSED TEXT FOR PAGE: 2 / 7>
+ The companion Python script uses the original tabulated inputs and explicitly identifies derived diagnostics. No new
+ CoolProp execution is claimed in this consolidation. Prior EOS runs (Batches 1–3) are cited separately below.
+ Arithmetic agreement does not reproduce an optimizer, CFD solver or control trajectory.
+
+   Source / PDF page    Check                                                                   Result
+
+   B3-14 / 15           Heat recovery efficiency at 400 C                                       17.768 percentage points vs 17.76; agrees
+
+   B3-14 / 15           Heat recovery efficiency at 500 C                                       21.805 percentage points vs 21.81; agrees
+
+   B3-14 / 15           Heat recovery efficiency at 600 C                                       24.613 percentage points vs 24.61; agrees
+
+   B3-14 / 15           Heat recovery efficiency at 700 C                                       26.72 percentage points vs 26.72; agrees
+
+   B3-14 / 15           Heat recovery efficiency at 800 C                                       28.523 percentage points vs 28.53; agrees
+
+   B3-15 / 13           simple source exergy inferred                                           17.541 MW; derived
+
+   B3-15 / 13           recompression source exergy inferred                                    17.536 MW; derived
+
+   B3-15 / 13           intercooling source exergy inferred                                     17.527 MW; derived
+
+   B3-15 / 13           reheat source exergy inferred                                           17.502 MW; derived
+
+   B2-13 / 21           pressure optimized absolute improvement                                 1.19 percentage points; derived
+
+   B2-13 / 21           temperature 1 optimized absolute improvement                            1.26 percentage points; derived
+
+   B2-13 / 21           temperature 2 optimized absolute improvement                            0.66 percentage points; derived
+
+   B2-16 / 13           IGV settling time reduction                                             71.558 %; derived
+
+   B2-08 / 10           power prediction error vs nominal experimental value                    -0.58333 %; derived
+
+   B2-15 / 4            branch mass flow closure                                                5.77 kg/s vs 5.77; agrees
+
+   B3-09 / 7            metal wall thermal capacitance                                          34500 J/K; derived
+
+   B2-18 / 7            recompressor enthalpy-derived power                                     1.5083 MW vs 1.99; investigate
+
+   B2-18 / 7            mixing-inferred recompressor outlet                                     559.52 kJ/kg vs 541.4; investigate
+
+   B1R-05 / 8           turbine pressure ratio from printed polynomial                          5.7281 - vs 3.0900004082829478;
+                                                                                                investigate
+
+   B2-11 / 9            regenerative vs simple                                                  39.904 % vs 35; investigate
+
+   B2-11 / 9            sequential vs regenerative                                              21.306 % vs 26; investigate
+
+ Manente Table 7: all five products reproduce at rounding precision. Chen Table 11 implies available-source exergy
+ about 17.5 MW in all four designs (small variation from rounded values). Albright Table 3 yields a 71.56% reduction
+ in settling time for the IGV comparison. Bianchi pressure ratio and Deng branch flow closure agree. Cheng nominal
+ Nu and f values are evaluated at Re 5,000, 10,000 and 15,000; the output ledger preserves the specific coefficient sets
+ and their applicability boundary.
+
+ 4. Discrepancy register and dispositions
+   Source                 Issue                                                         Disposition
+
+   B1R-05, p.8            Turbine polynomial and printed enthalpy sign; recompressor    Open: use independent consistent state solution; no
+                          states previously implied >100% adiabatic isentropic          silent correction.
+                          efficiency.
+
+   B2-18, p.7             State 7 h=541.40 kJ/kg implies 1.508 MW, not 1.99 MW.         Open: hypothetical reconciliation only; published
+                          Mixing closure requires h≈559.5 kJ/kg.                        outlet temperature and enthalpy cannot both be
+                                                                                        assumed correct.
+
+   B1R-01, p.12           Prior CoolProp entropy checks disagree for selected Table 4   Open: compare reference convention, transpositions,
+                          entries; critical entropy agrees.                             raw states.
+
+   B1R-08, pp.1,8–11      Contradictory wording on effect of temperature on pressure    Open: use original map and specified fixed-variable
+                          ratio.                                                        condition.
+
+
+
+HZDR literature evidence audit | 27 November 2026                                                                                             2
+<PARSED TEXT FOR PAGE: 3 / 7>
+   Source                 Issue                                                           Disposition
+
+   B2-11, p.9             35% and 26% narrative vs Table 9 maximum-power                  Open: may refer to different optimization points.
+                          comparisons 39.90% and 21.31%.
+
+   B2-12/B2-19, p.1       200 vs 20 kW demonstrator labels.                               Open: definitions and campaign configuration; not
+                                                                                          assumed typo.
+
+   B1R-03/B1R-12/B2-1     Physical expansion valve vs inferred expander work.             Resolved interpretation: distinguish
+   9                                                                                      thermal-hydraulic measurement from power
+                                                                                          prediction.
+
+   B3-11, p.4             R218 and RC318 critical pressures differ from prior EOS         Open: possible table errors; implementation impact
+                          run.                                                            not demonstrated.
+
+   B3-07, p.7             Earlier EOS compressor/turbine powers differ by roughly         Open: conventions, property model and rounding;
+                          −5/+5%; recuperator closure close.                              not classified as proven model error.
+
+   B3-03, p.6             Gas-constant pressure entropy decomposition not a general       Use EOS entropy differences for total exergy;
+                          real-fluid identity.                                            inspect decomposition assumptions.
+
+   B3-20, pp.70–71        Absolute h offset ≈506.78 kJ/kg in earlier EOS run.             Resolved: reference-state offset; compare
+                                                                                          differences.
+
+   B1R-07, p.7            Review screening figure vs prose exclusion count.               Open editorial discrepancy; not evidence of physical
+                                                                                          model error.
+
+   B3-18, p.1             Duplicate highlight wording with 30% and 50% dispersions.       Open editorial ambiguity.
+
+   B3-02                  Same DOI as B2-09, different bytes.                             Resolved: count once.
+
+   B1R-18                 Wrongly labelled unrelated philosophy PDF.                      Excluded; provenance retained.
+
+
+
+ 5. Source-by-source evidence and limitations
+ Each row names the selected plate, the scientific contribution and the outstanding boundary. This is a structured
+ research triage rather than an assertion that all equations of every source have been reproduced.
+
+   ID / source               Plate / DOI                        Evidence and limitation
+
+   B1R-01 Xie 2024           p. 12; 10.3390/en17040854          Near-critical compressor CFD. Table 4 and Fig. 14 separate inlet regimes;
+                                                                previously run EOS checks reproduced critical entropy but revealed several
+                                                                entropy-state mismatches. No nonequilibrium CFD rerun.
+
+   B1R-02 Zhu 2023           p. 10; 10.3390/app13010385         Measured compressor map. Figs. 10–11 show measured pressure ratio and
+                                                                efficiency; earlier EOS design-point power 469.4 kW at 80% efficiency.
+                                                                Nominal and measured tip clearance differ; do not transfer map without
+                                                                geometry and speed scaling.
+
+   B1R-03 Zhang 2025         p. 4; 10.3390/en18112986           Experimental loop. Figs. 1–2 distinguish nominal cycle from actual
+                                                                throttling-loop hardware. A valve is not a measured turbine. Earlier
+                                                                heater-duty check is a state-point consistency test only.
+
+   B1R-04 Qin 2023           p. 6; 10.3390/app13063566          Startup experiment and simulation. Fig. 2 shows distinct startup phases and
+                                                                compressor inlet state path. Compare exact phase definitions; previous phase-3
+                                                                venting interpretation remains conditional. Full trajectories and raw logs not
+                                                                reproduced.
+
+   B1R-05 Ma 2024            p. 8; 10.3390/en17061343           Dynamic waste-heat model. Table 2 and Eq. 15 exhibit pressure-ratio
+                                                                polynomial and turbine enthalpy-sign issues. Earlier EOS state audit indicates
+                                                                nonphysical inferred adiabatic recompressor efficiency. Do not adopt
+                                                                uncorrected inputs.
+
+   B1R-06 Marchionni         p. 3;                              High-grade WHR review. Technology-selection map compares power scales
+   2020                      10.1007/s42452-020-2116-6          and temperature bands; indicative, not a universal feasibility boundary.
+                                                                Secondary synthesis only.
+
+   B1R-07 Alenezi 2026       p. 7; 10.3390/en19215380           Compact HX review. Fig. 2 screening diagram and accompanying prose
+                                                                disagree by one exclusion in earlier audit. Correlation validity depends on
+                                                                geometry, orientation and thermal boundary conditions.
+
+
+
+
+HZDR literature evidence audit | 27 November 2026                                                                                              3
+<PARSED TEXT FOR PAGE: 4 / 7>
+   ID / source               Plate / DOI                       Evidence and limitation
+
+   B1R-08 Tong 2022          p. 9;                             Compressor CFD. Fig. 8 compares mass and volumetric flow maps.
+                             10.3390/machines10050359          Previously verified six EOS density/Z pairs. Wording on inlet temperature and
+                                                               pressure ratio requires reconciliation with plotted curves.
+
+   B1R-09 Danieli 2019       p. 4;                             Glass-furnace WHR. Comparison includes alternative ORC and Brayton
+                             10.1016/j.energy.2018.11.089      technologies; do not infer serial sCO2–ORC integration. Boundary conditions
+                                                               and economics are case-specific.
+
+   B1R-10 Mercangoz 2012     p. 4;                             Transcritical storage. Electrothermal storage charge/discharge concept, not
+                             10.1016/j.energy.2012.03.013      direct industrial WHR. Use only for component and storage integration
+                                                               background.
+
+   ID / source               Plate / DOI                       Evidence and limitation
+
+   B1R-11 Alsawy 2026        p. 8;                             Dynamic layout comparison. Predicted time responses depend on the selected
+                             10.1016/j.supflu.2026.106896      layouts and imposed disturbances. No independent simulation or measured
+                                                               validation reconstructed here.
+
+   B1R-12 Wang 2025          p. 4; 10.1016/j.apenergy.2025.1   All-regime control experiment. Experimental control apparatus and valve
+   control                   26027                             characteristics shown; separate measured loop response from hypothetical
+                                                               turbine work. No full map or controller rerun.
+
+   B1R-13 Glos 2021 slides   p. 8; report / no DOI captured    Industrial turbine design slides. Conceptual design study, not laboratory-scale
+                                                               measured output. Earlier EOS inferred 90.74% expansion efficiency using 51
+                                                               MW design target; not an independent experiment.
+
+   B1R-14 Singh 2025         p. 3; report / no DOI captured    CEEGS risk framework. FEP scoring and stochastic weighting quantify
+                                                               model-dependent prioritization, not empirical component failure probabilities.
+
+   B1R-15 Alami 2019         p. 5;                             Compressed-gas energy storage. Peripheral storage mechanism, not a Brayton
+                             10.1016/j.renene.2018.11.046      WHR experiment. Do not use its efficiency as direct cycle comparison.
+
+   B1R-16 Ayachi 2016        p. 5; 10.1016/j.applthermaleng.   Transcritical CO2 storage. Charging and discharging cycles with ground heat
+                             2016.07.063                       storage. Component energy balances are transferable, system performance is
+                                                               not.
+
+   B1R-17 Carro 2021         p. 5; 10.1016/j.applthermaleng.   Geological electrothermal storage. Coupled surface storage and reservoir
+                             2021.116813                       concept; modeled temperature glides and storage performance. Distinguish
+                                                               charge/discharge from direct WHR.
+
+   B1R-18 Cacciari 2005      p. 1; 10.2307/26459823            Excluded. Unrelated philosophy publication (misnamed carro2022); retained
+                                                               only for provenance.
+
+   B1R-19 McTigue 2020       p. 4; 10.1063/5.0032337           Pumped thermal storage. Charge/discharge round-trip framework; separate
+                                                               from WHR conversion efficiency and exclude from direct WHR comparisons.
+
+   B2-01 Nikitin 2006        p. 5;                             Experimental PCHE. Heat balance includes external loss; fit coefficients
+                             10.1016/j.ijrefrig.2005.11.005    restricted to geometry and test ranges. Friction-factor convention and heat-loss
+                                                               correction required.
+
+   ID / source               Plate / DOI                       Evidence and limitation
+
+   B2-02 Liu 2024            p. 2;                             Compressor review. Compressibility factor Z is not isothermal
+                             10.1016/j.energy.2024.131288      compressibility; do not equate Z tending to zero with incompressibility.
+                                                               Secondary source.
+
+   B2-03 Kim 2026            p. 10;                            Measured subcritical-inlet compressor. Measured performance supports
+                             10.1016/j.energy.2026.141088      operation with T below critical at pressure above critical. Prior fixed-endpoint
+                                                               EOS sensitivity reproduces direction but not entire map.
+
+   B2-04 Wright 2011         p. 15; report / no DOI captured   Sandia condensing cycle report. Condensing-mode test observations and
+                                                               modeling. Distinguish phase management and actual measured loops from
+                                                               hypothetical commercial efficiencies.
+
+   B2-05 Wright 2010         p. 54; report / no DOI captured   Sandia foundational loop report. Compressor design and measured map
+                                                               section provides benchmark candidates. Detailed data extraction, map
+                                                               interpolation and uncertainty required before numerical reproduction.
+
+
+
+
+HZDR literature evidence audit | 27 November 2026                                                                                             4
+<PARSED TEXT FOR PAGE: 5 / 7>
+   ID / source              Plate / DOI                        Evidence and limitation
+
+   B2-06 Bianchi 2019       p. 5;                              Brunel facility. Tables 3–5 identify design pressure ratio and instrument
+                            10.1016/j.egypro.2019.02.109       specifications. Recalculated 1.7 pressure ratio and Coriolis absolute error at
+                                                               nominal flow; facility design is not full performance demonstration.
+
+   B2-07 Bae 2016           p. 9; 10.1016/j.applthermaleng.    Near-critical transient test. Fig. 18–21 show measured and simulated response.
+                            2016.01.075                        Earlier rounded state pairs imply apparent negative enthalpy change; not
+                                                               sufficient to establish experimental physical violation.
+
+   B2-08 Park 2018          p. 10;                             MARS / SCIEL validation. Table 8 compares 1.193 kW predicted with 1.2 kW
+                            10.1016/j.energy.2017.12.092       nominal experiment (range 1.1–1.35 kW). Additional bypass scenarios are
+                                                               predictions, not necessarily measured tests.
+
+   B2-09 Marchionni 2019    p. 6; 10.1016/j.applthermaleng.    Transient PCHE. Tables compare 1D model against manufacturer and CFD
+                            2019.114190                        outputs. Prior duty differences within roughly 0.51%; not independent
+                                                               transient experimental validation.
+
+   B2-10 Marchionni 2021    p. 2; 10.1016/j.applthermaleng.    Brunel inventory control. Fig. 1 facility; Table 6 wall thermal time constants.
+                            2020.116214                        Recuperator/heater time-constant ratio 4.68. System simulations
+                                                               component-informed; parasitics excluded.
+
+   B2-11 Gotelip 2022       p. 9;                              CARBOSOLA optimization. Table 9 maximum power and narrative
+                            10.1016/j.energy.2022.123734       percentage comparisons do not match directly. Different Pareto points are
+                                                               possible; do not silently correct author text.
+
+   ID / source              Plate / DOI                        Evidence and limitation
+
+   B2-12 Unger 2024         p. 4; report / no DOI captured     CARBOSOLA facility. Figs. 3–5 equipment layout and instrumentation.
+                                                               Charging / CEEGS campaign context, not proof of a specific future WHR
+                                                               loop. Physical control-valve expansion distinction.
+
+   B2-13 Kang 2026          p. 8; 10.1016/j.applthermaleng.    Thermal inertia. Table 5 modeled efficiency gains 1.19, 1.26, 0.66 percentage
+                            2026.131639                        points; effect of wall thickness on settling is model-dependent. No full
+                                                               geometry or transient rerun.
+
+   B2-14 Wang 2021          p. 4;                              Control review. Classifies architectures and manipulated variables; useful for
+                            10.1016/j.egyai.2021.100078        study design, not independent experiments or current operational guarantees.
+
+   B2-15 Deng 2019          p. 5;                              Recuperator disturbance model. Table 2 flow closure passes; recompressor
+                            10.1016/j.energy.2019.05.074       flow fraction 0.40035. Sinusoidal disturbances and heat-transfer model results
+                                                               remain simulated.
+
+   B2-16 Albright 2023      p. 12; 10.1016/j.apenergy.2023.    Oscillation mitigation. Table 3 IGV vs baseline average offset and 2% settling
+                            121922                             time; reductions 49.18% and 71.56%. Simulated controller comparison, not
+                                                               experimental proof.
+
+   B2-17 Liese 2020         p. 8; 10.1016/j.apenergy.2020.1    10 MW startup/load-following. 7.5% nominal load/min gives ideal 8 min
+                            15628                              commanded 4–10 MW ramp. Actual constraints, settling and start/stop are
+                                                               distinct. Simulation with component-informed HX.
+
+   B2-18 Olumayegun and     p. 8; 10.1016/j.fuel.2019.03.078   Cement WHR model. Tables 2–3, PDF p. 7: enthalpy and mixing checks
+   Wang 2019                                                   conflict at recompressor outlet. Earlier CoolProp state reconstruction agrees
+                                                               for seven of eight distinct states. Full model not recreated.
+
+   B2-19 Unger 2025         p. 6;                              HZDR discharge experiment. Eq. 4 uses expansion-power term although
+                            10.17185/duepublico/83305          physical expansion is by control valves. Report measured
+                                                               temperatures/pressures and thermal-hydraulic results separately from inferred
+                                                               power.
+
+   B2-20 Guille 2026        p. 9; 10.1016/j.ijheatmasstransf   HZDR PCHE optimization. Table 5: reference cost share and volumetric duty
+                            er.2025.127918                     reproduce. One-dimensional correlation-based optimization, not manufactured
+                                                               optimized exchanger validation.
+
+   B3-01 Wang 2025          p. 17; 10.1016/j.ijheatmasstrans   HT deterioration experiments. Table 2 reports 95.76% within ±15% for upper
+                            fer.2024.126444                    wall selected fit. Dataset scope, stratification, orientation and independent test
+                                                               split must be retained. No raw refit.
+
+   ID / source              Plate / DOI                        Evidence and limitation
+
+   B3-02 Marchionni 2019    p. 6; 10.1016/j.applthermaleng.    Duplicate of B2-09. DOI match despite different binary file; exclude from
+                            2019.114190                        independent evidence count.
+
+
+HZDR literature evidence audit | 27 November 2026                                                                                                5
+<PARSED TEXT FOR PAGE: 6 / 7>
+   ID / source              Plate / DOI                         Evidence and limitation
+
+   B3-03 Cheng 2021         p. 6; 10.1016/j.applthermaleng.     PCHE exergy experiment. Real-fluid entropy derivative is required; pressure
+                            2021.116882                         decomposition needs scrutiny. Table 6 nominal correlations evaluated at three
+                                                                Reynolds numbers within common range; not raw-data refit.
+
+   B3-04 Katz 2021          p. 5; 10.1016/j.ijheatmasstransf    Experimental CO2/He PCHE. CT reconstructed geometry and uncertainty data
+                            er.2021.121089                      support careful hydraulic diameter/area definitions. Fit performance applies to
+                                                                tested zigzag configuration.
+
+   B3-05 Celik 2008         p. 2; 10.1115/1.2960953             CFD discretization. Table 1 all three GCI examples independently reproduced,
+                                                                including oscillatory convergence. GCI is numerical uncertainty indicator, not
+                                                                experimental validation.
+
+   B3-06 Moffat 1988        p. 2; report / no DOI captured      Measurement uncertainty. RSS for independent inputs; correlated
+                                                                measurements require covariance. Apply propagation to measured pressure,
+                                                                temperature and flow through the EOS; use nonlinear propagation near critical
+                                                                region.
+
+   B3-07 Hou 2018           p. 7; 10.1016/j.enconman.2018.      Combined sCO2–ORC. Earlier EOS reconstruction finds close recuperator
+                            01.051                              heat balance but mismatched turbine/compressor power; investigate efficiency
+                                                                conventions. Mixture optimization not reproduced; not confirmed HZDR
+                                                                configuration.
+
+   B3-08 Quoilin 2011       p. 7;                               ORC dynamic control. Cycle efficiency × heat-recovery factor explains
+                            10.1016/j.apenergy.2011.01.015      finite-source optimum. Rounded table products checked; complete predictive
+                                                                control simulation not reproduced.
+
+   B3-09 Desideri 2016      p. 7;                               ORC experimental validation. PDF p.7: 36 steady-state points used for
+                            10.1016/j.energy.2016.09.004        parameter fitting, measured mass flow imposed as input; HTCs slightly tuned
+                                                                to initial points. Open-loop transient comparison valuable but not full
+                                                                independent pump/flow prediction.
+
+   B3-10 Yu 2015            p. 6;                               Pinch-based ORC selection. Earlier predictor example reproduced for
+                            10.1016/j.energy.2015.02.059        R227EA and R600a. Analytical two-candidate pinch method bounded by
+                                                                assumptions; distributed pinch checks needed for real property profiles.
+
+   B3-11 Vivian 2015        p. 4;                               Fluid and layout optimization. Table 1 R218 and RC318 critical pressures
+                            10.1016/j.apenergy.2015.07.005      differ significantly from prior CoolProp checks. Do not infer optimization
+                                                                code used those values without implementation evidence.
+
+   ID / source              Plate / DOI                         Evidence and limitation
+
+   B3-12 Quoilin 2013       p. 5; 10.1016/j.rser.2013.01.028    ORC market/technology review. Historical commercial and component data.
+                                                                Do not treat 2013 prices or market state as current.
+
+   B3-13 Lecompte 2015      p. 4; 10.1016/j.rser.2015.03.089    ORC layout review. Thermodynamic benefit must be assessed with cost,
+                                                                operating limits and uniform boundaries; not all architectures experimentally
+                                                                demonstrated.
+
+   B3-14 Manente 2019       p. 15; 10.1016/j.enconman.2019      Dual-expansion WHR. Table 7 overall heat recovery efficiencies reproduce
+                            .111777                             from cycle efficiency × heat recovery effectiveness. Pressure-loss cases
+                                                                separately reported; no full optimizer recreated.
+
+   B3-15 Chen 2023          p. 13; 10.1016/j.applthermaleng     Marine gas turbine off-design. Table 11 net power/exergy efficiency gives
+                            .2023.121295                        near-common source exergy across layouts. Rankings depend on source
+                                                                variation and design assumptions; no universal 55% rule.
+
+   B3-16 Wang 2025          p. 3; 10.1016/j.ijheatfluidflow.2   Gas turbine WHR review. Distinguishes standalone vs combined CO2
+   review                   025.109874                          configurations. Secondary review; verify key claims against primary studies
+                                                                before reuse.
+
+   B3-17 Ahn 2015           p. 3; 10.1016/j.net.2015.06.009     sCO2 technology foundations. Fig. 3 compressibility factor vs temperature; do
+                                                                not confuse Z with compressibility. Historical facility status and cycle
+                                                                comparisons, not present-day guarantee.
+
+   B3-18 Crespi 2017        p. 1;                               Cycle classification review. 42 standalone and 38 combined categories;
+                            10.1016/j.apenergy.2017.02.048      heterogeneous boundaries preclude universal rankings. Highlights duplicate
+                                                                wording with different dispersion figures.
+
+
+
+
+HZDR literature evidence audit | 27 November 2026                                                                                               6
+<PARSED TEXT FOR PAGE: 7 / 7>
+   ID / source              Plate / DOI                 Evidence and limitation
+
+   B3-19 Bell 2014          p. 2; 10.1021/ie4033999     CoolProp methods. Helmholtz derivative framework and transport-property
+                                                        limitations. Current property backend/version must be recorded; 2014 feature
+                                                        list is historical.
+
+   B3-20 Span Wagner        p. 70; 10.1063/1.555991     CO2 EOS reference. Table 35 prior eight-state EOS checks reproduce
+   1996                                                 densities; h reference offset about 506.78 kJ/kg. Same underlying EOS means
+                                                        implementation consistency, not independent experimental validation.
+
+
+
+ 6. Verification and validation work plan
+ For the proposed doctoral topic, prioritize: (i) real-fluid state and derivative verification against Span–Wagner,
+ including reference conventions; (ii) energy/mass-conserving steady cycle and distributed HX component tests; (iii)
+ measured component maps with geometry and uncertainty; (iv) transient finite-volume mass and energy
+ accumulation, wall and rotor states; (v) independent validation on withheld measured disturbances and operating
+ points; (vi) controls with actuator/sensor limitations, oscillation and phase-margin investigation; (vii) uncertainty
+ propagation from calibrated instruments and discretization refinement. Distinguish prescribed-source and coupled
+ topping-process disturbances.
+ Model qualification requires raw time series, component geometries and maps, initial states, heat losses, controller
+ parameters and exact numerical settings. These cannot be inferred merely from plots. Some can be digitized with
+ explicit resolution and uncertainty, but digitization is not acquisition of raw measurements. No full CFD, DAE or
+ proprietary-map reproduction is claimed.
+
+ 7. Presentation implications
+ Keep the independently checked ORC v5 main presentation frozen. Use B3-10, B3-11, B3-08 and B3-14 to support
+ finite-source matching and explain why the optimum differs from maximum thermal efficiency. B2-12/B2-19 support
+ facility and instrumentation questions; distinguish valve-based experiments from measured electricity. B3-07 is
+ evidence of a literature-proposed serial architecture, not evidence that the vacancy requires one. Use original
+ reconstructed plots or licensed source figures with precise figure numbers, pages and attribution.
+
+ 8. Deliverable boundaries
+ Complete: 59 PDF / 1,189-page inventory, screenshot archive, selected plate atlas, executable 58-check ledger, source
+ triage and discrepancy register. Partial: full-resolution scientific inspection, exhaustive equation-by-equation review,
+ raw-data extraction, independent transient/CFD reproduction, per-figure external-use clearance. The earlier
+ 18-document collection is not re-audited here. Earlier CoolProp numerical results were not rerun in this turn. No final
+ doctoral-level qualification or literature completeness claim is warranted.
+
+
+
+
+HZDR literature evidence audit | 27 November 2026                                                                                      7

@@ -1,0 +1,226 @@
+Source: HZDR_Full_Resolution_Reading_Set_09.pdf
+Representation: extracted report text, not original PDF; figures/layout not preserved.
+Status: historical audit, not new independent verification.
+
+<PARSED TEXT FOR PAGE: 1 / 4>
+   Full-resolution scientific reading: Set 09
+   sCO2 waste-heat recovery | PCHE experiments, reduced-order models and exergy
+   27 November 2026 | HZDR research preparation | Internal academic audit
+
+   Abstract
+   Three canonical publications (43 pages) were individually rendered at 144 dpi and visually inspected. The
+   executable ledger contains 83 arithmetic, definition and diagnostic evaluations; 12 agree with explicitly
+   compared source values, 57 are derived diagnostics, six are comparison discrepancies, three definition
+   discrepancies, two definition cautions, two approximate comparisons and one sign caution. The cumulative
+   individual reading coverage is 320/1,166 canonical pages and 21/57 records. No new reference-EOS
+   calculations, CFD runs or independent model fitting are claimed.
+
+   1. Marchionni et al. (2019)
+   The 1-D GT-SUITE model compares against a short 3-D CFD channel case; five OEM operating points
+   calibrate full-scale multipliers. The supplied transient input trajectories are taken from prior literature,
+   rather than validating predicted transients against the target exchanger. The overall U agreement of 2%
+   does not capture the local cold-side midpoint difference of +13.68% and hot-side difference of -2.94%.
+
+   Quantity (source pp. 6-7)                            Recomputed                    Published summary
+
+   Hot-side pressure drop mean relative error           1.006%                        1.1%
+
+   Cold-side pressure drop mean relative error          1.067%                        2.2%
+
+   Cold-side maximum relative error                     1.887% (case 3)               5.7% (case 4)
+
+   Cold-side case 4 error                               0.543%                        5.7%
+
+   Heat duty mean relative error                        0.332%                        1.2%
+
+   These checks use rounded Table 7 data and absolute error normalized by OEM value. Unreported precision
+   or an alternative aggregation could alter the summary, but the discrepancy for case 4 is too large to
+   reconcile by ordinary rounding alone.
+   Page 9: density changes 247 to 167 and 150 to 107 kg/m3 correspond to 32.39% and 28.67% density
+   reductions but 47.90% and 40.19% specific-volume increases. The plotted starting densities also appear
+   lower than the text values; no exact plot digitization is claimed. A rigid exchanger does not expand by
+   those specific-volume percentages.
+
+   2. Cheng et al. (2021)
+   The two independent CO2 loops provide experimental steady-state component measurements. Equation 5
+   defines Nu using overall U, rather than a local convective h. Table 6 states CW/PL=6, but the disclosed 1.5
+   mm width and 9 mm pitch imply 1/6. Equation 6 yields half the conventional Fanning factor when
+   rho_bar=(rho_i+rho_o)/2 and G=m/A. Preserve the paper-specific definition; do not directly apply its f
+   correlations in a standard pressure-drop equation.
+   The entropy integral in Eq. 13 is positive R dp/p integrated inlet to outlet; it is negative for a pressure
+   decrease. The ideal-gas expression has a minus sign, while the real-fluid derivative is - (dv/dT)_p. The total
+   entropy balance in Eq. 9 is a separate calculation. The reported exergy loss drop from 9.46 to 4.81 kW
+   reproduces as 49.154%. No full independent entropy partition is possible from the aggregated plots alone.
+
+
+
+
+HZDR literature audit | Set 09                                                                                      1
+<PARSED TEXT FOR PAGE: 2 / 4>
+   3. Katz et al. (2021)
+   Internal pressure/temperature ports isolate core from headers; tomography verifies top-view geometric
+   features, but not channel depth or cross-sectional roundness. The Fanning formula in Eq. 4 is
+   conventionally defined. The printed SSE definition after Eq. 6 is centered sum of squares of the model
+   outputs, not residual SSE; Eq. 11 does minimize squared resistance residuals. Eq. 14 and Fig. 8 reverse the
+   assignments of the two helium SSE values. Table 7 labels appear transposed relative to the explicit Nusselt
+   correlations in Fig. 13. Eq. 1 lacks a minus sign if heat leak is defined as outward positive during
+   cooldown. These are printed-form issues, not established bugs in the actual MATLAB implementation.
+
+   Appendix A8 diagnostic                                      Result
+
+   Complete sequential row IDs                                 102/102
+
+   Arithmetic mean heat-leak ratio                             0.8694118% (reported 0.87%)
+
+   Maximum heat-leak ratio                                     3.01% (reported approximately 3%)
+
+   Non-core heat fraction, from rounded Qcore/Qtot             10.40-20.06%; mean 13.70%
+
+   Exactly identical pairs at printed precision                (59,60), (63,64), (65,66), (70,71), (97,98), (99,100)
+
+   Identical rounded rows are not proof of duplicate acquisition. Group these and near-identical operating
+   points when selecting validation sets. Reported parity is fit-to-training-data, and the heat transfer parity plot
+   compares thermal resistance LMTD/Q. The authors describe header pressure losses around 28-34%; this is
+   geometry-specific. Header geometry is not disclosed. Full independent fitting requires the raw distributed
+   temperature and pressure profiles; Table A8 supplies useful aggregate data but not all the polynomial
+   inputs.
+
+   4. Research implementation decisions
+   Use distributed finite-volume mass and energy storage with wall thermal capacitance. Maintain explicit
+   Darcy/Fanning conversion, and track whether heat-transfer coefficients are local film values or global U.
+   Compare pressure losses using an agreed core/header and geometry boundary; retain a separate
+   experimental uncertainty budget. Fit only on designated calibration conditions and assess independent
+   transient data, not the same calibration points. These are audit-derived recommendations, not a proposed
+   CARBOSOLA configuration.
+
+   5. Coverage and limitations
+   All 43 source pages were individually opened as rendered images. The 144 dpi source images are indexed
+   separately, and the cumulative register preserves earlier checkpoints. The complete corpus remains
+   unfinished: 846 canonical pages and 36 publication records remain. No full CFD rerun, original solver
+   reproduction, raw-time-series regression, or new CoolProp calculation is claimed. Restrictive source-page
+   screenshots remain for private review; external reproduction rights have not been established.
+
+   References
+   [1] Marchionni M. et al. Applied Thermal Engineering 161 (2019) 114190. DOI:
+   10.1016/j.applthermaleng.2019.114190.
+   [2] Cheng K. et al. Applied Thermal Engineering 192 (2021) 116882. DOI:
+   10.1016/j.applthermaleng.2021.116882.
+   [3] Katz A. et al. International Journal of Heat and Mass Transfer 171 (2021) 121089. DOI:
+   10.1016/j.ijheatmasstransfer.2021.121089.
+
+
+
+
+HZDR literature audit | Set 09                                                                                         2
+<PARSED TEXT FOR PAGE: 3 / 4>
+   Appendix: individual-page reading record
+   B2-09 | Marchionni 2019
+   p. 1: Graphical abstract; abstract. Distinguish the 1-D/3-D numerical comparison, manufacturer calibration, and simulated
+   transient responses. CC BY 4.0 paper.
+   p. 2: Nomenclature; introduction. Fanning factor explicitly defined. Prior Nikitin 4.4 MW/m3 value repeated, not independent
+   evidence. Motivation for real-fluid property variation and reduced models.
+   p. 3: Tables 1-3; Figs. 1-2. Periodic and symmetry boundaries on half-channels, standard k-epsilon wall functions, y+ 15-50.
+   Hydraulic diameter checks from area and perimeter; final grid ratio about 1.26. REFPROP DLL in Fluent.
+   p. 4: Fig. 3; Eqs. 1-4; Table 4. 80 subvolumes, wall thermal masses with axial conduction. Fanning f/2 in Gnielinski is
+   equivalent to Darcy f/8. Calibration by least squares; elementary comparison uncalibrated. 3.4 mm selected.
+   p. 5: Figs. 4-6. Short 272 mm benchmark gives large approach temperature, unrepresentative of full recuperator. 24 h versus 5 s
+   on different processors. Local HTC discrepancies and entry effects remain.
+   p. 6: Tables 5-7; section 4.1. Full exchanger 42 plates x 54 channels, C1=1.1 C2=1.2 fitted on five OEM conditions. No
+   separate withheld cases identified. Text calls both sets of outlet temperatures hot side; Fig. 4 clarifies second is cold.
+   p. 7: Section 4.2-4.3. Table 7 summary errors do not match displayed values under mean absolute relative error. Off-design
+   map trade-off: increasing flow raises duty and pressure loss. Transient boundary conditions borrowed from reference 36;
+   outputs are simulations.
+   p. 8: Fig. 7; startup. Maps span 1.57/2.09/2.62 kg/s, varying maximum pressure and temperature. Performance at 125 bar and
+   350 C is modelled; no independent pressure sweep validation. Initial flow not zero.
+   p. 9: Fig. 8; sections 4.3.1-2. Text density decreases are described as volume expansions, which is mathematically wrong for
+   specific-volume increase. Initial plotted density values also appear lower than stated text endpoints. Startup has prescribed
+   inputs.
+   p. 10: Fig. 9; conclusion. Shutdown output traces simulated. Claim of only 2% comparison difference refers to overall U, not
+   local HTC or pressure loss. No thermo-mechanical stress simulation shown.
+   p. 11: Fig. 10; acknowledgments. Speed-ramp scenario driven by prescribed inlet conditions; no closed-loop controller
+   validation. Additional data available by contacting authors; supplementary material cited.
+   p. 12: References. References include REFPROP, GT-SUITE theory, Gnielinski, Nikitin and Clementoni startup data. No
+   additional benchmark data on this page.
+
+   B3-03 | Cheng 2021
+   p. 1: Abstract; introduction. Measured recuperator thermal-hydraulic performance with two CO2 loops, not generating plant.
+   Exergy analysis and empirical correlations; all-rights-reserved source.
+   p. 2: Nomenclature; section 2.1. Rig capability 873 K/32 MPa differs from actual reported tests. Two independent circulating
+   loops with booster and accumulator. Re range must be assigned to correct side.
+   p. 3: Fig. 1; section 2.2. Facility schematic and photograph distinguish HP-LT and LP-HT circuits. Channel width 1.5 mm,
+   pitch length 9 mm, 32.5 degree angle; 27 channels per plate.
+   p. 4: Tables 1-2; Eq. 1. Stack 30+31 etched plates and two 20 mm covers gives 162 mm. Sensor limits are full-scale;
+   differential pressure accuracy 0.75 kPa. Heat duty averages hot and cold enthalpy rates.
+   p. 5: Fig. 2-3; Eqs. 2-8; Table 3. Nu uses overall U, not local h. Eq. 6 equals half conventional Fanning f with arithmetic mean
+   density and G=m/A. Eq. 7 uses hot-side enthalpy span across unequal pressures as normalization; not universal Qmax. U unit
+   text missing area exponent.
+   p. 6: Eqs. 9-16; Table 4; Fig. 4. Entropy balance includes heat leakage at ambient. Pressure integral sign is reversed for positive
+   loss when integrating inlet to outlet; ideal-gas R/P derivative not exact for real CO2. Heat balance within 6%; uncertainty
+   assumptions need raw measurements.
+   p. 7: Figs. 5-6. Increasing hot Re raises U and Q but decreases effectiveness. Reported thermal exergy loss increases from 1.73
+   to 13.90 kW. Exergy efficiency uncertainty bars substantial; not precise ranking.
+   p. 8: Figs. 7-8. Hot inlet temperature increases Q and pressure drops; exergy efficiency changes little compared with bars. Fig.
+   8a caption describes thermal/pressure loss but legend is total loss and hot-stream exergy change.
+   p. 9: Figs. 9-10. Raising cold inlet temperature reduces duty 121.49 to 109.67 kW and total exergy loss 9.46 to 4.81 kW. Fig.
+   10a caption similarly differs from legend. Efficiency improvement not equivalent to net cycle power.
+   p. 10: Table 5; Fig. 11. Authors extend existing correlations outside original Re ranges for comparison. Overall-based Nu
+   should not be treated as identical to local film Nu. Table and source definitions need normalization.
+   p. 11: Table 6; Fig. 12; conclusions. Geometry ratio CW/PL=6 in Table 6 contradicts width/pitch 1.5/9=1/6 in text. Fit validity
+   is side-specific, and Pr ranges narrow. Fanning convention caution applies to friction coefficients.
+
+
+
+
+HZDR literature audit | Set 09                                                                                                           3
+<PARSED TEXT FOR PAGE: 4 / 4>
+   p. 12: References. Moffat uncertainty method cited; NIST properties and related PCHE work cited. No further raw dataset or
+   covariance supplied on this page.
+
+   B3-04 | Katz 2021
+   p. 1: Abstract; introduction. 17-plate CO2-helium exchanger, code-compliant manufacturing and experimental correlation fits.
+   Distinguish nominal conditions, friction-only tests and heat-transfer tests. All rights reserved.
+   p. 2: Nomenclature; background. Fanning explicitly defined. Zigzag angle conventions differ across literature; CT geometry
+   comparison informs dimensionless definitions. Nuclear application not evidence of WHR plant operation.
+   p. 3: Fig. 1; section 2. Internal pressure/temperature taps and wall TCs 2 mm from channel, separate core and headers. Proposed
+   high-temperature test conditions versus actual experimental ranges.
+   p. 4: Sections 2.3 and 3.1. 17 etched layers, 8 He and 9 CO2. 0.25 mm thermocouples; authors tested perturbation from probes.
+   Differential pressure measurement across individual core segments; CT resolution 90 micrometres.
+   p. 5: Tables 1-2; Fig. 2. Nominal design from OEM, not measured benchmark. Top-view CT matches five dimensions within
+   0.1 mm; cross-sectional depth and roundness cannot be verified. Geometry overlay is evidence, but depth taken from OEM.
+   p. 6: Fig. 3; Tables 3-4. Corrected zigzag path length 78.2/cos37 about 98 mm. 144/128 channels; 0.14 m2 convection and
+   0.083 m2 conduction areas. Separate loops, PID pressure control. Proprietary header geometry unavailable.
+   p. 7: Fig. 4; Eqs. 1-3. 200 h testing, 1 Hz sampling. Heat leak via cooldown: Eq. 1 printed positive M cp dT/dt is negative
+   during cooling for positive outward loss. Fitted positive loss curve; Eq. 2 uses mean over distributed temperatures.
+   Near-isothermal friction analysis.
+   p. 8: Tables 5-6; Eqs. 4-12. Fanning formula correct. Printed SSE below Eq. 6 is centered sum of squares of y (predictions), not
+   residual SSE; Eq. 11 correctly minimizes squared resistance residual. Joint Nu fit constrained at Re=2300, not separate direct
+   film measurements.
+   p. 9: Figs. 5-6; Eqs. 13-14. 13455/8832 friction points; measurement uncertainty about 9%/6% mean. Data filtering and 40 min
+   hold described. Helium SSE values in Eq. 14 assigned oppositely to Fig. 8.
+   p. 10: Figs. 7-8; section 5.2. CO2 two-term fit improves reported SSE. Figure 8 helium labels swap Eq. 14 SSE values. 102
+   heat-transfer points form fitting dataset, not held-out validation.
+   p. 11: Figs. 9-10; Table 7. Fluid-property domain coverage varies by cycle component. Table 7 coefficient labels appear
+   transposed relative to Fig. 13 and Eq. 10; 12 distinct optimizer solutions nearly identical does not establish parameter
+   uncertainty.
+   p. 12: Figs. 11-12. Standardized residuals show trend versus CO2 Re. Fit resistance model, not independently measured
+   single-side Nu. Equality at Re=2300 imposed as modelling assumption; transition point arbitrary.
+   p. 13: Figs. 13-14. Fig. 13 explicitly gives CO2 0.02609 Re^0.8765 and He 0.8072 Re^0.4359 with Pr factors; resolves
+   intended ordering relative to Table 7. Parity compares fit to same measurements.
+   p. 14: Figs. 15-16; discussion. Helium parity has some outliers; claimed approximately +/-10% fit not universal. Heat-transfer
+   parity is LMTD/Q (resistance), not necessarily same percentage error in Q. Linear mean temperature can err >20% under
+   unbalanced flows.
+   p. 15: Figs. 17-18. Distributed temperature measurement shows mean-temperature approximation sensitivity; plot core heat
+   fraction about 90% near balanced capacitance, ~75% at ratio 0.6. Header heat transfer geometry-specific.
+   p. 16: Fig. 19; conclusions. Core pressure fraction around 0.66-0.73, header loss substantial. Authors summarize around 30%
+   total pressure drop in headers. Proprietary header details omitted. No independent full-cycle validation.
+   p. 17: Table A8 rows 1-65. All 65 numerical rows visually checked and parsed. Columns include mean core pressure/temp and
+   overall/core duty. Rows 59/60, 63/64 and 65/66 (next page) identical at displayed precision.
+   p. 18: Table A8 rows 66-102. All 37 remaining rows visually checked and parsed. Row IDs complete. Additional identical pairs
+   70/71, 97/98, 99/100; potential grouped split requirement. Heat loss max 3.01%.
+   p. 19: References. References include heat-exchanger modelling and REFPROP; no additional raw time-series data on final
+   page.
+
+
+
+
+HZDR literature audit | Set 09                                                                                                        4

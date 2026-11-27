@@ -1,0 +1,229 @@
+Source: HZDR_Full_Resolution_Reading_Set_10.pdf
+Representation: extracted report text, not original PDF; figures/layout not preserved.
+Status: historical audit, not new independent verification.
+
+<PARSED TEXT FOR PAGE: 1 / 4>
+   Full-resolution scientific reading: Set 10
+   sCO2 waste-heat recovery | Experimental facilities, recuperator dynamics and heat-transfer
+   deterioration
+   27 November 2026 | HZDR research preparation | Internal academic audit
+
+   Abstract
+   Three publications (43 pages) individually rendered and visually read at 144 dpi. Seventy numerical
+   checks: 18 agreements, 44 derived diagnostics, three comparison discrepancies, two rounding cautions, and
+   three definition cautions. Cumulative 363/1,166 canonical pages and 24/57 publication records. No new
+   EOS execution, CFD simulation, or regression of raw measurements is claimed.
+
+   1. Wang et al. (2025): heat-transfer deterioration
+   The 4.57 mm inner diameter, 0.9 m heated horizontal tube uses paired top and bottom wall temperatures at
+   19 axial positions. The results indicate that heating regime, buoyancy and acceleration affect the local
+   coefficient; top-wall and bottom-wall correlations are not interchangeable. In Eq. 3, mass flow is listed in
+   kg/h and enthalpy in kJ/kg; their product must be converted consistently to W. Eq.16 is consistent with
+   Eq.1 for fixed conductivity, but the dependence of conductivity on measured wall temperature is neglected
+   in that derivative.
+   Critical implementation issue: the regime selection in Eqs. 25-28 depends on measured h relative to the
+   baseline. The Table 4 regime-specific fits are likewise constructed using observed h. Deployment without
+   measured h requires an independent regime selector, implicit branch rule or a different correlation.
+   Reported 95.76% within +/-15% is not an unconditional predictive success rate. The 2016 points from
+   Chen et al. are used to derive new coefficients, not kept as a withheld test. Ref.26 is a separate limited
+   external comparison.
+
+   Top-wall correlation diagnostic                             Unpartitioned            DB_0.8 fit
+
+   Within +/-15%                                               90.02%                   95.76%
+
+   RMSE                                                        9.15%                    6.69%
+
+   Chen data points outside +/-20% (original/refit DB)         383/2016                 256/2016
+
+   The printed Grashof definition (Eq.8) uses rho_wall - rho_bulk, typically negative under heating, while
+   Fig.13 plots positive BuC. Fractional powers in Eq.17 are undefined over negative real bases. T+ is
+   undefined when inlet temperature equals the pseudocritical temperature and negative powers are singular
+   when bulk temperature equals it. These are implementation and domain cautions; the authors may use an
+   unstated magnitude convention.
+
+   Mass flux (kg/m2/s)                       DB0 top qcrit (kW/m2)             DB top qcrit (kW/m2)
+
+   180                                       -14.22                            16.00
+
+   320                                       -44.18                            28.60
+
+   600                                       -104.10                           53.80
+
+   The top DB0 criterion printed in Table 5 is q=-0.214G+24.3. It becomes negative above 113.55 kg/(m2 s),
+   throughout the stated experimental mass-flux range. It cannot be used uncritically as a positive heat-flux
+   limit. No intended correction is inferred. Roughness conclusions are not independently reproduced;
+   increasing roughness may impose pressure losses.
+
+
+
+
+HZDR literature audit | Set 10                                                                                    1
+<PARSED TEXT FOR PAGE: 2 / 4>
+   2. Bianchi et al. (2019): Brunel facility
+   A 50 kWe packaged power unit is designed around a simple recuperated cycle, with 75/127.5 bar and 2.25
+   kg/s. Table 3 reproduces pressure ratio 1.7. The startup booster capacity is 5-10% of nominal flow
+   (0.1125-0.225 kg/s). P&IDs, CAD and photos establish hardware and design details, not demonstrated 50
+   kWe output. Source/sink ratings 830/500 kW are equipment limits, not a measured cycle balance.
+   Table 5 estimates compressor efficiency uncertainty at 3.32%, while the conclusion gives 2.3%, a 1.02
+   percentage-point difference. These are prospective uncertainties. A Coriolis accuracy of 0.35% of reading
+   corresponds to 0.007875 kg/s at nominal flow; full propagation requires the pressure and temperature state
+   sensitivities. Four-wire compressor RTDs and high-accuracy pressure transmitters are a useful
+   experimental design choice.
+
+   3. Deng et al. (2019): disturbance propagation
+   The HTR/LTR models use lumped thermal capacitance, arithmetic mean fluid temperature and an LMTD
+   heat-transfer relation. Mass inlet equals outlet, turbomachinery is algebraic with fixed pressure ratios and
+   efficiencies, heater and cooler are direct-feed-through blocks. It does not model complete inventory, wall
+   or shaft dynamics. Eq.1 is a specific enthalpy difference labeled power; compressor sign and conversion to
+   total power require explicit treatment.
+
+   Diagnostic                                          Calculated                    Published
+
+   Split flow sum                                      5.77 kg/s                     5.77 kg/s
+
+   Recompression fraction                              40.035%                       40%
+
+   Recompressor pressure ratio                         1.7693                        1.80
+
+   HTR hot outlet relative error                       0.7895%                       0.44%
+
+   HTR cold outlet relative error                      0.3868%                       0.39%
+
+   Cycle efficiency relative error                     4.938%                        4.9%
+
+   Figures 3 and 4 reverse outlet labels relative to Table 1 (HTR 698 K cold / 418 K hot; LTR 389 K cold /
+   335 K hot). The published HTR hot-outlet error uses 3.3/750, i.e. inlet rather than outlet. Table 5 differs by
+   0.1 K on final HTR outlet error, possibly rounding. Page 9 and conclusions assign 21 kW to main
+   compressor and 2.8 kW to turbine, apparently transposed relative to Figure 10. Figure 5 compares
+   qualitatively against a reference trace on a very different time scale. No matched experimental transient
+   trajectory is shown.
+
+   4. Research decisions and limitations
+   A deployable HTD model must select regimes without target leakage, enforce physical domain limits, and
+   include uncertainty and pressure-drop penalties. Transient validation should compare identical boundary
+   conditions and units, independently of parameter fitting. For system models include real-fluid energy and
+   inventory storage and, where relevant, wall and shaft dynamics. No full CFD, original Simulink solver,
+   raw-data regression or new CoolProp run was performed. Source images retained for private audit; external
+   reuse permissions not established. 803 canonical pages and 33 publication records remain.
+
+   References
+   [1] Wang X. et al., International Journal of Heat and Mass Transfer 237 (2025) 126444. DOI:
+   10.1016/j.ijheatmasstransfer.2024.126444.
+   [2] Bianchi G. et al., Energy Procedia 161 (2019) 421-428. DOI: 10.1016/j.egypro.2019.02.109.
+   [3] Deng T. et al., Energy 180 (2019) 292-302. DOI: 10.1016/j.energy.2019.05.074.
+
+
+
+HZDR literature audit | Set 10                                                                                      2
+<PARSED TEXT FOR PAGE: 3 / 4>
+   Appendix: individual-page reading record
+   B3-01 | Wang 2025
+   p. 1: Abstract. Horizontal heated tube study; 95.76% within +/-15% for top-wall optimized fit. Interpret as fit conditional on
+   regime classification, not general prediction accuracy.
+   p. 2: Nomenclature; introduction. Mass flow listed in kg/h while G uses kg/(m2 s); energy data reduction needs coherent units.
+   Prior vertical/horizontal studies differ in diameter and heating conditions.
+   p. 3: Fig. 1; section 2.1. Two pressure zones; pump, preheater, cooler and test tube. 0.2% flow, 0.5 C TC and 0.1% pressure
+   specs. 110 cm tube, 10 cm development each end, 19 paired axial stations. Region A may be below Tc at p>pc; not two-phase
+   boiling.
+   p. 4: Figs. 2-3; Table 1; Eqs. 1-13. 4.57 mm ID, 6.35 mm OD, 0.9 m heated length. Eq. 3 m*enthalpy needs unit conversion
+   from kg/h and kJ/kg to W. Eq. 8 signed density difference negative for typical heated wall; Fig. 13 shows positive BuC. Eq. 17
+   fractional power later requires convention.
+   p. 5: Eqs. 14-16; Fig. 4. Eq.16 coefficient is algebraically consistent with Eq.1 if conductivity is fixed; dependence of
+   conductivity on measured wall T omitted in derivative. RSS nominal uncertainties 3.35 and 7.89% give about 8.57%. 0.9%
+   mesh difference alone is not GCI; SST k-omega.
+   p. 6: Figs. 5-6. Simulated and measured bottom h and wall T at 8-9 MPa. CFD density/velocity distribution supports buoyancy
+   mechanism; local top h differences visible. Density contour not a measurement.
+   p. 7: Fig. 7. Bottom wall h curves for multiple Tin, q, G and p. Peak near pseudocritical region changes with heat flux and inlet
+   state; no universal monotonic pressure trend.
+   p. 8: Fig. 8. Top-wall h response; case 7c described peak drops 4.42 to 2.65 with increased q, about 40%. Top/bottom
+   coefficients not interchangeable.
+   p. 9: Sections 3.2.1-3.2.3. Separates liquid-inlet and supercritical-inlet conditions. HTD depends on thermodynamic path as
+   well as q/G; top/bottom trends differ.
+   p. 10: Fig. 9. Liquid inlet bottom wall h peaks then collapses near regime transition. Text peak 2.76 to 9.8 for G 320 to 465 at
+   similar q; comparison not perfectly matched.
+   p. 11: Fig. 10. Liquid-inlet top-wall data show reduced peaks relative to bottom. Repeated conditions to assess pressure
+   influence; no raw run-level uncertainty/covariance provided.
+   p. 12: Fig. 11. Supercritical-inlet bottom h peaks vary non-monotonically with pressure; q and G also vary. Do not generalize
+   8.5 MPa optimum.
+   p. 13: Fig. 12. Supercritical-inlet top wall lacks strong peaks in many cases; comparisons to bottom emphasize stratification,
+   especially low q.
+   p. 14: Fig. 13; section 3.3. BuC plotted positive despite signed Eq.8; report absolute-value/sign convention as unresolved.
+   Higher G reduces buoyancy ratio; q+ criterion not universal.
+   p. 15: Fig. 14; Eqs. 17-19. Fit uses fractional BuC exponent and property ratios. T+ denominator singular at Tin=Tpc and
+   negative exponents may diverge at Tb=Tpc; implementation must guard domain. Fits top/bottom separately.
+   p. 16: Figs. 15-16. Unpartitioned fits: 93.19% bottom and 90.02% top within +/-15%. External Ref.26 comparison at one
+   displayed condition, average errors 5.88/3.69%; no broad geometry validation.
+   p. 17: Tables 2-3; Eqs. 20-24. DB_0.8 top fit 95.76% within +/-15% and RMSE 6.69%. Regime labels derived from measured
+   h; no independent label selector or untouched test described. DB1 better bottom metrics; optimum depends on objective.
+   p. 18: Fig. 17; Table 4. Twelve regime-specific coefficient sets; fitting plots use experimental h to select branch. Not directly
+   deployable from known boundary variables alone. Fractional powers require nonnegative bases.
+   p. 19: Eqs. 25-28; Fig. 18. Ref.52 has 2016 points used to derive new fits; 383 versus 256/265 exceedances. This is refitting
+   external data, not withheld independent prediction. Source Ref.52 is vertical tubes.
+   p. 20: Fig. 19; sections 4.4-4.5. HTD fractions depend on baseline and threshold. Top wall more susceptible in tested cases;
+   roughness proposal references other data. Criterion flags any occurrence, not entire flow region.
+   p. 21: Fig. 20; Table 5. Printed top DB0 threshold q=-0.214G+24.3 is negative throughout 180-600 kg/(m2 s). Other thresholds
+   positive in this range. No silent correction; cannot use negative threshold as positive heat-flux limit.
+   p. 22: Fig. 21; conclusions; data availability. Roughness analysis uses 7.6-10 MPa, G 200-1000, q/G 200 J/kg, 1.5-30
+   micrometre. Not proof of new horizontal-tube roughness experiments; pressure-drop tradeoff not quantified here. Data
+   available on request.
+   p. 23: References 7-52. Geometry and orientation range across studies; Ref.52 Chen et al. explicitly vertical tubes, relevant to
+   distinction between refitting and independent validation.
+   p. 24: References 53-77. Dittus-Boelter, Gnielinski, criteria and roughness sources; no additional raw data or supplement
+   attached.
+
+
+
+
+HZDR literature audit | Set 10                                                                                                         3
+<PARSED TEXT FOR PAGE: 4 / 4>
+   B2-06 | Bianchi 2019
+   p. 1: Abstract and licence. Design of Brunel HT2C, 830 kW air heater, 500 kW dry cooler and planned 50 kWe unit; CC
+   BY-NC-ND 4.0. Design rating is not measured generation.
+   p. 2: Sections 1-2. WHR motivation; variable primary fan and flue gas flow control source conditions. 2 m test section and
+   auxiliary electric heater support startup; higher cycle efficiency is application dependent.
+   p. 3: Figs. 1-2; Tables 1-2. Photographs, communication hierarchy and separate source/sink P&IDs. 70 mbar is allowance for
+   primary exchanger, not absolute pressure; 830 and 500 kW are distinct equipment ratings.
+   p. 4: Table 3; Fig. 3. 75-127.5 bar, 35-400 C, 2.25 kg/s: design pressure ratio 1.7. CAD in container with heater external; design
+   compliance intention, not certification proof.
+   p. 5: Fig. 4; Tables 4-5. P&ID includes bypasses, gas booster and receiver. Four-wire RTDs across compressor; Coriolis 0.35%
+   of reading; compressor efficiency uncertainty 3.32% in table, predicted at design state.
+   p. 6: Table 6; Figs. 5-6. Startup booster supplies 5-10% nominal flow; separate compressor/turbine bypasses. Manufactured
+   impellers and CGT photographs; efficiencies 76/70% total-static are aerodynamic design values.
+   p. 7: Section 5; Fig. 6 discussion. CGT envelope 290x290x502 mm; drainage compressors and intercoolers add parasitics.
+   Conclusion gives maximum compressor efficiency uncertainty 2.3%, inconsistent with 3.32% in Table 5. Data available by
+   contacting author.
+   p. 8: References. Reference 31 is the related detailed design study; references 32-33 concern transient thermal-hydraulic
+   control. No measured full-cycle output in this design paper.
+
+   B2-15 | Deng 2019
+   p. 1: Abstract. Sinusoidal response of HTR/LTR-focused recompression model; not an experiment on marine motion. Power
+   variation and efficiency ranges are model outputs.
+   p. 2: Nomenclature; sections 1-2. Recompression flow path and marine-disturbance motivation. REFPROP properties,
+   Simulink model. Separate steady-state design basis from dynamic predictions.
+   p. 3: Fig. 1. Physical and Simulink recompression diagrams show flow split and mixing, individual monitors. Components
+   assumed insulated; design based on Sandia report.
+   p. 4: Tables 1-2; Eqs. 1-10. Fixed efficiencies/ratios; Table 2 percentages actually fractions. Eq. 1 specific enthalpy difference
+   labeled power, compressor sign ambiguous. Equal inlet/outlet flow excludes mass storage dynamics; fluid thermal capacitance
+   only.
+   p. 5: Eqs. 11-18; Table 3. HTR/LTR lumped LMTD models; HTR UA 57.7512 kW/K. ode15s, inlet derivatives supplied;
+   losses external to S-function. Heater/cooler algebraic, fixed split. Eq. 18 sign is heat removed from CO2, not positive heating
+   input.
+   p. 6: Fig. 2-3; Table 4. Turbine outlet agreement at one condition; Fig. 3 hot/cold outlet labels reversed relative to Table 1. Text
+   hot-side error 0.44% apparently normalized by inlet, not outlet temperature.
+   p. 7: Figs. 4-5; section 3.2. Fig. 4 similarly reverses LTR outlet labels. Qualitative square-wave comparison to Ref. 23 spans
+   seconds versus hours, not quantitative matched transient validation. 30.8% versus 32.4% design efficiency.
+   p. 8: Table 5; Figs. 6-7. Rounded temperatures agree broadly with published relative errors. HTR hot outlet absolute error
+   differs 0.1 K. Sinusoidal response HTR cold outlet larger than hot outlet, opposite ordering in page 7 text. Period sensitivity
+   only simulated.
+   p. 9: Figs. 8-9. Power curves indicate turbine amplitude dominates; p.9 narrative assigns 21 kW to main compressor and 2.8 to
+   turbine, inconsistent with plot ordering. Distinguish peak-to-peak ranges from amplitudes; 12.5 to 25 K disturbances.
+   p. 10: Figs. 10-12. LTR 5 K forcing and compound HTR/LTR forcing; prescribed internal temperature disturbances, not
+   measured ship-motion inputs. Efficiency changes expressed in percentage points in plots; source fractions not exactly equal.
+   p. 11: Conclusions; references. Authors explicitly limit transient study to recuperators. Conclusion repeats likely component
+   ordering issue (21, 2, 2.8 kW). Supplementary data cited but not supplied; REFPROP and Sandia references.
+
+
+
+
+HZDR literature audit | Set 10                                                                                                            4

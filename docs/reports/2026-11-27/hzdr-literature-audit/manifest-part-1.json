@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "path": "docs/reports/2026-11-27/hzdr-literature-audit/reading/Tranche_01.extracted.txt",
+      "source": "HZDR_Full_Resolution_Reading_Tranche_01.pdf",
+      "lines": 261
+    },
+    {
+      "path": "docs/reports/2026-11-27/hzdr-literature-audit/reading/Sets_02_05.extracted.txt",
+      "source": "HZDR_Full_Resolution_Reading_Sets_02_05.pdf",
+      "lines": 463
+    },
+    {
+      "path": "docs/reports/2026-11-27/hzdr-literature-audit/reading/Sets_06_07.extracted.txt",
+      "source": "HZDR_Full_Resolution_Reading_Sets_06_07.pdf",
+      "lines": 338
+    },
+    {
+      "path": "docs/reports/2026-11-27/hzdr-literature-audit/reading/Set_08.extracted.txt",
+      "source": "HZDR_Full_Resolution_Reading_Set_08.pdf",
+      "lines": 263
+    },
+    {
+      "path": "docs/reports/2026-11-27/hzdr-literature-audit/reading/Set_09.extracted.txt",
+      "source": "HZDR_Full_Resolution_Reading_Set_09.pdf",
+      "lines": 222
+    },
+    {
+      "path": "docs/reports/2026-11-27/hzdr-literature-audit/reading/Set_10.extracted.txt",
+      "source": "HZDR_Full_Resolution_Reading_Set_10.pdf",
+      "lines": 225
+    },
+    {
+      "path": "docs/reports/2026-11-27/hzdr-literature-audit/reviews/Consolidated_Literature_Audit.extracted.txt",
+      "source": "HZDR_Consolidated_Literature_Audit.pdf",
+      "lines": 475
+    },
+    {
+      "path": "docs/reports/2026-11-27/hzdr-literature-audit/reviews/Critical_Literature_Review_Academic.extracted.txt",
+      "source": "HZDR_Critical_Literature_Review_Academic.pdf",
+      "lines": 281
+    },
+    {
+      "path": "docs/reports/2026-11-27/hzdr-literature-audit/reviews/Full_Evidence_Audit_Academic.extracted.txt",
+      "source": "HZDR_Full_Evidence_Audit_Academic.pdf",
+      "lines": 804
+    },
+    {
+      "path": "docs/reports/2026-11-27/hzdr-literature-audit/reviews/CARBOSOLA_New_Sources_Academic.extracted.txt",
+      "source": "HZDR_CARBOSOLA_New_Sources_Academic.pdf",
+      "lines": 391
+    }
+  ],
+  "incomplete": []
+}

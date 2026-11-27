@@ -1,0 +1,265 @@
+Source: HZDR_Full_Resolution_Reading_Tranche_01.pdf
+Representation: extracted report text, not original PDF; figures/layout not preserved.
+Status: historical audit, not new independent verification.
+
+<PARSED TEXT FOR PAGE: 1 / 5>
+ Full-resolution scientific reading: audit tranche 01
+ HZDR sCO2 waste-heat recovery literature corpus | 27 November 2026
+
+ Abstract
+ Five complete primary-source PDFs (61 individually rendered pages) were inspected at 144 dpi,
+ including reference and repository pages. Each page has a specific observation in the updated
+ corpus register. The full corpus comprises 1,189 archived PDF page renderings; 1,128 were not
+ individually inspected in this pass, including 23 excluded or duplicate pages. This tranche does not
+ constitute completion of the entire corpus or full independent model reproduction.
+
+ 1. Principal findings
+ The two HZDR experimental papers document steady-state measurements, not measured turbine
+ electricity generation or complete reservoir integration. The 2025 water-side differential pressure
+ specification conflicts by a factor of ten; the 2024 COP numerator appears to refer to the wrong
+ exchanger. Guille et al. provide useful component modelling and cost data but the printed Eq. 21
+ requires power-unit consistency, and their costs are terminal values. Gotelip et al. demonstrate
+ strong sensitivity of recuperator UA to segmentation, while economic equation/parameter
+ presentation limits replication. Liese et al. give useful dynamic simulations but contain two
+ quantitative internal discrepancies and explicit warm-start limitations.
+
+ 2. Scope and procedure
+ Exact PDFs were reopened from the existing source register. Each page was rendered separately
+ using PyMuPDF at 2x scale, inspected individually and assigned a page-specific note. Earlier
+ screening is not upgraded without direct inspection. Numerical checks are arithmetic or
+ dimensional; no fresh CoolProp, CFD, or transient simulation is claimed. Source identifiers and DOI
+ below match the consolidated register.
+
+ B2-12 — Unger 2024 (9 pages)
+ DOI: 10.1115/GT2024-122133 | source: df1a4d68-41f8-40f4-9a0f-62ec6931b127.pdf
+ p. 1 | Abstract: 200 kW scale; conceptual charging/discharging with turbines, geological storage; not a measured
+ electrical-output statement.
+ p. 2 | Nomenclature and introduction: Velocity unit is printed m/2 (apparent typographical error); CO2 cost and
+ safety claims are contextual; CEEGS transcritical concept distinct from WHR Brayton.
+ p. 3 | Figs. 1–2: Concept drawings depict open/closed charge and discharge; >50% round-trip efficiency is
+ conceptual, not measured; TRL 2 stated.
+ p. 4 | Figs. 3–5: Physical rig: separator gas compressor/liquid pump paths; geological exchange and hot/cold
+ storage tanks absent from experiments. Water supply limits and facility footprint documented.
+ p. 5 | Fig. 6; §§3.1–3.4: 100 s at 1 Hz at steady state; two mass-flow ranges 0.05 and 2.26 kg/s; compressor 60
+ kg/h and 11 kW motor; pump 180 kg/h and 250 bar. PCHE ~3000 semicircular channels (1.4 mm); HXI 61 tubes,
+ 6 mm OD.
+ p. 6 | Fig. 7; Eqs. 1–4: Two control valves, not an expander. Eq. 1 Re and Eq. 3 LMTD dimensionally consistent.
+ COP text calls heat released at HXI although charging rejects heat in HXW; verify numerator. Maximum reported
+ relative uncertainty Re 3.5%, U 3.6%, COP 3.7%.
+ p. 7 | Table 1; Fig. 8: Objectives include dynamics and model validation, not achieved dynamic validation.
+ Preliminary charge tests varied pressure; low-flow heat ingress suggested below -5 C. Text calls HXI the
+ exchanger transferring compression heat; likely HXW naming ambiguity.
+ p. 8 | Figs. 9–11; conclusion: HXI HTC plotted against Re; steep rises at ~1800–2400 attributed to possible
+ transition, not isolated proof. COP data depend on pressure; low-pressure curves peak around 30–40 bar.
+ Insulation/control and discharge commissioning still planned.
+ p. 9 | References: Source bibliography only; no new test results. Carro 2021/2022 conceptual references are
+ distinct from this experiment.
+
+ B2-19 — Unger 2025 (10 pages)
+ DOI: 10.17185/duepublico/83305 | source: e3d5f104-7d1a-4beb-a819-ab6d3944590b.pdf
+
+
+HZDR literature evidence | Reading tranche 01                                                                       1
+<PARSED TEXT FOR PAGE: 2 / 5>
+ p. 1 | Abstract: 20 kW demonstrator, up to 250 C/235 bar; discharge tests; dynamic campaigns explicitly future;
+ scale differs from 2024 abstract.
+ p. 2 | Fig. 1: Concept shows turbine and reservoir; hot/cold storage and phase-change concept are not evidence
+ of installation or electricity generation.
+ p. 3 | Fig. 2; facility description: Insulated facility photographed; liquid pump description says max 220 bar while
+ results report ~235 bar and component rating 250 bar. No actual geological reservoir, hot/cold tanks omitted.
+ p. 4 | Fig. 3; Table 1: 100 s at 1 Hz after steady state. Water dP 0.8% FS in prose vs 0.08% in table; 2.5 bar FS
+ implies 0.02 vs 0.002 bar. Pressure 0.1% of 600 bar; mass flow 0.1% of 2.26 kg/s. Figure includes reservoir
+ simulator label, not actual geology.
+ p. 5 | Figs. 4–6; Eqs. 1–3: Pump, valve and exchangers photographed. HXW heated during discharge, but text
+ calls it charging at one point. Heat duty requires mass flow times enthalpy change; Eq. 1 uses channel diameter,
+ clarify semicircular hydraulic diameter definition.
+ p. 6 | Eq. 4; Fig. 7: Thermal efficiency expression uses inferred expansion power minus pump power; no turbine
+ shaft measurement. How inferred expansion work is obtained not explicitly disclosed. Pressure ratio increases
+ while Re decreases under linked pump/valve operation.
+ p. 7 | Figs. 8–10: Heat input drops roughly 12 kW to 3–4 kW from 105 to 235 bar, correlated with lower mass
+ flow. Higher pressure not isolated from Re; pressure-temperature design points incomplete. U rises with Re.
+ p. 8 | Fig. 11; outlook: Calculated cycle efficiency generally rises with pressure at 250 C; 200 bar/200 C higher
+ than 200 bar/250 C, acknowledged by authors. Future dynamics and rock-sample reservoir tests, not completed
+ here.
+ p. 9 | References: Reference list ends with geological coupling/heat transfer; no new primary measurement data.
+ p. 10 | Repository cover: CC BY 4.0 expressly declared; source is institutional repository version.
+
+ B2-20 — Guille 2026 (16 pages)
+ DOI: 10.1016/j.ijheatmasstransfer.2025.127918 | source: 6d00a130-36a4-4d02-8370-fd65870ecb23.pdf
+ p. 1 | Abstract: 1 MW thermal PCHE, four low-pressure HTFs, 20-year cost minimization; 0.259 $/(W year) is cost
+ per thermal duty, not electricity LCOE.
+ p. 2 | Fig. 1; nomenclature: Separate electric heater/TES charge loop and sCO2 discharge cycle; distinct from
+ transcritical CEEGS facility. Fanning friction factor defined.
+ p. 3 | Fig. 2; Eq. 1: Steady, fully developed, uniform distribution; header losses omitted, pressure effects on fluid
+ properties neglected, solid property temperature dependence and deformation neglected. Geometry bounded 0.6
+ x 0.6 x 1.5 m.
+ p. 4 | Fig. 3; Eqs. 2–14: Stress approximation and heat balance use equivalent rectangular sections; chosen
+ allowable stress 40 MPa (half stated 80 MPa at 600 C). 1D radial resistance and axial conduction; Eq. 9 criterion
+ is axial conduction, not radial. Eq. 13 hydraulic diameter =4V/A.
+ p. 5 | Fig. 4; Table 1; Eqs. 15–19: Fanning definition includes factor 2, consistent with Darcy=4f. Acceleration
+ pressure term included. Uses CoolProp 6.6.0; correlations have limited geometry/Re ranges; airfoil valid Re
+ 8000–100000. Production cost assumes gross volume times solid density, no explicit void subtraction.
+ p. 6 | Table 2; Fig. 5; Eqs. 20–21: CO2 properties compared at 1 and 210 bar. Eq. 20 pumping power uses outlet
+ density without explicit efficiency. Eq. 21 labels W as watts and electricity as $/kWh; conversion /1000 needed
+ for unit consistency.
+ p. 7 | Table 3; Fig. 6; Eqs. 22–24: Costs compounded to terminal year at 5%, 20 y; not present value. Validation
+ uses Xu CFD based on Meshram experimental work; not direct independent experiment. Length 0.178/0.187 vs
+ 0.2 m.
+ p. 8 | Figs. 7–8: 2–20 node sensitivity; 10 used; no full GCI results. In reference case neglecting axial conduction
+ changes little; cannot extrapolate to very short modules. Transition correlations yield non-monotonic required
+ length.
+ p. 9 | Tables 4–5; Fig. 9: Base 600/450 C hot; 400/590 C cold, 1/210 bar, 1 MW. Hot drop 21.76 kPa is 21.76%
+ inlet pressure, so fixed-pressure property approximation deserves sensitivity check. Cold drop 674.2 kPa. Hot
+ operation cost dominates; radial resistance cited against wrong Eq. 9.
+ p. 10 | Figs. 10–11; Eq. 25: Four geometries; case D airfoil Re=4100 below minimum 8000, explicitly rejected.
+ Case A channel count said to increase by 1.33%, wording may mean factor 1.33; do not assume. Case C lower
+ costs, correlation discontinuity motivates conservative case A.
+ p. 11 | Fig. 12; Table 6; Eqs. 26–27: Table 6 case C at 450 C costs 3.40 M$, whereas p.10 associates same
+ minimum with 410 C. At 450 C case A 5.18 M$. Quality factor proportional to rho^2 cp^2 k/mu under laminar
+ assumptions.
+ p. 12 | Fig. 13; §3.2: Cost/diameter discontinuities at high outlet temperature may reflect optimization limits;
+ pressurization requires whole TES tank cost reassessment. Parallel modules may reduce pressure losses but
+
+
+
+HZDR literature evidence | Reading tranche 01                                                                            2
+<PARSED TEXT FOR PAGE: 3 / 5>
+ shorter modules can strengthen axial conduction.
+ p. 13 | Figs. 14–15: Electricity price/use sensitivity and module count/pressure tradeoffs; Fig. 15 caption
+ mentions outlet temperature but axes actually show cost at fixed 450 C. Costs omit headers/piping; not
+ system-level economic optimum.
+ p. 14 | Table 7; Fig. 16; conclusions: 5.18 M$ conservative case A / (1 MW*20 y)=0.259 $/(W y). Lower 0.01–0.1
+ range prospective from pressure/modules, not demonstrated base cost. Cross-study costs use different boundary
+ conditions. Conclusion 80% hot pumping not same as base 73.1%.
+ p. 15 | Data availability; references: Result data DOI 10.14278/rodare.3928. CC BY per p.1. Raw experiment not
+ claimed; dataset is simulation output. Candidate for next independent reproduction.
+ p. 16 | References: Bibliography continuation only.
+
+ B2-11 — Gotelip 2022 (14 pages)
+ DOI: 10.1016/j.energy.2022.123734 | source: eca9922b-e306-4b59-8995-4c627805f7bc.pdf
+ p. 1 | Abstract: CARBOSOLA thermo-economic cycle selection using in-house tool; plant architecture and
+ component costs, not laboratory validation.
+ p. 2 | Table 1; §1.1: Two SGT-A65 gas turbines, 337 kg/s, 432 C, 1.04 bar, min exhaust 75 C. Siemens lead with
+ HZDR, TU Dresden, DLR. Same context as conceptual Glos turbine; not separate operating facility.
+ p. 3 | Figs. 1–3: Near-critical cp and conductivity vary strongly with pressure. Recompression redistributes
+ cold-side heat-capacity flow. 62 bar is subcritical pressure; plotted discontinuity not pseudocritical peak.
+ p. 4 | Fig. 4; Tables 2–3; Eqs. 1–2: Internal pinch missed by terminal LMTD. Table 2 prints both pressure rows as
+ inlet, with values appearing transposed across hot/cold columns; clarify before reproduction. Table 3 single
+ segment UA underestimation 82.47%, 100 segments 0.70% relative to 1000.
+ p. 5 | Table 4; Fig. 5: Simple and recuperated configurations compared with split/dual expansion; in-house solver
+ comparison with Epsilon below 0.1% is code comparison, not physical validation.
+ p. 6 | Figs. 6–9; Eqs. 3–4: Sequential heating, dual rail and simplified dual rail (SDR) schematics; SR3 can bypass
+ LT turbine. Vendor-derived cost scaling; piecewise temperature correction above breakpoint.
+ p. 7 | Tables 5–6; Eqs. 5–6: Table 5 column b repeats equipment names, not numerical exponents. NPV Eq. 5
+ subtracts (Capex - Opex), making Opex add to revenue if positive, and sums capex annually; intended
+ convention/code unresolved. Confidentiality limits independent economic reproduction.
+ p. 8 | Fig. 10; Tables 7–8: 20 C compressor inlet with min 75 bar above critical pressure is dense single-phase but
+ below critical temperature; wording transcritical needs definition. Initial 80/90% compressor/turbine efficiency
+ then turbine model iterated. Table 8 code-to-code benchmark rounded, no primary test.
+ p. 9 | Table 9; Figs. 11–12: Maximum power 20.8, 29.1, 35.3, 35.9, 37.2 MW; narrative 35% and 26% do not
+ reproduce relative gains. Set III described as net present heat here but NPV elsewhere. Costs rise sharply near
+ max power.
+ p. 10 | Figs. 13–15: Sequential heating economic optimum; dual rail highest power but unfavorable NPV there.
+ LCOE normalized in Fig. 15; absolute economic assumptions withheld.
+ p. 11 | Table 10; Figs. 16–17: Table 10 and Fig. 17 differ slightly in sequential heating exergy efficiency (57.1 vs
+ 56.9%). Table 10 max regenerative 28.1 vs 29.1 MW Table 9; sequential 35.4 vs 35.3. Compare only identical
+ optimization cases.
+ p. 12 | Fig. 18; conclusions: Maximum power exergy waterfalls, larger LTR irreversibility. Set III LT turbine
+ underutilized, configuration simpler. 32.8/35.4=92.66% optimum/max sequential. No guarantee highest
+ efficiency gives highest NPV.
+ p. 13 | Nomenclature; references: Project funding and original sources; DOE nomenclature says Direct cost
+ although text uses design of experiments. No extra performance data.
+ p. 14 | References: Bibliography continuation only.
+
+ B2-17 — Liese 2020 (12 pages)
+ DOI: 10.1016/j.apenergy.2020.115628 | source: 3c8d4462-58a0-4729-9b09-66aa0ffed70a.pdf
+ p. 1 | Abstract: Simulated 10 MWe STEP model, 7.5%/min ramps, 30 min warm shutdown, 45/90 min restart;
+ component PCHE validation uses small-scale dynamic data.
+ p. 2 | Nomenclature; prior work: 0D cooler model did not show oscillations observed in higher-order models;
+ distinction between physical phenomena and numerical/model fidelity.
+ p. 3 | §§1–2.1: Fired indirect source with controllable fuel, 715 C TIT, 2 C/min PHX inlet constraint specific to
+ STEP; not a fluctuating industrial heat source directly.
+ p. 4 | Figs. 1a–b: Shared turbine/bypass compressor shaft with generator, separate motor-driven main
+ compressor. Net electric power includes assumed 0.97 factors, no auxiliary loads. Inventory tank adds/removes
+
+
+HZDR literature evidence | Reading tranche 01                                                                           3
+<PARSED TEXT FOR PAGE: 4 / 5>
+ cycle mass.
+ p. 5 | Table 1; model assumptions: Preliminary design inputs, valve sizes estimated, maps adapted (Stodola, fan
+ law) with explicit near-critical limitation; no other cycle heat losses than cooler. Nominal 10/22.5=44.44%; do
+ not equate net electricity and fluid shaft work.
+ p. 6 | Figs. 2–4; §3: Inventory pressure deadband +/-0.05 bar; MCIT 35 C, cooling water split-range. EGT formula
+ 3.5(10-MW)+586 gives 607 C at 4 MW, text says 598 C; unresolved. 20% surge-margin control assumption.
+ p. 7 | Figs. 5–8; Table 2: Simulated ramp 0.75 MW/min; 0.4/0.54 MW tracking offsets; Table 2 ramp-down
+ pressure driving force 228-110=118 bar vs printed 108; ramp-up 88-84=4 bar agrees.
+ p. 8 | Figs. 9–11: Coupled density/cp and control response; EGT exceeds 600 C briefly, TIT exceeds 715 C briefly,
+ surge margins dip below target. Simplified cooler does not reproduce oscillation. No blanket constraint
+ compliance.
+ p. 9 | Figs. 12–14; §4.2: Warm shutdown retains flow and rotating shafts due to numerical limitation; data gap
+ 600 s and no physical complete shutdown. Control by manual valve ramps; not hardware procedure.
+ p. 10 | Fig. 15; shutdown/startup: CO2 cooler exit within +/-1 C in simulated scenario. Heater shutoff produces
+ ~5.5 C/min TIT/EGT decrease for ~200 s; distinguish these from PHX inlet constraint. No realistic generator
+ synchronization procedure.
+ p. 11 | Conclusions: Warm startup: net positive load ~45 min, 4 MW ~90 min; 5700–6600 s TIT increase 2.3
+ C/min. Conclusion says generally moderate slopes, not hard universal compliance. Speed-controlled
+ synchronization not modeled.
+ p. 12 | References: Bibliography includes prior cooler component test and model studies; no additional transient
+ dataset.
+
+ 3. Additional numerical verification
+ Calculated results are not independent reproduction of a published solver. Where no published
+ comparison is listed, the result is a diagnostic.
+ B2-19, p. 4 — Water dP uncertainty from prose: 2.5*0.008 = 0.02 bar. Table 1 differs by factor ten
+ B2-19, p. 4 — Water dP uncertainty from Table 1: 2.5*0.0008 = 0.002 bar. Prose differs by factor ten
+ B2-19, p. 4 — Pump flow accuracy: 2.26*0.001 = 0.00226 kg/s. Instrument spec, not confidence interval
+ B2-12, p. 5 — Compressor flow capacity: 60/3600 = 0.01666667 kg/s.
+ B2-19, p. 4 — Pump flow capacity: 180/3600 = 0.05 kg/s.
+ B2-19, p. 4 — Flow accuracy relative to pump rated capacity: 0.00226/(180/3600)*100 = 4.52 %. Not uncertainty
+ at each tested flow
+ B2-20, p. 9 — Hot pressure drop/inlet pressure: 21.76/100*100 = 21.76 %. Pressure-property approximation
+ sensitivity
+ B2-20, p. 7 — Length deviation excluding radial resistance: (0.2-0.178)/0.2*100 = 11 %; reported 11.
+ B2-20, p. 7 — Length deviation including radial resistance: (0.2-0.187)/0.2*100 = 6.5 %; reported 6.5.
+ B2-20, p. 9 — Compounded production cost (Eq 19,22): 135*8000*0.6*0.6*1.27*1.05**20/1e6 = 1.310135 MUSD;
+ reported 1.31. Rounded, confirms terminal-value convention
+ B2-20, p. 11 — Case A cost sum: 3.64+0.240+1.30 = 5.18 MUSD; reported 5.18.
+ B2-20, p. 11 — Case C cost sum: 2.33+0.238+0.828 = 3.396 MUSD; reported 3.4. At 450 C in Table 6
+ B2-20, p. 14 — Cost normalization: 5.18e6/(1e6*20) = 0.259 USD/(W y); reported 0.259.
+ B2-11, p. 4 — UA relative deviation 100 segments: (76529.71-75990.47)/76529.71*100 = 0.7046152 %; reported
+ 0.7.
+ B2-11, p. 4 — UA relative deviation 20 segments: (76529.71-66269.41)/76529.71*100 = 13.40695 %; reported
+ 13.4.
+ B2-11, p. 4 — UA relative deviation 5 segments: (76529.71-39574.39)/76529.71*100 = 48.28885 %; reported
+ 48.28.
+ B2-11, p. 4 — UA relative deviation 1 segments: (76529.71-13415.26)/76529.71*100 = 82.47052 %; reported
+ 82.47.
+ B2-11, p. 13 — Sequential optimum as percent maximum: 32.8/35.4*100 = 92.65537 %. Within stated 90–93%
+ range, Table 10 basis
+ B2-17, p. 5 — Nominal thermal efficiency: 10/22.5*100 = 44.44444 %; reported 44.4.
+ B2-17, p. 6 — EGT setpoint at 4 MWe: 3.5*(10-4)+586 = 607 degC; reported 598. Printed formula and prose
+ disagree
+ B2-17, p. 7 — Ramp-down driving pressure: 228-110 = 118 bar; reported 108. Table 2 disagreement
+
+
+HZDR literature evidence | Reading tranche 01                                                                        4
+<PARSED TEXT FOR PAGE: 5 / 5>
+ B2-17, p. 7 — Ramp-up driving pressure: 88-84 = 4 bar; reported 4.
+ B2-17, p. 7 — Commanded ramp duration: (10-4)/0.75 = 8 min. Excludes settling
+
+ 4. Completion boundary
+ 5/57 distinct relevant publication records received a complete page-by-page visual reading in this
+ tranche. Of 1,189 total page renderings, 61 have a newly attested individual review and 1,128 do
+ not. Of the latter, 23 are an excluded philosophy source or a duplicate PDF. The remaining 1,105
+ relevant canonical pages are open in this new full-reading register. Prior selected-page checks
+ remain valid but are not equivalent to completion. No original paper, earlier audit, or presentation is
+ modified.
+
+ Priority next: Marchionni 2021, Park 2018, Bae 2016, Albright 2023, Qin 2023, Ma 2024,
+ Olumayegun 2019; thereafter continue every canonical source by page. Open issues are candidates
+ for clarification, not proven defects in underlying experimental data or implementation.
+
+
+
+
+HZDR literature evidence | Reading tranche 01                                                              5
