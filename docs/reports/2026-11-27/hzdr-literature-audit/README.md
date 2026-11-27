@@ -12,3 +12,8 @@ Historical research-preparation materials for dynamic sCO2 Brayton cycles and in
 ## Outstanding work
 
 Recover original Set 11 artifacts, restore cleared authored PDFs, CSVs and executable scripts from the Library packages, check SHA-256 provenance, and reconcile the canonical reading register before Set 12. Do not publish restricted publisher screenshots or third-party figures without rights clearance.
+
+
+## Set 12 update — 27 November 2026
+
+[Set 12 partial visual audit](reading/Set_12/README.md) preserves the original authored report, executable verification script, numerical ledger and page register with exact Git blob hashes. All 59 numerical checks were rerun and reproduced the original ledger byte-for-byte. The visual gate remains open; do not increment the historical strict checkpoint. The original PDF/ZIP have not been transferred.
