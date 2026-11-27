@@ -1,0 +1,74 @@
+Source: HZDR_TPMS_Data_Check.json
+Representation: extracted text; not byte-identical JSON.
+
+{
+  "archive": "TPMS_data (1).zip",
+  "sha256": "13231e1988570e8ad6d4b2f8c5948e5f8606005a4522b63a6a58e72343ee4010",
+  "entries": 28,
+  "uncompressed_bytes": 258346849,
+  "compressed_bytes": 248048166,
+  "integrity": "ZIP testzip() passed without CRC error",
+  "hdf5_inspection": {
+    "case_file": "case_and_results.cas.h5",
+    "results_file": "case_and_results.dat.h5",
+    "mesh_cells": 824075,
+    "flow_field_cells": 718461,
+    "temp_min_K": 823.1499999544319,
+    "temp_max_K": 873.149999999973,
+    "pressure_min_Pa": 99999.98337173209,
+    "pressure_max_Pa": 20000000.159152035,
+    "finite_checked_fields": [
+      "SV_DENSITY",
+      "SV_H",
+      "SV_T",
+      "SV_P",
+      "SV_U",
+      "SV_V",
+      "SV_W"
+    ],
+    "check_only": "file readability and numerical sanity, not CFD validation"
+  },
+  "variation_data": [
+    {
+      "shape": "gyroid",
+      "case_count": 54,
+      "re_hot_range": [
+        5.604786963241203,
+        90.1934127272088
+      ],
+      "nu_hot_range": [
+        5.185166626791198,
+        8.682249718254331
+      ],
+      "common_slice_count": 6
+    },
+    {
+      "shape": "diamond",
+      "case_count": 48,
+      "re_hot_range": [
+        4.852753264021793,
+        69.93966111098175
+      ],
+      "nu_hot_range": [
+        5.44753498769876,
+        8.027781995528974
+      ],
+      "common_slice_count": 6
+    },
+    {
+      "shape": "primitive",
+      "case_count": 54,
+      "re_hot_range": [
+        7.87612565842987,
+        120.1058074859253
+      ],
+      "nu_hot_range": [
+        2.289147248295708,
+        4.245987907536542
+      ],
+      "common_slice_count": 6
+    }
+  ],
+  "model_conditions_source": "for_RODARE/2_Fluent_files/2_TPMS_inputs.jou",
+  "companion_paper_supplied": false
+}

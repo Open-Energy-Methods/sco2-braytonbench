@@ -1,0 +1,15 @@
+{
+  "items": [
+    {
+      "path": "docs/reports/2026-11-27/hzdr-literature-audit/registers/page_reading_register.initial.extracted.txt",
+      "source": "page_reading_register.csv",
+      "lines": 1003
+    },
+    {
+      "path": "docs/reports/2026-11-27/hzdr-literature-audit/reviews/TPMS_Data_Check.extracted.txt",
+      "source": "HZDR_TPMS_Data_Check.json",
+      "lines": 71
+    }
+  ],
+  "resolves": "manifest-part-4 incomplete initial register"
+}
