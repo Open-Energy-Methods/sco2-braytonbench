@@ -34,3 +34,8 @@ Use a historical report for the scientific state **as of its cut-off**, and the 
 3. Cite the precise Git commit and CI workflow run for executed numerical claims.
 4. Keep external datasets under their original licensing/attribution terms; the current software BSD-3-Clause does not relicense journal measurements.
 5. Do not interpret an internally authored research report as independent qualified peer review. Independent acceptance is tracked separately from ordinary CI.
+
+
+## HZDR literature research (27 November 2026)
+
+[HZDR literature audit archive](2026-11-27/hzdr-literature-audit/README.md): historical critical literature review, source-reading reports through Set 10, reported Set 11 transcript, numerical-reproduction report and reading registers. This is a text-recovery archive; original binary evidence and executable scripts remain outstanding. It does not change model verification or release status.

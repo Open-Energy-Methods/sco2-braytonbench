@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "path": "docs/reports/2026-11-27/hzdr-literature-audit/registers/page_reading_register.snapshot_1.extracted.txt",
+      "source": "page_reading_register(1).csv",
+      "lines": 857
+    },
+    {
+      "path": "docs/reports/2026-11-27/hzdr-literature-audit/registers/page_reading_register.snapshot_2.extracted.txt",
+      "source": "page_reading_register(2).csv",
+      "lines": 785
+    },
+    {
+      "path": "docs/reports/2026-11-27/hzdr-literature-audit/registers/page_reading_register.snapshot_3.extracted.txt",
+      "source": "page_reading_register(3).csv",
+      "lines": 749
+    },
+    {
+      "path": "docs/reports/2026-11-27/hzdr-literature-audit/registers/page_reading_register.snapshot_4.extracted.txt",
+      "source": "page_reading_register(4).csv",
+      "lines": 749
+    }
+  ],
+  "incomplete": [
+    {
+      "name": "page_reading_register.csv",
+      "total": 1003,
+      "end": 1000
+    }
+  ]
+}
