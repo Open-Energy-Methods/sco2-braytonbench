@@ -1,0 +1,10 @@
+{
+  "items": [
+    {
+      "path": "docs/reports/2026-11-27/hzdr-literature-audit/reviews/Literature_and_Data_Audit_EXPANDED_v2.extracted.txt",
+      "source": "HZDR_Literature_and_Data_Audit_EXPANDED_v2.pdf",
+      "lines": 1272
+    }
+  ],
+  "resolves": "manifest-part-2 incomplete expanded audit"
+}
