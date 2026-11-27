@@ -1,0 +1,718 @@
+Source: HZDR_Uploaded_Literature_and_Data_Audit_2026-11-22.pdf
+Representation: extracted report text, not original PDF; figures/layout not preserved.
+Status: historical audit, not new independent verification.
+
+<PARSED TEXT FOR PAGE: 1 / 15>
+HZDR sCO₂ PhD — source-by-source
+literature and dataset audit
+Review date: 22 November 2026
+Research context: HZDR vacancy 2026/129 — dynamic modelling,
+experiments and control of supercritical CO₂ Brayton cycles in
+industrial waste-heat recovery.
+Inspected corpus: 10 uploaded PDFs (143 PDF pages), TPMS_data
+(1).zip (28 ZIP entries), and data_availability_ORE.xlsx (6
+worksheets).
+
+
+Methods and verification limits
+
+ • Opened the exact attached files, extracted and inspected article
+   text, methods, figures, conclusions, units and primary limitations.
+   Generated a screenshot for every PDF page, with selected key
+   figures in the companion Illustrated Evidence Atlas. The ZIP of all
+   screenshots is separately available.
+ • Read the TPMS archive README, representative Fluent journal
+   definitions, mesh studies, processed datasets, and CAD-generation
+   script as text only. The ZIP passed a full CRC integrity check.
+   Opened its two approximately 110 MB Ansys Fluent HDF5 case/
+   results files with h5py and checked representative arrays for finite
+   numerical values.
+ • Imported the Excel workbook and inspected its six sheets with a
+   spreadsheet reader. The workbook was not modified.
+ • No new Fluent simulations, reproductions of published
+   papers, independent property-EOS runs, instrument
+   calibrations, or experimental validations were performed.
+   Published metrics are authors' results unless stated otherwise.
+   HDF5 access and CRC checks establish file readability, not CFD
+   correctness. The page screenshots establish visual inspection, not
+   independent confirmation of every figure's original data.
+ • Article page references below are 1-indexed PDF file page
+   numbers, not necessarily the printed journal page numbers.
+   Screenshot filenames use the same convention.
+
+
+                  HZDR research source audit · 22 Nov 2026 · Page 1
+<PARSED TEXT FOR PAGE: 2 / 15>
+Executive result and corrections to our PhD
+interpretation
+
+The uploaded material supports three well-defined connections to
+HZDR: (i) sCO₂ as an industrial waste-heat bottoming power cycle
+downstream of a high-temperature industrial process or gas turbine;
+(ii) the need to capture time-dependent behaviour under source and
+cooler disturbances; and (iii) heat-exchanger and turbomachinery
+design losses that ideal-cycle efficiency overlooks. The best directly
+relevant papers here are Glos et al. (2021), Alsawy et al. (2026), Wang
+et al. (2025), and Danieli et al. (2019).
+
+Critical distinction: In Danieli et al., the ORC and sCO₂ systems are
+primarily alternative heat-recovery systems applied to the same
+glass-furnace exhaust, not an sCO₂ topping cycle that discharges into
+an ORC bottoming cycle. In Glos et al., the sCO₂ turbine is part of a
+waste-heat recovery cycle driven by the exhaust of gas turbines, not
+evidence of an ORC attached to CARBOSOLA. Coupled sCO₂–ORC
+cascade configurations are physically legitimate, but none of these
+supplied studies establishes that the advertised HZDR
+doctoral work includes one. Treat that as a discussion hypothesis,
+not a confirmed PhD objective.
+
+Several other papers concern electrothermal electricity storage
+and transcritical CO₂ Rankine/heat-pump cycles, not the high-
+pressure single-phase sCO₂ Brayton power loop of the vacancy. They
+may help with thermal integration, exergy and dynamic storage
+concepts, but cannot be cited as Brayton test-loop performance
+evidence. One PDF is entirely unrelated (see paper 9).
+
+Source classification
+
+ID    PDF file                  Actual publication                   Relev    Evidence type
+                                                                     ance
+P01   111_Glos_et_al_Design_c Glos et al., 2021, CARBOSOLA sCO₂      Core     Turbine design /
+      onsiderations.pdf         turbine design                                conceptual engineering
+P02   26b7e9e3-c40b-4d6c-       Alsawy et al., 2026, dynamic         Core     Simulated transients,
+      b565-6100775b19e2.pdf     comparison of Brayton layouts                 corrected maps
+P03   3750869f-3b3f-4b4c-       Wang et al., 2025, all-regime sCO₂   Core     Experiments + semi-
+      bcd2-e5d7b70e055c.pdf     control                                       physical simulation
+P04   0cc05c5b-3446-484a-       Danieli et al., 2019, ORC vs         Core     Thermo-economic, off-
+      b39a-796de8a78fd8.pdf     Brayton for glass waste heat                  design modelling
+P05   alami2019.pdf             Alami et al., low-pressure           Periph   2–3 bar compressed-gas
+                                compressed CO₂ storage               eral     experiments
+
+
+
+
+                          HZDR research source audit · 22 Nov 2026 · Page 2
+<PARSED TEXT FOR PAGE: 3 / 15>
+ID     PDF file                 Actual publication                      Relev    Evidence type
+                                                                        ance
+P06    ayachi2016.pdf           Ayachi et al., transcritical CO₂        Adjace   Steady-state
+                                storage and ground heat                 nt       thermodynamic / 1-D
+                                                                                 modelling
+P07    mctigue2020.pdf          McTigue et al., sCO₂ pumped             Adjace   Thermodynamic
+                                thermal energy storage                  nt       concept / sensitivity
+P08    10.1016@j.energy.2012.0 Mercangöz et al., transcritical          Adjace   Proposed storage-system
+       3.013.pdf                electrothermal storage                  nt       thermodynamics
+P09    carro2022.pdf            Cacciari, Nomes de Lugar: Confim        Exclu    Philosophy; incorrect file
+                                (2005)                                  de       name/identity
+P10    carro2021.pdf            Carro et al., 2021, transcritical CO₂   Adjace   Conceptual techno-
+                                + geological storage                    nt       economic models
+
+
+
+
+P01 — Glos et al. (2021): CARBOSOLA sCO₂ turbine
+design
+
+Actual title: Design Considerations of sCO₂ Turbines Developed
+Within the CARBOSOLA Project. Source: 4th European sCO₂
+Conference for Energy Systems (2021). DOI 10.17185/duepublico/73952 .
+Pages: 8.
+
+What the paper investigates. It places Siemens Energy turbine
+design within CARBOSOLA, an HZDR/TU Dresden/DLR/Siemens
+consortium. Its waste-heat recovery use case assumes the exhaust of
+two aeroderivative gas turbines. The preliminary sCO₂ turbine design
+(paper p. 2, Table 1) specifies 240 bar turbine inlet, 350 °C, 427 kg/
+s, 64 bar outlet and 51 MW nominal turbine shaft power. This is a
+design case, not a claim of a 51 MW CARBOSOLA experimental
+machine.
+
+Figure review. PDF p. 2 Figures 2–3 show the scaled double-shell
+axial turbine and seven-stage bladepath. PDF p. 3 Figures 4–5 show
+the exergy-loss waterfall and inlet-loss dependence on diameter. PDF
+p. 5 shows a later turbine-design comparison. The authors' generic
+matched-flow analysis on p. 3 finds an exergy loss around 272 kW for
+CO₂ versus 17 kW for steam under the stated assumed velocity/loss
+coefficient; this is a case-specific estimate, not a universal 16-fold loss
+ratio.
+
+Method and limitations. The turbine geometry derives partly from
+scaling a high-pressure steam turbine; it assesses blading, inlet flows,
+thrust-piston leakages and sealing. It is concept/design analysis: the
+paper does not report full transient CARBOSOLA experiment validation
+
+
+
+                         HZDR research source audit · 22 Nov 2026 · Page 3
+<PARSED TEXT FOR PAGE: 4 / 15>
+or numerical controller implementation. Its conclusion emphasizes that
+density and low enthalpy drop increase sensitivity to pressure loss,
+leakage and rotational flow phenomena.
+
+Connection to PhD. Excellent primary source for questions about
+why “compact sCO₂ turbomachinery” is not synonymous with easy
+turbomachinery, and for how geometry, pressure drop, measurement
+and off-design constraints should be represented in models. This is the
+strongest point of contact with your Siemens Energy fluid-dynamics
+work, while not implying that your Finspång thesis involved
+CARBOSOLA.
+
+Read first: pp. 1–3 and 6. Screenshot evidence: p. 2 turbine
+geometry, p. 3 losses, p. 5 comparison.
+
+
+P02 — Alsawy et al. (2026): dynamic comparison of
+Brayton layouts
+
+Actual title: Dynamic performance comparison of supercritical CO₂
+Brayton cycle layouts using an enhanced dynamic model. Journal:
+Journal of Supercritical Fluids, 232, 106896 (2026). DOI 10.1016/
+j.supflu.2026.106896 . Pages: 16.
+
+What it investigates. Four thermodynamic layouts: recuperated
+(RCU), recompression (RCOMP), intercooling (INC), reheat (RHT).
+Steady reference designs are created with EES and dynamic 1-D
+component models in Simcenter Amesim. Corrected turbomachinery
+performance maps are based on modified/scaled Sandia reference
+maps and previously published correction procedures. The authors use
+matched key inlet conditions and net power to improve layout-
+comparison fairness (pp. 3–5).
+
+Figure review. PDF p. 4, Fig. 1 depicts all four layouts; p. 7 contains
+compressor transient plots; p. 14 shows net-power transient response
+and the study conclusions. Figures are computed simulation
+responses, not measurements from CARBOSOLA.
+
+Results. Cooling-water temperature disturbances act strongly through
+the compressor-inlet state and mass flow, while heating disturbances
+act predominantly through turbine-inlet temperature. The paper
+reports that the recompression layout tends to have smaller response
+
+
+
+
+                   HZDR research source audit · 22 Nov 2026 · Page 4
+<PARSED TEXT FOR PAGE: 5 / 15>
+amplitudes while recuperated layouts may respond more aggressively;
+how “stable” is defined matters because smaller peaks and longer
+settling times are not identical controller-performance objectives.
+
+Main caveats. Open-loop imposed disturbances are not closed-loop
+proof of a good controller; corrected, previously validated component
+maps are not the same as independent dynamic validation of every
+integrated topology. The authors’ matched points impose design
+conditions that may not match actual facility architecture or installed
+controls.
+
+Connection to PhD. Directly useful for deciding dynamic states,
+boundary disturbance matrices, model fidelity and operating-point
+fairness. Ask what would need to change to apply this study to
+CARBOSOLA's installed equipment and measured profiles.
+
+Read first: pp. 3–7 and 13–14. Screenshots: pp. 4, 7, 14.
+
+
+P03 — Wang et al. (2025): experimentally informed all-
+regime control
+
+Actual title: Experimental investigation of all-regime control for
+supercritical CO₂ Brayton cycle system. Journal: Applied Energy, 392,
+126027 (2025). DOI 10.1016/j.apenergy.2025.126027 . Pages: 13.
+
+What it investigates. Start-up, controlled temperature regulation,
+load changes and fault/emergency shutdown. Experimental apparatus
+includes a 30 kW heater power supply, printed-circuit recuperator,
+cooler, triplex pump, expansion valve, CO₂ inventory tank, valves
+and sensors (PDF p. 4, Table 1). A separate semi-physical simulation
+method represents turbine behaviour through a real-time model (pp.
+2–3).
+
+Figure review. p. 3, Figures 1–2 show a physically annotated test-
+loop schematic and photographs; p. 6 compares pressure/temperature
+responses; p. 11 contains time-series from operational tests. The plant
+is not simply a turbine-generator measured end-to-end; the expansion
+valve and virtual turbine representation must not be conflated with
+real turbine power tests.
+
+Results. The authors identify pronounced near-critical cold-end
+sensitivity. In the specific test, source/heater-side thermal responses
+take at least around 50 min, while cold-end response to cooling
+
+
+                   HZDR research source audit · 22 Nov 2026 · Page 5
+<PARSED TEXT FOR PAGE: 6 / 15>
+changes is described as at least 15 min (p. 3). Their conclusions note
+that a ±1 °C cold-end fluctuation can correspond to pressure
+oscillations around 0.6 MPa under investigated conditions (p. 12).
+These response times and sensitivities are specific to this rig, not
+generic sCO₂ time constants.
+
+Methodological caution. The experimental system's sensor
+specifications and controller modes must be distinguished from
+performance inferred via its virtual turbine. Beware using their
+pressure or thermal stability results as if they were validation of a fully
+coupled turbine-compressor-generator setup.
+
+Connection to PhD. Very strong: experimental programme
+sequencing; disturbance characterization; risk near the critical point;
+model-to-hardware controller interfaces; safe startup/shutdown and
+valve actuation.
+
+Read first: pp. 2–4, 6, 11–12. Screenshots: pp. 3, 6, 11.
+
+
+P04 — Danieli, Rech & Lazzaretto (2019): ORC versus
+sCO₂ for glass furnaces
+
+Actual title: Supercritical CO₂ and air Brayton-Joule versus ORC
+systems for heat recovery from glass furnaces: Performance and
+economic evaluation. Journal: Energy, 168, 295–309 (2019). DOI
+10.1016/j.energy.2018.11.089 . Pages: 15.
+
+Study boundary. Compares ORC, simple sCO₂ Brayton, sCO₂ with
+combustion-air preheating and an air Brayton arrangement under the
+same industrial glass-furnace exhaust resource, approximately 1.2–4
+MW thermal at approximately 450 °C. It includes design
+optimization, off-design ambient effects and furnace ageing, and
+economic ranking (abstract and pp. 2–5).
+
+Figure review. p. 3 illustrates regenerative-furnace exhaust switching
+and alternative heat recovery placement; p. 5 depicts alternative cycle
+integrations with power output comparisons; p. 13 includes economic-
+cost breakdowns. The reported furnace exhaust switches
+approximately every 20 min; the paper treats much of the heat
+recovery calculation using averaged conditions because exchanger
+thermal inertia attenuates those rapid fluctuations (p. 3).
+
+
+
+
+                    HZDR research source audit · 22 Nov 2026 · Page 6
+<PARSED TEXT FOR PAGE: 7 / 15>
+Key result. ORC is the more attractive currently available solution for
+their small furnaces; air Brayton has advantages at larger furnace
+sizes under the study’s assumptions; sCO₂ has the highest electrical
+output among evaluated configurations, but immature
+turbomachinery costs make it less economically competitive. The cost
+estimates are historically situated and should not be presented as
+current 2026 prices.
+
+Critical interpretation. This is primarily a technology comparison,
+not a demonstration of an ORC mechanically coupled downstream of
+the paper's sCO₂ Brayton loop. “Off-design” modelling here does not
+establish a fully resolved transient model of the detailed cycle state
+inventory. This paper directly supports asking why HZDR assigns ORC
+fundamentals to an sCO₂ candidate, without proving the interviewer’s
+intent.
+
+Connection to PhD. Possibly the most productive ORC-to-HZDR
+bridging paper: source variability, competing designs, heat-exchanger
+inertia, model assumptions and cost versus power.
+
+Read first: pp. 1–5, 12–14. Screenshots: pp. 3, 5, 13.
+
+
+P05 — Alami et al. (2019): low-pressure compressed CO₂
+storage
+
+Actual title: Experimental study of carbon dioxide as working fluid in
+a closed-loop compressed gas energy storage system. Journal:
+Renewable Energy (accepted manuscript). DOI 10.1016/
+j.renene.2018.11.046 . Pages: 23.
+
+System actually studied. Three 7 L pressurized cylinders operating
+at about 2–3 bar, discharging through an air turbine/generator with
+sequential or parallel valve arrangements. The authors report different
+conversion efficiencies, including 46.2% and 76.4%, depending on
+discharge strategy. The conclusion quotes approximately 79% in the
+broader discussion; check numerator and denominator definitions
+before using these values together.
+
+Figure review. p. 8 outlines experimental apparatus; p. 12 shows an
+example electrical discharge trace; p. 18 presents a comparison table
+and conclusions.
+
+
+
+
+                  HZDR research source audit · 22 Nov 2026 · Page 7
+<PARSED TEXT FOR PAGE: 8 / 15>
+Critical distinction. At these low pressures this is not supercritical
+CO₂. It should not be cited to support near-critical compressor
+properties, high-pressure Brayton plant dynamics or CARBOSOLA
+performance. Electrical conversion figures for a small compressed-gas
+apparatus are not comparable to Brayton thermal efficiency or large-
+scale round-trip electrical storage efficiency without matched energy
+boundaries.
+
+Limited use. Modular valve sequencing, pressure-discharge
+experiments and the general principle of matched-service energy-
+boundary accounting.
+
+Recommendation: peripheral/background only. Screenshots: pp. 8,
+12, 18.
+
+
+P06 — Ayachi et al. (2016): transcritical CO₂ and ground
+heat storage
+
+Actual title: Massive thermo-electric energy storage based on CO₂
+Rankine cycles and ground heat storage. Journal: Applied Thermal
+Engineering, accepted manuscript. DOI 10.1016/
+j.applthermaleng.2016.07.063 . Pages: 22.
+
+Architecture. A transcritical CO₂ heat pump charges high-
+temperature ground storage and a transcritical Rankine power cycle
+discharges it. The paper couples steady-state cycles with a one-
+dimensional ground heat-exchanger model (pp. 4–6). It is not the
+standard recuperated sCO₂ Brayton cycle of the HZDR vacancy.
+
+Quantified conclusions. In early idealized cases with near-zero heat-
+transfer differences, calculated round-trip efficiency reaches
+approximately 50%, and 66% for the more complex configuration.
+Introducing finite underground exchanger constraints produces
+modelled 42.5–55.5% at a stated 5 K minimum approach; a roughly
+5–8 K trade-off is discussed (p. 17). These are modelling projections,
+not experimentally certified storage efficiency.
+
+Figure review. PDF p. 4 depicts the charging arrangement; p. 8
+discusses cycle architecture and thermal exchange; p. 17 provides
+conclusions.
+
+
+
+
+                  HZDR research source audit · 22 Nov 2026 · Page 8
+<PARSED TEXT FOR PAGE: 9 / 15>
+Connection. Excellent for pinch limits, finite exchanger area/pressure
+loss, thermal store coupling and what remains missing from a steady-
+state model. The authors themselves propose later turbomachinery
+and transient modelling as future work.
+
+Read first: pp. 4–6, 16–17. Screenshots: pp. 4, 8, 17.
+
+
+P07 — McTigue et al. (2020): sCO₂ pumped thermal
+electricity storage
+
+Actual title: Pumped thermal electricity storage with supercritical
+CO₂ cycles and solar heat input. Source: AIP Conference Proceedings
+2303, 190024 (2020). DOI 10.1063/5.0032337 . Pages: 12.
+
+Architecture. A heat-pump/storage charge process and sCO₂ power-
+discharge process, including integration with concentrated solar power
+and a time-shifted recompression concept. Unlike an ORC
+bottoming stage, the key connection is energy storage plus an sCO₂
+cycle and delayed recompression work.
+
+Figures. p. 4, Figure 1 compares charged thermal stores and cycle
+diagrams; p. 9 presents integrated solar/storage schematics; p. 11
+contains cycle comparison plots and conclusions.
+
+Results. The study discusses potential round-trip efficiencies up to
+78% at 560°C under its assumed parameters and modelled additional
+net output of around 10–18% in the solar integration variant. It is an
+exploratory thermodynamic study with idealized loss coefficients, not
+measured output from a grid-scale built plant.
+
+Nuance. The authors emphasize sensitivity to finite heat-transfer
+temperature differences, and note that near-critical heat-capacity
+variation can make heat-exchanger losses limiting. A useful analogy
+for why wall thermal inertia and pinch cannot be ignored when
+claiming a power-cycle advantage.
+
+Relevance: adjacent, especially storage and modular integration.
+Screenshots: pp. 4, 9, 11.
+
+
+
+
+                  HZDR research source audit · 22 Nov 2026 · Page 9
+<PARSED TEXT FOR PAGE: 10 / 15>
+P08 — Mercangöz et al. (2012): transcritical CO₂
+electrothermal electricity storage
+
+Actual title: Electrothermal energy storage with transcritical CO₂
+cycles. Journal: Energy, 45, 407–415 (2012). DOI 10.1016/
+j.energy.2012.03.013 . Pages: 9.
+
+Architecture. Transcritical CO₂ vapor-compression heat pumping
+charges hot-water and ice stores; an associated transcritical heat-
+engine power cycle discharges stored thermal energy. It examines
+equipment, heat-transfer pinch and storage energy balances, not a
+direct industrial sCO₂ Brayton waste-heat recovery plant.
+
+Figure review. p. 4, Figures 3–4 address heat-source/storage
+temperature-profile matching; p. 6 illustrates a plant design and cycle
+states; p. 8 shows assumed efficiency/power ranges and operating
+scenarios.
+
+Important terminology. “Reversible” is sometimes used here in the
+operational sense of power-to-heat-to-power operation, not a claim
+that all physical steps are thermodynamically reversible. Keep cycle
+efficiency and electricity-storage round-trip efficiency distinct.
+
+Methodological limit. Early proposed technology and baseline
+simulation with assumed machines, storage and losses; it should not
+be represented as current sCO₂ Brayton laboratory measurements.
+
+Relevance: introductory to thermal integration and pinch/exergy
+constraints. Screenshots: pp. 4, 6, 8.
+
+
+P09 — carro2022.pdf : filename/content mismatch —
+exclude
+
+Actual document: Massimo Cacciari, Nomes de Lugar: Confim,
+Revista de Letras 45(1), 13–22 (2005), Portuguese philosophical text
+on boundaries/place. Pages: 11.
+
+Finding: The name suggests a Carro-related technical paper, but the
+content has no CO₂ or energy-cycle research. The cover and first
+article page confirm the mismatch. Do not attribute this document
+to Carro, CEEGS, HZDR or sCO₂. This is a dataset-provenance/file-
+selection error, not a failed scientific result.
+
+
+
+                  HZDR research source audit · 22 Nov 2026 · Page 10
+<PARSED TEXT FOR PAGE: 11 / 15>
+Screenshots: pp. 1–2. Disposition: exclude from evidence; find the
+intended 2022 Carro paper only if separately needed.
+
+
+P10 — Carro et al. (2021): transcritical CO₂ and
+geological storage
+
+Actual title: Energy storage system based on transcritical CO₂ cycles
+and geological storage. Journal: Applied Thermal Engineering, 193,
+116813 (2021). DOI 10.1016/j.applthermaleng.2021.116813 . Pages: 14.
+
+Architecture. Conceptual electricity storage system combining a
+transcritical CO₂ charging heat pump, hot/cold stores, a power-
+discharge cycle and geological CO₂ storage, including site and
+operating-mode assumptions.
+
+Figures. p. 2 depicts the reversible heat-pump principle; later pages
+contain geological and process layouts, operating scenarios and
+economic modelling; p. 11 discusses conclusions.
+
+Reported outcomes. Modelled electricity-storage efficiency
+approximately 42–56%, estimated costs 70–120 USD/MWh under the
+proposed assumptions, with geological CO₂ storage estimates. These
+outputs are scenario/model dependent, not measured facility
+performance or costs applicable to the HZDR PhD by default.
+
+Distinctions. It is related to the conceptual context of CO₂-based
+electrothermal/geological storage, but not an empirical validation of an
+sCO₂ Brayton waste-heat control system. The geology adds
+independent spatial and economic assumptions absent from
+CARBOSOLA.
+
+Relevance: adjacent; useful for broader scope, not a main ORC
+interview source. Screenshots: pp. 2, 8, 11.
+
+
+
+Dataset audit A — TPMS_data (1).zip
+
+Identity and provenance. The for_RODARE/README.txt identifies the
+data as Heat Transfer and Flow Performance of CO₂–sCO₂ Heat
+Exchanger with Triply Periodic Minimal Surfaces at Low Reynolds
+Number. The Fluent input journal names Alexandre Guille, HZDR
+Institute of Fluid Dynamics, Thermal Energy and Process
+Technology, and specifies Ansys tools 2024 R1 / 24.1. This is a
+
+
+                  HZDR research source audit · 22 Nov 2026 · Page 11
+<PARSED TEXT FOR PAGE: 12 / 15>
+strong institutional/topic match to the advertised PhD group, but not
+evidence that the PhD will involve TPMS specifically. The
+corresponding publication was not part of the 10 PDF uploads, so
+the dataset cannot yet be checked against that paper's final figures,
+definitions or uncertainty statements.
+
+Archive and format. 28 archive entries; about 248 MB
+compressed / 258 MB unpacked, with roughly 110 MB Fluent
+results .dat.h5 and 111 MB case .cas.h5 , plus CAD examples, Fluent
+.jou scripts, one output log and six processed-text datasets. All ZIP
+member CRC checks passed. No archive-traversal paths were
+found. The supplied scripts were inspected as text; they were not
+executed.
+
+Representative inlet definitions ( for_RODARE/2_Fluent_files/
+2_TPMS_inputs.jou ):
+
+Boundary                Hot side               Cold side
+Working fluid                CO₂                    sCO₂
+Temperature                600 °C                 550 °C
+Pressure                    1 bar                200 bar
+Density specified   0.6061 kg/m³         124.3952 kg/m³
+Velocity relation   1 m/s nominal scaled by density ratio
+
+
+The velocity ratio of approximately 0.00487 for equal mass flux
+follows from the journal's entered densities. The data use a 50 K inlet
+temperature difference. Exact topology, fluid-specific flow cross
+sections, local thermal properties and energy conservation require
+closer analysis of the companion paper and geometries.
+
+HDF5 structural inspection. Both .cas.h5 and .dat.h5 opened
+successfully. The case mesh lists 824,075 cells; representative
+temperature/density/enthalpy fields also have 824,075 values, with
+selected flow fields having 718,461. The temperature array spans
+823.15–873.15 K, matching the 550–600 °C inlet range, and the
+sampled pressure array spans approximately 0.10–20 MPa. The
+inspected temperature, pressure, velocity, enthalpy and density arrays
+contained no NaNs/infinities. This is a sanity check, not a mesh-
+independence demonstration or independent thermal validation. Solid
+and fluid cells have different physical properties: do not treat the
+mean density across all cells as a single-fluid density.
+
+Cleaned datasets:
+
+
+
+
+                           HZDR research source audit · 22 Nov 2026 · Page 12
+<PARSED TEXT FOR PAGE: 13 / 15>
+File family                               Count Observed range
+Geometry variation, gyroid              54 cases   Hot Re ≈ 5.6–90.2; Nu ≈ 5.19–8.68
+Geometry variation, diamond             48 cases   Hot Re ≈ 4.9–69.9; Nu ≈ 5.45–8.03
+Geometry variation, primitive           54 cases   Hot Re ≈ 7.9–120.1; Nu ≈ 2.29–4.25
+Three mesh tests                          8 rows Mesh-size and grouped h / Δp reports
+                                            each
+Gyroid inlet-temperature                12 rows Temperature-dependent heat transfer and friction
+sensitivity                                     measures
+
+
+A controlled subset at dimensionless thickness t=2 , period L=4 mm
+contains six conditions for each topology. The supplied-reports plot
+TPMS_Nu_comparison.png reproduces a hot-side Nu-vs-Re comparison for
+that slice only; TPMS_f_comparison.png shows the corresponding
+reported friction factor. These are plots of supplied cleaned data,
+not newly simulated measurements.
+
+Validation work still necessary: inspect the companion paper;
+confirm effective hydraulic diameter and Nusselt definitions; correlate
+pressure drop with surface area and pumping power; reproduce the
+convergence metric and report uncertainty; reconcile wall-
+temperature/energy-balance consistency; test data export against
+Fluent report definitions; understand fluid property assumptions and
+turbulence/laminar-model choice; re-run selected CFD cases if ANSYS
+access is available.
+
+Interview relevance: Far stronger than a generic CFD dataset
+because it comes from the same HZDR institute and demonstrates
+practical trade-offs between compact heat transfer, friction and
+modelling assumptions. Do not infer that it is CARBOSOLA
+performance data or a delivered task for the advertised vacancy.
+
+
+Dataset audit B — data_availability_ORE.xlsx
+
+Actual identity: Supporting evidence for the URKM and UERM
+knowledge transformation methodology, version 1.1 dated 26 October
+2026. Sheets: Mappings (16 records), Evidence (16), Sources (8),
+Assessment (5), Coverage (13), Readme (27 entries). The workbook is a
+structured secondary-evidence and interpretation mapping about
+FlexBIT and CEEGS regulatory/scientific source documents.
+
+The Sources sheet lists identifiers S01–S08 and document locations,
+while Mappings links evidence identifiers to selected illustrative
+engineering requirements. The Readme explicitly disclaims new
+participant data, telemetry, simulations or experimental tests. No
+
+
+                             HZDR research source audit · 22 Nov 2026 · Page 13
+<PARSED TEXT FOR PAGE: 14 / 15>
+separate figure-generation numerical data are supplied. This is an
+example of traceability discipline, not input experimental or CFD
+data for the HZDR dynamic model. It was imported and inspected, not
+edited.
+
+Potential use: adopt the workbook's evidence/mapping/uncertainty
+discipline for an sCO₂ literature matrix, but maintain separate sources
+and do not copy the FlexBIT/CEEGS entries into the HZDR evidence
+base.
+
+
+
+What these files imply for the ORC presentation and the
+actual PhD
+
+Presentation: Keep it about fundamentals: four processes, first-law
+balances, finite-source heat matching, working-fluid choice, practical
+constraints. Danieli (2019) supports treating ORC and sCO₂ as
+alternative industrial waste-heat recovery technologies in a specific
+application. A coupled sCO₂–ORC cascade is physically possible but
+remains an additional hypothesis not proven by these uploads or
+the position notice. The main deck should not claim it is the planned
+CARBOSOLA setup.
+
+Actual doctorate: Put far more preparation into (a) transient, real-
+fluid state equations and heat-exchanger wall dynamics; (b)
+turbomachinery maps, losses, and off-design constraints; (c)
+experimental sensor calibration, sampling, uncertainty, operating
+envelopes and independent holdouts; (d) open-loop disturbance
+identification versus closed-loop controller qualification; and (e) whole-
+system energy/techno-economic evaluation over measured waste-heat
+profiles. Glos, Alsawy, Wang and the TPMS dataset are especially
+useful for these topics.
+
+Three high-value interview questions arising from the actual
+sources:
+
+1. The original CARBOSOLA turbine literature emphasizes inlet-
+   pressure and sealing losses. Which losses dominate the test
+   facility's actual transient dynamics, and are they identifiable from
+   installed measurements?
+2. The dynamic cycle literature uses corrected turbomachinery maps
+   and lumped-parameter exchangers. Which parameters are fixed by
+
+
+
+                   HZDR research source audit · 22 Nov 2026 · Page 14
+<PARSED TEXT FOR PAGE: 15 / 15>
+   component measurements, which are estimated, and which are
+   independently validated on CARBOSOLA load transients?
+3. Do the experiments cover changes in waste-heat inlet
+   temperature/flow, cooling-system conditions and potentially
+   inventory or valve actions? What safe constraints determine
+   allowable disturbance profiles?
+
+
+Still missing for a complete research-level review
+
+The two most useful documents to add are (1) the complete 2024
+ASME Turbo Expo paper The sCO₂ Facility CARBOSOLA: Design,
+Purpose and Use for Investigating Geological Energy Storage Cycles
+(DOI 10.1115/GT2024-122133 ), and (2) the associated paper for the
+uploaded TPMS CO₂–sCO₂ heat-exchanger dataset (the archive
+README does not supply its DOI). Those would enable source-to-data
+and source-to-facility verification at much greater depth. For the ORC-
+as-bottoming-cycle hypothesis, add a paper that actually models an
+integrated sCO₂–ORC layout, rather than a technology comparison.
+
+
+Deliverable index
+
+ • HZDR_Uploaded_Literature_and_Data_Audit_2026-11-22.md — this full
+   written assessment, with original file names and PDF page locators.
+ • HZDR_Paper_Illustrated_Evidence_Atlas.pdf — side-by-side
+   annotated key-page screenshots for each supplied PDF plus TPMS
+   figures.
+ • HZDR_Paper_Screenshots_All_Pages.zip — 143 screenshots, one
+   JPEG for each page of each supplied PDF, organized by source ID.
+ • HZDR_TPMS_Data_Check.json — summary of ZIP, numerical data and
+   HDF5 integrity checks.
+
+The screenshot PDFs are user-uploaded source documents shown
+only for reading and source verification; they should not be assumed
+to carry unrestricted reuse rights. No paper-derived figure has been
+claimed as an independently generated model result.
+
+
+
+
+                  HZDR research source audit · 22 Nov 2026 · Page 15

@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "path": "docs/reports/2026-11-27/hzdr-literature-audit/reviews/Academic_Set_QA_Methods.extracted.txt",
+      "source": "HZDR_Academic_Set_QA_Methods.pdf",
+      "lines": 82,
+      "representation": "extracted report text, not original PDF; figures/layout not preserved"
+    },
+    {
+      "path": "docs/reports/2026-11-27/hzdr-literature-audit/reviews/TPMS_Dataset_Methods_Academic.extracted.txt",
+      "source": "HZDR_TPMS_Dataset_Methods_Academic.pdf",
+      "lines": 105,
+      "representation": "extracted report text, not original PDF; figures/layout not preserved"
+    },
+    {
+      "path": "docs/reports/2026-11-27/hzdr-literature-audit/reviews/CoolProp_8_Independent_Reproduction_Report.extracted.txt",
+      "source": "HZDR_CoolProp_8_Independent_Reproduction_Report.pdf",
+      "lines": 188,
+      "representation": "extracted report text, not original PDF; figures/layout not preserved"
+    },
+    {
+      "path": "docs/reports/2026-11-27/hzdr-literature-audit/reviews/Uploaded_Literature_and_Data_Audit_2026-11-22.extracted.txt",
+      "source": "HZDR_Uploaded_Literature_and_Data_Audit_2026-11-22.pdf",
+      "lines": 714,
+      "representation": "extracted report text, not original PDF; figures/layout not preserved"
+    },
+    {
+      "path": "docs/reports/2026-11-27/hzdr-literature-audit/registers/publication_status.set10.extracted.txt",
+      "source": "publication_status.csv",
+      "lines": 62,
+      "representation": "spreadsheet text extract; not byte-identical CSV; reader may add row indices"
+    },
+    {
+      "path": "docs/reports/2026-11-27/hzdr-literature-audit/registers/page_reading_register.set10.extracted.txt",
+      "source": "page_reading_register(5).csv",
+      "lines": 713,
+      "representation": "spreadsheet text extract; not byte-identical CSV; reader may add row indices"
+    },
+    {
+      "path": "docs/reports/2026-11-27/hzdr-literature-audit/reading/Set_11.reported_transcript.extracted.txt",
+      "source": "Pasted text(6).txt",
+      "lines": [
+        626,
+        1323
+      ],
+      "representation": "supplied conversation transcript of Set 11, not original report"
+    }
+  ],
+  "incomplete": [
+    {
+      "name": "HZDR_Literature_and_Data_Audit_EXPANDED_v2.pdf",
+      "path": "reviews/Literature_and_Data_Audit_EXPANDED_v2",
+      "total": 1272,
+      "end": 1000,
+      "warnings": []
+    }
+  ]
+}

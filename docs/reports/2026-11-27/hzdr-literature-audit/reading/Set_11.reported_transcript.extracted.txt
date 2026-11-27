@@ -1,0 +1,702 @@
+Source: Pasted text(6).txt
+Representation: supplied conversation transcript of Set 11, not original report.
+Status: historical audit, not new independent verification.
+
+HZDR exhaustive literature audit — Set 11
+1. Kang et al. (2026) — off-design behaviour and thermal inertia
+DOI: 10.1016/j.applthermaleng.2026.131639
+
+All 24 pages have been individually examined. This study is particularly relevant to the HZDR doctoral project because it combines mean-line turbomachinery models with spatially discretized, time-dependent recuperator models.
+
+1.1 Design conditions
+Parameter
+
+Published value
+
+Main compressor inlet temperature
+
+305 K
+
+Main compressor inlet pressure
+
+7.5 MPa
+
+Turbine inlet temperature
+
+873.15 K
+
+Total CO₂ mass flow
+
+150 kg/s
+
+Pressure ratio
+
+3
+
+Main compressor flow fraction
+
+0.7
+
+Net shaft power
+
+13.68 MW
+
+Cycle thermal efficiency
+
+44.35%
+
+These are numerical design conditions, not operating measurements from a 13.68 MW experimental plant.
+
+1.2 Thermal inertia and wall thickness
+The authors investigate recuperator wall thicknesses from 50% to 150% of the reference thickness.
+
+Simulated stabilization time
+50% reference thickness
+
+31 s
+
+150% reference thickness
+
+61 s
+
+Source: Kang et al., p. 17 and Figure 23. Reported simulation results, not experimentally measured settling times.
+Tripling the wall thickness increases the reported stabilization time by approximately 97%, while final net power remains essentially unchanged.
+
+However, the model neglects the thermal resistance across the separating wall. Consequently, its conclusion about unchanged steady-state performance is conditional on that modelling assumption.
+
+In a real exchanger, increasing wall thickness can also change conductive resistance, pressure containment, material cost and exchanger geometry.
+
+1.3 Numerical implementation concerns
+Location
+
+Audit finding
+
+p. 2
+
+Pr is incorrectly expanded as Planck rather than Prandtl number
+
+p. 7, Fig. 8
+
+Heat-exchanger comparisons use literature simulation data
+
+p. 8, Eqs. 16–19
+
+Fanning-form friction factor is named Darcy
+
+p. 17
+
+Primary heater is represented by a 0-D model
+
+p. 22, Table A1
+
+Several printed loss-model expressions overlap
+
+p. 23, Eq. C1
+
+Malformed effectiveness denominator
+
+p. 23, Eq. C3
+
+Cold-side maximum heat-transfer expression appears sign-reversed
+
+The last issue is significant. The maximum heat uptake of the cold stream should ordinarily be positive:
+
+Q
+˙
+max
+⁡
+,
+c
+=
+m
+˙
+c
+[
+h
+(
+T
+h
+,
+i
+n
+,
+p
+c
+,
+o
+u
+t
+)
+−
+h
+(
+T
+c
+,
+i
+n
+,
+p
+c
+,
+i
+n
+)
+]
+Q
+˙
+​
+  
+max,c
+​
+ = 
+m
+˙
+  
+c
+​
+ [h(T 
+h,in
+​
+ ,p 
+c,out
+​
+ )−h(T 
+c,in
+​
+ ,p 
+c,in
+​
+ )]
+The published equation subtracts these enthalpies in the reverse order. The actual MATLAB implementation has not been examined.
+
+1.4 Off-design optimization: mathematical verification
+Table 5 gives three optimized operating conditions.
+
+Case
+
+Baseline efficiency
+
+Optimized efficiency
+
+Absolute improvement
+
+Compressor inlet pressure 8.1 MPa
+
+40.32%
+
+41.51%
+
+1.19 pp
+
+Turbine inlet temperature 823.15 K
+
+37.95%
+
+39.21%
+
+1.26 pp
+
+Turbine inlet temperature 773.15 K
+
+36.76%
+
+37.42%
+
+0.66 pp
+
+The absolute improvements reproduce the reported range. Expressed as relative efficiency improvements, they are approximately 2.95%, 3.32% and 1.80%, respectively.
+
+The distinction between percentage points and relative percentages should be retained.
+
+1.5 Relevance to our ORC presentation
+At a turbine inlet temperature of 873.15 K, Kang et al. report:
+
+Maximum cycle efficiency of 44.35% at a pressure ratio of 3.
+
+Maximum net power of 14.45 MW at a pressure ratio of 3.5.
+
+This independently supports the broader principle that maximizing thermodynamic efficiency and maximizing power are different optimization objectives.
+
+However, Kang's model prescribes turbine inlet temperature and circulating mass flow. It is therefore not equivalent to our finite-source, pinch-constrained waste-heat recovery model.
+
+2. Liu et al. (2024) — compressor technology and near-critical compression
+DOI: 10.1016/j.energy.2024.131288
+
+All 20 pages have been individually examined.
+
+2.1 Compressibility factor versus actual fluid compressibility
+On page 2, the authors associate zero compressibility factor with incompressible fluid behaviour. This is not a correct thermodynamic definition.
+
+The compressibility factor is:
+
+Z
+=
+p
+ρ
+R
+T
+Z= 
+ρRT
+p
+​
+ 
+The isothermal compressibility is:
+
+κ
+T
+=
+1
+ρ
+(
+∂
+ρ
+∂
+p
+)
+T
+κ 
+T
+​
+ = 
+ρ
+1
+​
+ ( 
+∂p
+∂ρ
+​
+ ) 
+T
+​
+ 
+These are different quantities. A low value of 
+Z
+Z indicates departure from ideal-gas behaviour, but it does not establish that the fluid is incompressible. Near the critical point, CO₂ can exhibit both high density and very high isothermal compressibility.
+
+This distinction is essential for understanding why near-critical compression reduces required work while making dynamic pressure and inventory control challenging.
+
+2.2 Cross-paper verification of condensation limits
+Liu's Equation 2, page 5, explicitly includes:
+
+h
+0
+=
+h
+l
+i
+m
+i
+t
++
+V
+l
+i
+m
+i
+t
+2
+2
+h 
+0
+​
+ =h 
+limit
+​
+ + 
+2
+V 
+limit
+2
+​
+ 
+​
+ 
+This independently supports the mathematical formulation used by Kim et al. (2026) and further highlights the apparent missing factor of two in Zhu et al. (2023).
+
+The review also discusses metastable CO₂ states, leading-edge condensation, inlet guide vanes, blade geometry and tip-clearance effects.
+
+These are useful research directions, but the reviewed CFD predictions do not establish that condensation has been experimentally observed throughout a compressor's internal flow passages.
+
+2.3 Compressor prototype comparison
+Using the reported design data in Tables 2–3, pages 14–15, I reconstructed the following operating quantities.
+
+Prototype
+
+Design speed
+
+Inlet pressure
+
+Pressure ratio
+
+Implied outlet pressure
+
+Sandia
+
+75,000 rpm
+
+7.687 MPa
+
+1.818
+
+13.97 MPa
+
+KAERI
+
+36,000 rpm
+
+7.94 MPa
+
+1.75
+
+13.90 MPa
+
+KAIST
+
+36,000 rpm
+
+7.6 MPa
+
+1.9
+
+14.44 MPa
+
+SRI
+
+27,409 rpm
+
+8.517 MPa
+
+1.910
+
+16.27 MPa
+
+CAS
+
+40,000 rpm
+
+8.0 MPa
+
+2.5
+
+20.00 MPa
+
+SMDERI
+
+40,000 rpm
+
+8.3 MPa
+
+1.45
+
+12.04 MPa
+
+XTPRI
+
+40,000 rpm
+
+8.3 MPa
+
+1.99
+
+16.52 MPa
+
+The calculated outlet pressures are derived design quantities, not newly verified experimental measurements.
+
+2.4 The research gap
+The review identifies four major areas requiring further investigation:
+
+Experimental characterization of condensation inside compressors.
+
+Dynamic compressor behaviour, including surge and rotating stall.
+
+Scale-up of compressor technology.
+
+Coupled regulation of compressors and complete sCO₂ power systems.
+
+These correspond closely to the modelling, experimental and control challenges relevant to the HZDR vacancy.
+
+3. Marchionni et al. (2020) — high-grade waste-heat recovery
+DOI: 10.1007/s42452-020-2116-6
+
+All 13 pages have been individually examined.
+
+3.1 European industrial waste-heat potential
+Figure 1, page 3, provides a historical assessment of the EU-28 industrial waste-heat resource.
+
+Industrial final energy consumption
+3,196 TWh
+Theoretical waste-heat potential
+918 TWh
+Carnot-based WHR potential
+279 TWh
+High-temperature theoretical heat
+275.4 TWh
+Effect of heat quality on recovery potential
+High temperature
+Low temperature
+Medium temperature
+Low temperature: 51
+Medium temperature: 19
+High temperature: 30
+Theoretical heat potential
+High temperature
+Low temperature
+Medium temperature
+Low temperature: 23
+Medium temperature: 21
+High temperature: 55
+Carnot-based potential
+Reconstructed from Figure 1(c–d). The original Carnot-based percentages sum to 99% because of rounding.
+The important result is that low-temperature heat contributes the largest share of theoretical waste heat, whereas high-temperature heat contributes the largest share of the Carnot-based recovery potential.
+
+This is a valuable scientific explanation of why the quantity of waste heat and its thermodynamic quality must be evaluated separately.
+
+There is also a boundary inconsistency: the abstract uses temperatures above 300°C, whereas the classification associated with Figure 1 defines high temperature as above 270°C. The numerical estimate should therefore be cited with that qualification.
+
+3.2 Waste-heat system sizing discrepancy
+On page 4, the paper associates a 50 kWe system with a 300 kW thermal source and 20% efficiency.
+
+Those three quantities do not directly reconcile:
+
+300
+×
+0.20
+=
+60
+ 
+k
+W
+300×0.20=60 kW
+Alternatively, 50 kW electrical output from 300 kW of thermal input corresponds to:
+
+η
+=
+50
+300
+=
+16.67
+%
+η= 
+300
+50
+​
+ =16.67%
+The figures may incorporate an unstated heat-recovery factor, auxiliary consumption or approximate system sizing. They should not be imported into our model as an exact energy balance.
+
+3.3 Technology selection for industrial waste heat
+The paper's Figure 2 is a particularly useful reference for the interview because it compares ORC, steam Rankine, trilateral flash cycles and sCO₂ technology according to both source temperature and available thermal power.
+
+Its recommendations are preliminary technology-screening guidance, not hard operating boundaries. Actual selection also depends on cooling conditions, source variability, working-fluid stability, component availability, parasitic loads and economics.
+
+The article is published under CC BY 4.0. Figure 2 is therefore a strong candidate for the evidence atlas and supporting presentation material, subject to checking for separately credited third-party content.
+
+4. Additional mathematical verification
+Kang's semicircular heat-exchanger channel geometry contains two apparent printed formula errors that should be resolved before implementing its model.
+
+For a semicircular channel of diameter 
+d
+d, the correct geometric relationships are:
+
+A
+=
+π
+d
+2
+8
+A= 
+8
+πd 
+2
+ 
+​
+ 
+P
+w
+e
+t
+=
+(
+π
++
+2
+)
+d
+2
+P 
+wet
+​
+ = 
+2
+(π+2)d
+​
+ 
+D
+h
+=
+4
+A
+P
+w
+e
+t
+=
+π
+d
+π
++
+2
+D 
+h
+​
+ = 
+P 
+wet
+​
+ 
+4A
+​
+ = 
+π+2
+πd
+​
+ 
+For the 2 mm channel used in the paper's model comparison:
+
+Quantity
+
+Independently calculated
+
+Flow area
+
+1.5708 mm²
+
+Wetted perimeter
+
+5.1416 mm
+
+Hydraulic diameter
+
+1.2220 mm
+
+The printed area expression on page 8 lacks the squared diameter, while its wetted-perimeter expression has an inconsistent denominator. These are potentially consequential implementation issues, although the underlying software may use the correct formulas.
+
+5. Set 11 numerical results
+72
+Executable checks and diagnostics
+Agreement with published values
+
+26
+
+Derived diagnostics
+
+40
+
+Numerical comparison discrepancies
+
+4
+
+Rounding cautions
+
+2
+
+The four numerical discrepancy entries represent two underlying source issues, rather than four independent errors.
+6. Cumulative reading progress
+420 / 1,166
+36.02%
+Previously completed
+363 pages
+
+Completed in Set 11
+57 pages
+
+Remaining
+746 pages
+
+Publications fully read
+27 / 57
+Remaining publications
+30
+Publication
+
+Pages examined
+
+Status
+
+Kang et al. (2026)
+
+24/24
+
+Complete
+
+Liu et al. (2024)
+
+20/20
+
+Complete
+
+Marchionni et al. (2020)
+
+13/13
+
+Complete
+
+7. Updated academic documents
+Deliverable
+
+Download
+
+Set 11 academic report, including all 57 page-specific observations
+
+PDF
+
+All 57 original page screenshots with SHA-256 provenance
+
+ZIP
+
+Cumulative page-reading register
+
+CSV
+
+Publication completion register
+
+CSV
+
+Numerical verification ledger
+
+CSV
+
+Executable numerical verification
+
+Python
+
+Complete Set 11 audit package
+
+ZIP
+
+The five-page academic report has been rendered and visually checked. Both ZIP archives passed integrity testing.
+
+Limitations: All 57 pages were individually inspected at 144 dpi. The mathematical work includes independent arithmetic, analytical and dimensional checks, but not a new CoolProp execution, complete CFD reproduction or reconstruction of Kang's original MATLAB model.
+
+8. Next reading set
+Set 12 should focus on dynamic control and rigorous scientific verification:
+
+Wang et al. (2021) — dynamic performance and control strategies, 28 pages.
+
+Celik et al. (2008) — numerical discretization uncertainty and GCI, 4 pages.
+
+Moffat (1988) — experimental uncertainty propagation, 15 pages.
+
+Next checkpoint target: 467/1,166 pages and 30/57 publications.
+
+
+HZDR_Full_Resolution_Reading_Set_11.pdf
+PDF
+
+page_reading_register.csv
+Spreadsheet
+
+publication_status.csv
+Spreadsheet
+2 more
+

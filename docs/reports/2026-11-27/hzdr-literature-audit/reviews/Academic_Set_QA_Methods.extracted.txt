@@ -1,0 +1,86 @@
+Source: HZDR_Academic_Set_QA_Methods.pdf
+Representation: extracted report text, not original PDF; figures/layout not preserved.
+Status: historical audit, not new independent verification.
+
+<PARSED TEXT FOR PAGE: 1 / 2>
+       Provenance and Quality Assurance of the HZDR
+                  Research Document Set
+                                                  Abhijith Sivaprasadan
+                        Editorial methods and evidence-status statement | 22 November 2026
+
+Abstract. This statement documents the provenance, layout verification and limitations of an academic-format
+conversion of the HZDR sCO2 source audit and related research notes. The reference layout is a compact serif-
+style critical literature review with numbered sections, simple three-column tables, source-specific limitations
+and restrained figure captions. The reformatting does not constitute independent thermodynamic, CFD or
+experimental validation.
+
+
+1 Document coverage and editorial objective
+The accompanying set provides a focused critical manuscript, the complete source-by-source audit, a separate
+CARBOSOLA evidence supplement, an illustrated evidence atlas, and a compact TPMS dataset methods
+note. These replace earlier dashboard-style audit reporting with a single academic typographic system. The
+earlier original PDFs, uploaded scientific papers, CARBOSOLA source extract, KTH course material, ORC
+presentation slides, the larger PhD handbook and the master compendium remain unchanged.
+
+Document                                                        Verified pages Purpose
+Critical literature review                                                 6 Concise technical argument, research
+                                                                             gaps and selected references
+Complete source-by-source audit                                           15 Detailed coverage, paper limitations,
+                                                                             numerical discrepancies, data files
+CARBOSOLA supplementary audit                                              7 Institutional facility context and eight
+                                                                             newer papers
+Academic evidence atlas                                                   52 Fifty numbered page-level images with
+                                                                             cautions and provenance
+TPMS data methods note                                                     3 CFD archive integrity, dimensional
+                                                                             boundaries and processed comparisons
+
+
+2 Source and visual verification
+The original audit batch contained 10 PDFs comprising 143 source pages. The second upload contained eight
+PDFs comprising 161 source pages. The combined record therefore covers 18 PDFs and 304 source pages.
+The academic atlas reproduces 50 selected original PDF pages, retaining the one-based file page number
+and exact file identity. The prior two screenshot archives separately preserve all 143 and 161 pages. Both
+screenshot ZIP archives passed ZIP member checks at the time of this editorial packaging.
+Each final PDF was reopened for programmatic inspection. The completed checks include: PDF parseability;
+nonzero text on every page; page count; source-page identifiers on each illustrated plate; a single reproduced
+source screenshot per plate; and absence of text outside the safe document boundaries in the checked extracted
+text. Sample pages and whole-document contact sheets were visually inspected. Full native interactive in-
+spection of every glyph in every screenshot is not claimed; zoom into the original papers for precise figure
+reading.
+The original PNG plots for the TPMS note originate from cleaned tables in the earlier audit, not a new
+Fluent run. The single block schematic in the critical review is a conceptual illustration distinguishing
+sCO2 bottoming, ORC alternatives and a hypothetical sCO2 –ORC cascade; it is not an as-built CARBOSOLA
+process diagram.
+
+
+HZDR vacancy 2026/129 | Critical literature evidence                                                               1/2
+<PARSED TEXT FOR PAGE: 2 / 2>
+3 Principal interpretation and validation limits
+The reports preserve the following distinctions: (1) the conceptual 51 MW, 427 kg/s Siemens turbine from an
+industrial design case versus CARBOSOLA’s separately stated 1.32 kg/s experimental capability; (2) numerical
+sCO2 Brayton waste-heat recovery versus transcritical CO2 energy storage involving geological reservoirs; (3)
+ORC as an alternative heat-recovery technology versus a possible but unconfirmed downstream ORC; (4)
+simulation-based figures versus directly measured operating results; and (5) quantitative risk/siting framework
+outputs versus validated equipment failure frequencies or independently verified geological sites.
+The Unger et al. pre-cooler source contains inconsistent fin-height statements: 4 mm in the abstract, 0.4 mm
+in one body passage and 0.04 mm in geometry-related analysis and conclusions. The document set records
+these conflicting values; it does not claim direct author confirmation of the intended dimension. A mismatched
+philosophy article under a Carro filename is excluded from the engineering evidence base. The 61-page Fogel
+SSRN study is explicitly an unreviewed preprint. The institutional webpage was supplied as text, not an
+original browser screenshot.
+No new full-cycle property-model computation, Fluent solver run, experiment, model-parameter calibration,
+controller qualification or reproduction of the source authors’ techno-economic, geological or life-cycle model
+has been performed as part of the academic formatting. Scientific evidence and editorial quality assurance are
+separate forms of verification.
+
+4 Reproduction materials
+Editable Markdown is provided for the review, audit, supplement, methods note and this QA statement. The
+atlas includes its LaTeX source, selected source-page images and machine-readable plate manifest. A common
+LaTeX header specifies embedded Latin Modern typography, A4 layout, academic heading styles, tables and
+footers; no typeface files are distributed. The package includes a SHA-256 index of output PDFs. Further
+changes should use these editable sources, regenerate the PDFs and repeat visual page inspection.
+
+
+
+
+HZDR vacancy 2026/129 | Critical literature evidence                                                        2/2

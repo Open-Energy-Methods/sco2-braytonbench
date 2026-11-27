@@ -1,0 +1,192 @@
+Source: HZDR_CoolProp_8_Independent_Reproduction_Report.pdf
+Representation: extracted report text, not original PDF; figures/layout not preserved.
+Status: historical audit, not new independent verification.
+
+<PARSED TEXT FOR PAGE: 1 / 3>
+ Independent CoolProp 8.0 Reproduction of the
+ HZDR ORC Interview Models
+ Technical verification note | 27 November 2026 | Based on
+ HZDR_ORC_Fundamentals_v5_Research_Grounded.pptx
+
+ Abstract. This independent computational reconstruction directly evaluates
+ reference-equation-of-state thermodynamic properties using CoolProp 8.0.0 and implements
+ fresh pump, expander, heat-exchanger pinch, recuperator, evaporation-temperature sweep and
+ supercritical-CO2 Brayton models. The original presentation generator and earlier
+ Peng–Robinson solver were not imported into the successful reference-EOS run. The baseline
+ thermodynamic quantities and design comparisons reproduce the deck to its displayed precision.
+ Results are model-to-model numerical checks, not experimental validation.
+
+
+ 1. Scope, sources and computational provenance
+ The examined presentation has eight oral slides and sixteen appendix slides. Numerical claims
+ cover a saturated-isobutane ORC, a water cycle under matched temperatures, finite
+ sensible-source pinch analysis, superheat and recuperation sensitivities, and an illustrative
+ simple/recuperated sCO2 Brayton comparison. The independent calculation was executed in an
+ isolated Python 3.11 environment with CoolProp 8.0.0 and SciPy. The executing script used no
+ imports from previous ORC projects.
+ A separate local 8.0.0-pinned standalone implementation is included for reproducibility. The complete
+ archived raw output of the isolated run is identified by a SHA-256 hash; the delivered JSON contains the
+ numerical summary captured from that execution. The runtime used for PDF generation cannot install
+ CoolProp directly, so rerun the included standalone implementation on a machine with CoolProp 8.0.0.
+
+
+ 2. Boundary conditions and methods
+  Quantity                          ORC case                             sCO2 Brayton appendix
+
+  Heat source                       150 °C; 1 kW/K                       450 °C; 1 kW/K
+
+  Cycle pressure/temperatures       90 °C evaporator, 30 °C condenser    20/7.7 MPa; 430 °C turbine in, 32
+                                                                         °C compressor in
+
+  Machine isentropic efficiencies   pump 0.75, expander 0.80             compressor 0.85, turbine 0.90
+
+  External HX constraint            10 K min local approach              10 K min local approach
+
+  Thermophysical fluid models       HEOS IsoButane, Water; IF97          HEOS CarbonDioxide
+                                    cross-check
+
+  Exclusions                        HX sizing, pressure losses,          HX sizing, maps, equipment loss
+                                    mechanical maps                      models
+
+ All baseline enthalpy and entropy properties are obtained by direct CoolProp property calls. The
+ cycle uses the conventional isentropic-efficiency definitions. In the countercurrent heater,
+ heat-source temperature is evaluated on a common cold-to-hot enthalpy coordinate, and the
+ minimum permissible working-fluid flow is calculated from the local 10 K approach. The hot-end
+ approach is evaluated separately. The source balance is Q = C (Tsource,in - Tsource,out).
+
+
+ 3. Independently reproduced ORC cycle
+  Metric                                             Isobutane                 Water
+
+  Evaporation pressure, bar(a)                       16.4196                   0.7018
+
+
+
+
+HZDR · Independent thermodynamic verification | 27 November 2026                                             1
+<PARSED TEXT FOR PAGE: 2 / 3>
+  Metric                                           Isobutane                 Water
+
+  Condensation pressure, bar(a)                    4.0472                    0.04247
+
+  Cycle thermal efficiency, %                      10.4686                   12.6012
+
+  Working-fluid mass flow, kg/s                    0.214300                  0.021906
+
+  Recovered source heat, kW                        84.3466                   55.5031
+
+  Net shaft power, kW                              8.82993                   6.99404
+
+  Heat-source outlet, °C                           65.653                    94.497
+
+  Sensible preheat share, %                        40.721                    9.915
+
+  Expander outlet volume flow, m³/s                0.02196                   0.65639
+
+ The isobutane expander outlet is 45.675 °C, corresponding to 15.675 K superheat above the 30
+ °C saturation temperature. The water expander exhaust has vapour quality 0.91136, or 8.864%
+ liquid by mass. The source-matched ORC delivers 51.967% more recovered heat and 26.249%
+ more net shaft power than the water case under these specified constraints.
+
+ For water, the IF97 cross-check gives 12.60259% thermal efficiency and 6.99462 kW compared
+ with IAPWS-95 values 12.60116% and 6.99404 kW. The unrounded efficiency difference is
+ 0.00143 percentage points; it appears as 0.002 points when the two separately rounded
+ percentages are subtracted.
+
+
+ 4. Finite-source solver and numerical refinement
+ The local limiting point is at 90 °C for both base fluids (the 100 °C source temperature at the
+ boiling pinch, giving 10 K). Runs with 101, 301, 1001, 4001 and 8001 working-fluid enthalpy
+ grid points all reproduce the same baseline mass flow and net power to the returned numerical
+ precision when saturation boundaries are inserted exactly. This is a discretization check at the
+ investigated condition, not a universal proof of continuous optimality.
+
+ The separate first-law arithmetic reconstruction checked 40 relationships; all 36 comparisons
+ against reported slide values pass at their displayed precision. Numerical first-law residuals
+ from the reference EOS are 0 J/kg (isobutane) and 2.9×10⁻¹⁰ J/kg (water).
+
+
+ 5. Design sweeps and recuperation
+  Case                                                         Reproduced net shaft power
+
+  Water sweep maximum                                          7.13129 kW at 82 °C
+
+  Isobutane sweep maximum                                      8.85021 kW at 93 °C
+
+  Isobutane +5 K superheat                                     8.65195 kW
+
+  Isobutane +10 K superheat                                    8.48681 kW
+
+  Internal recuperation (5 K)                                  8.82993 kW; η 10.9721%
+
+  Source T_out ≥ 80 °C, no recup                               7.32804 kW
+
+  Source T_out ≥ 80 °C, recuperated                            7.68048 kW
+
+ The 55–125 °C evaporation-temperature sweep used 1 K increments and returned no
+ property/feasibility errors. For this case, isobutane internal recuperation transfers 18.061 kJ/kg,
+ raises thermal efficiency to 10.972%, and leaves pinch-constrained shaft power unchanged. A
+ source-outlet restriction of at least 80 °C changes that result, increasing shaft power from 7.328
+ to 7.680 kW in the recuperated configuration.
+
+
+
+HZDR · Independent thermodynamic verification | 27 November 2026                                       2
+<PARSED TEXT FOR PAGE: 3 / 3>
+ 6. Finite-source exergy
+ For an environmental reference at 30 °C and constant source heat-capacity rate, the incoming
+ available thermal exergy is 18.89978 kW. Exergy extracted with the cooled stream is 16.95432
+ kW. The net shaft output represents 46.720% of the former and 52.081% of the latter. These
+ metrics have distinct denominators.
+
+
+ 7. Independent sCO2 Brayton appendix reconstruction
+  Quantity                                           Recuperated                 Simple
+
+  Thermal efficiency, %                              32.034                      14.753
+
+  Heater inlet CO2, °C                               223.450                     61.283
+
+  Recovered source heat, kW                          216.550                     378.717
+
+  Net shaft power, kW                                69.371                      55.873
+
+  Source outlet, °C                                  233.450                     71.283
+
+  CO2 mass flow, kg/s                                0.8403                      0.6768
+
+ At the compressor entry the predicted CO₂ density is 601.73 kg/m³ and the
+ compressor-to-turbine work ratio is 0.2065. This is an assumed steady, idealized thermodynamic
+ comparison, not a measurement from CARBOSOLA.
+
+
+ 8. Scientific verdict and unresolved limits
+ Verdict: The reported reference-EOS values in the v5 interview deck were independently
+ reproduced to displayed precision. No material inconsistency in the examined base cycle, source
+ matching, optimization sweep, recuperation sensitivity, exergy calculation or simple/recuperated
+ sCO₂ appendix was found.
+
+ Limits: The study does not represent experimental validation, certified component performance,
+ detailed exchanger sizing, pressure-drop or cost estimation. The grid check demonstrates
+ convergence at the specific boiling-pinch case; it does not establish a global continuous optimum
+ for every possible heat-exchanger configuration. The independent execution was performed in a
+ separate remote research runtime because the local runtime could not download the required
+ CoolProp wheel.
+
+
+ 9. Reproducibility record
+ Executed CoolProp 8.0.0 script SHA-256: 1d725ca5b262ad560ee75678c3f338f3e19571601c2daeb2ff534be35bdbff60
+
+ Original full numerical JSON SHA-256: b1e68cfd45f154224cd54a18fc1d540e9cbc78dee12955486a73542d51e7a317
+
+ Included independently authored local standalone script: independent_coolprop_reproduction.py. It is
+ syntax-checked and pinned to CoolProp 8.0.0 but was not executed locally because the library was
+ unavailable. The numerical table in this report originates from the successful isolated CoolProp 8.0.0 run.
+
+ Related sources: Bücker & Wagner (2006) isobutane; Wagner & Pruß (2002) water; Span & Wagner
+ (1996) CO₂; Bell et al. (2014) CoolProp. Numerical claims are conditional on stated model assumptions.
+
+
+
+
+HZDR · Independent thermodynamic verification | 27 November 2026                                               3

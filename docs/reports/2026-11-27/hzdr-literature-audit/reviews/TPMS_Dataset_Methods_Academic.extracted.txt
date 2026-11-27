@@ -1,0 +1,109 @@
+Source: HZDR_TPMS_Dataset_Methods_Academic.pdf
+Representation: extracted report text, not original PDF; figures/layout not preserved.
+Status: historical audit, not new independent verification.
+
+<PARSED TEXT FOR PAGE: 1 / 3>
+      Thermal–Hydraulic Evidence in an HZDR TPMS
+                Heat-Exchanger Dataset
+                                                  Abhijith Sivaprasadan
+              Data integrity and reproducibility note | HZDR vacancy 2026/129 | 22 November 2026
+
+Abstract. This methods note reports a bounded inspection of an uploaded TPMS CO2 /sCO2 research dataset
+associated with the HZDR Institute of Fluid Dynamics. It identifies the file formats, original CFD boundary
+conditions, numerical array checks, and a common-geometry comparison of gyroid, diamond and primitive
+surfaces. It distinguishes reading supplied numerical output from independently rerunning CFD or validating
+heat-transfer correlations.
+
+
+1 Dataset identity and scope
+The inspected archive, TPMS_data (1).zip, identifies itself as Heat Transfer and Flow Performance of CO2 –sCO2
+Heat Exchanger with Triply Periodic Minimal Surfaces at Low Reynolds Number. The included Fluent journal
+metadata identifies an HZDR-aﬀiliated author, and the project files reference Ansys 2024 R1 / Fluent 24.1.
+The companion peer-reviewed article was not supplied in this dataset batch. This is relevant to compact heat
+exchangers in power cycles but is not a CARBOSOLA whole-plant measurement campaign, and the HZDR
+PhD vacancy does not explicitly prescribe TPMS geometry work.
+The ZIP archive has 28 entries and passed a complete member CRC integrity check. The recorded ZIP SHA-
+256 is 13231e1988570e8ad6d4b2f8c5948e5f8606005a4522b63a6a58e72343ee4010. The extracted file content comprises
+representative CAD geometry, Fluent journal scripts, case/results HDF5 arrays, processed flow/heat-transfer
+tables and mesh-level variation data. No Fluent case was executed during the present audit. No experimental
+sensor data or calibration records were supplied.
+
+2 Boundary conditions and numerical checks
+The representative Fluent journal specifies a nominal hot CO2 stream at 600 °C and 1 bar and a nominal
+cold, high-pressure CO2 stream at 550 °C and 200 bar. The specified inlet densities are 0.6061 and 124.3952
+kg/m3 . Their nominal density ratio, about 0.00487, is relevant to setting velocity ratios under matched mass-
+flux assumptions. Actual mass conservation must be assessed using the correct flow areas and component
+boundaries. The inlet temperature difference is 50 K; this does not determine exchanger effectiveness by itself.
+
+Audit field                                 Recorded result                   Interpretation boundary
+ZIP member integrity                        28 entries, CRC test passed       Archive readability only
+Case mesh                                   824,075 listed cells              Mesh size is not a convergence
+                                                                              demonstration
+Selected flow field                         718,461 entries                   Not every dataset is a fluid-only cell
+                                                                              quantity
+Sampled temperature                         823.15–873.15 K                   Consistent with nominal 550–600 °C
+                                                                              inputs
+Sampled pressure                            Approximately 0.10–20 MPa         Requires phase/region and boundary
+                                                                              context
+Selected fields                             Density, enthalpy, temperature,   No NaNs is not a physical correctness
+                                            pressure and velocities finite    test
+
+
+The HDF5 case and result files were opened with a standard scientific Python reader. Structural and range
+checks can detect corruption and some reporting errors, but do not demonstrate residual convergence, mesh
+independence, model suitability or experimental validity. In particular, volume averages of mixed solid/fluid
+
+HZDR vacancy 2026/129 | Critical literature evidence                                                               1/3
+<PARSED TEXT FOR PAGE: 2 / 3>
+cells are not meaningful single-fluid property estimates.
+
+3 Controlled geometry comparison
+The processed datasets report 54 gyroid, 48 diamond and 54 primitive geometry-variation cases. Across
+the full reported variation sets, hot-side Reynolds numbers span approximately 5.60–90.19 (gyroid), 4.85–69.94
+(diamond), and 7.88–120.11 (primitive). Corresponding reported Nusselt intervals are 5.19–8.68, 5.45–8.03 and
+2.29–4.25, respectively.
+A prior controlled comparison fixed the dimensionless thickness parameter at 𝑡 = 2 and period at 𝐿 = 4 mm,
+retaining six cases for each of the three surfaces. Figures 1 and 2 reproduce graphics derived from those supplied
+tables; the data are not new experiments and have not been regenerated by Fluent in the present document.
+
+
+
+
+Figure 1. Reported hot-side Nusselt number against Reynolds number for the controlled-geometry subset. Original ana-
+lytical plot from the previous source audit, based on supplied processed outputs; no independent CFD recreation.
+
+These two plots should be interpreted jointly. A geometry that increases Nusselt number may also increase
+pressure loss, auxiliary pumping power and mechanical fabrication complexity. The observations therefore do
+not establish an optimal installed heat-exchanger design without matching heat duty, allowable pressure drop,
+channel area, structural constraints and cost.
+
+4 Required steps for scientific qualification
+To advance from file checks to publishable validation, the following would be necessary: (i) obtain and inspect
+the corresponding research paper, exact domain dimensions and hydraulic-diameter definitions; (ii) confirm
+the choice of temperature-dependent properties and flow closure; (iii) reproduce the authors’ Nusselt, friction
+and heat-rate post-processing from original outlet and wall fields; (iv) repeat mesh refinement with an explicit
+quantity-of-interest convergence metric; (v) check independent energy and mass conservation on hot and cold
+sides; and (vi) compare against independently measured results across the stated parameter envelope.
+The dataset demonstrates how coupled heat-transfer and pressure-loss modelling can support sCO2 engineer-
+ing, and provides a concrete example of why numerical reproducibility, measurement validation and
+design qualification must be reported separately. A separate spreadsheet, data_availability_ORE.xlsx,
+contains methodological evidence mappings for FlexBIT and CEEGS; it is not part of these CFD fields or the
+CARBOSOLA instrument record.
+
+HZDR vacancy 2026/129 | Critical literature evidence                                                             2/3
+<PARSED TEXT FOR PAGE: 3 / 3>
+Figure 2. Reported friction metric versus Reynolds number for the same controlled subset. The metric definition, hy-
+draulic diameter and pressure-drop normalization require comparison with the companion paper before performance rank-
+ing.
+
+
+5 Provenance note
+Source archive: TPMS_data (1).zip, audit date 22 November 2026. Numerical file checks and processed-series plots
+were recorded in HZDR_TPMS_Data_Check.json. All source data and earlier plots remain unchanged. For the complete
+context of this methods note, consult the companion Supercritical CO2 Power Cycles and CARBOSOLA: An
+Evidence Audit.
+
+
+
+
+HZDR vacancy 2026/129 | Critical literature evidence                                                              3/3

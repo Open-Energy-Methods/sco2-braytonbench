@@ -1,0 +1,66 @@
+Source: publication_status.csv
+Representation: spreadsheet text extract; not byte-identical CSV; reader may add row indices.
+Status: historical audit, not new independent verification.
+
+<PARSED TEXT FOR SHEET: 1 / 1 TABS
+TAB NAME: publication_status.csv>
+index,id,name,doi,file,classification,canonical_pages,individual_pages_read,remaining,status
+0,B1R-01,Xie 2024,10.3390/en17040854,energies-17-00854.pdf,included,18,18,0,complete individual reading
+1,B1R-02,Zhu 2023,10.3390/app13010385,applsci-13-00385.pdf,included,19,19,0,complete individual reading
+2,B1R-03,Zhang 2025,10.3390/en18112986,energies-18-02986.pdf,included,21,21,0,complete individual reading
+3,B1R-04,Qin 2023,10.3390/app13063566,applsci-13-03566.pdf,included,24,24,0,complete individual reading
+4,B1R-05,Ma 2024,10.3390/en17061343,energies-17-01343.pdf,included,20,20,0,complete individual reading
+5,B1R-06,Marchionni 2020,10.1007/s42452-020-2116-6,s42452-020-2116-6.pdf,included,13,0,13,outstanding
+6,B1R-07,Alenezi 2026,10.3390/en19215380,energies-19-05380-v2.pdf,included,93,0,93,outstanding
+7,B1R-08,Tong 2022,10.3390/machines10050359,machines-10-00359.pdf,included,12,12,0,complete individual reading
+8,B1R-09,Danieli 2019,10.1016/j.energy.2018.11.089,0cc05c5b-3446-484a-b39a-796de8a78fd8(1).pdf,historical overlap,15,0,15,outstanding
+9,B1R-10,Mercangoz 2012,10.1016/j.energy.2012.03.013,10.1016@j.energy.2012.03.013(1).pdf,historical overlap,9,0,9,outstanding
+10,B1R-11,Alsawy 2026,10.1016/j.supflu.2026.106896,26b7e9e3-c40b-4d6c-b565-6100775b19e2(1).pdf,historical overlap,16,0,16,outstanding
+11,B1R-12,Wang 2025 control,10.1016/j.apenergy.2025.126027,3750869f-3b3f-4b4c-bcd2-e5d7b70e055c(1).pdf,historical overlap,13,0,13,outstanding
+12,B1R-13,Glos 2021 slides,,58199810-1b71-482e-acb2-fc889e3c290b(1).pdf,historical overlap,21,0,21,outstanding
+13,B1R-14,Singh 2025,,aa1587e3-bbf0-4c58-aaa6-0d0a3c4845a5(1).pdf,historical overlap,5,0,5,outstanding
+14,B1R-15,Alami 2019,10.1016/j.renene.2018.11.046,alami2019(1).pdf,historical overlap,23,0,23,outstanding
+15,B1R-16,Ayachi 2016,10.1016/j.applthermaleng.2016.07.063,ayachi2016(1).pdf,historical overlap,22,0,22,outstanding
+16,B1R-17,Carro 2021,10.1016/j.applthermaleng.2021.116813,carro2021(1).pdf,historical overlap,14,0,14,outstanding
+17,B1R-18,Cacciari 2005,10.2307/26459823,carro2022(1).pdf,exclude: unrelated philosophy,0,0,0,not canonical
+18,B1R-19,McTigue 2020,10.1063/5.0032337,mctigue2020(1).pdf,historical overlap,12,0,12,outstanding
+19,B2-01,Nikitin 2006,10.1016/j.ijrefrig.2005.11.005,e1494d71-db67-47f4-a317-cab12b226438.pdf,included,8,8,0,complete individual reading
+20,B2-02,Liu 2024,10.1016/j.energy.2024.131288,ac5c02e1-3c92-43a6-b5dd-e14e93f367c9.pdf,included,20,0,20,outstanding
+21,B2-03,Kim 2026,10.1016/j.energy.2026.141088,42fda9df-00b4-4ba2-b6d1-89f49cc15df6.pdf,included,16,16,0,complete individual reading
+22,B2-04,Wright 2011,,91c4d475-acff-42dd-8e3d-77d7ff4505cf.pdf,included,47,0,47,outstanding
+23,B2-05,Wright 2010,,6c81c8f4-a4f1-4d40-a7af-c3682455fdf1.pdf,included,101,0,101,outstanding
+24,B2-06,Bianchi 2019,10.1016/j.egypro.2019.02.109,e3109875-ae37-458f-8914-5be32cc07231.pdf,included,8,8,0,complete individual reading
+25,B2-07,Bae 2016,10.1016/j.applthermaleng.2016.01.075,587a4e6a-903c-426b-b07c-f6950c1436c0.pdf,included,11,11,0,complete individual reading
+26,B2-08,Park 2018,10.1016/j.energy.2017.12.092,3300f9d3-3432-43c8-8d17-6e29ae8723db.pdf,included,14,14,0,complete individual reading
+27,B2-09,Marchionni 2019,10.1016/j.applthermaleng.2019.114190,a139a609-5bff-477f-99f9-7e9e69106a58.pdf,included,12,12,0,complete individual reading
+28,B2-10,Marchionni 2021,10.1016/j.applthermaleng.2020.116214,555790b8-fca6-410e-92c2-4ec8fe9b1dcc.pdf,included,16,16,0,complete individual reading
+29,B2-11,Gotelip 2022,10.1016/j.energy.2022.123734,eca9922b-e306-4b59-8995-4c627805f7bc.pdf,included,14,14,0,complete individual reading
+30,B2-12,Unger 2024,,df1a4d68-41f8-40f4-9a0f-62ec6931b127.pdf,included,9,9,0,complete individual reading
+31,B2-13,Kang 2026,10.1016/j.applthermaleng.2026.131639,af6bd732-44dc-4bfa-a540-4c1f1afe2223.pdf,included,24,0,24,outstanding
+32,B2-14,Wang 2021,10.1016/j.egyai.2021.100078,ebd84de5-40ce-4674-abe3-7c516dc08502.pdf,included,28,0,28,outstanding
+33,B2-15,Deng 2019,10.1016/j.energy.2019.05.074,7c63e81e-0ea1-4587-9d31-47dbb3babf83.pdf,included,11,11,0,complete individual reading
+34,B2-16,Albright 2023,10.1016/j.apenergy.2023.121922,2d6ac537-3923-44ce-863d-04839bf6ea41.pdf,included,23,23,0,complete individual reading
+35,B2-17,Liese 2020,10.1016/j.apenergy.2020.115628,3c8d4462-58a0-4729-9b09-66aa0ffed70a.pdf,included,12,12,0,complete individual reading
+36,B2-18,Olumayegun and Wang 2019,10.1016/j.fuel.2019.03.078,853a9b0b-ecb7-446b-b91e-a4d5a33125a5.pdf,included,14,14,0,complete individual reading
+37,B2-19,Unger 2025,10.17185/duepublico/83305,e3d5f104-7d1a-4beb-a819-ab6d3944590b.pdf,included,10,10,0,complete individual reading
+38,B2-20,Guille 2026,10.1016/j.ijheatmasstransfer.2025.127918,6d00a130-36a4-4d02-8370-fd65870ecb23.pdf,included,16,16,0,complete individual reading
+39,B3-01,Wang 2025,10.1016/j.ijheatmasstransfer.2024.126444,656e7d56-7dd7-4ae6-9b9a-9c04cf5f0be2.pdf,included,24,24,0,complete individual reading
+40,B3-02,Marchionni 2019,10.1016/j.applthermaleng.2019.114190,0f5428a5-31d2-435a-8287-a202cb484793.pdf,duplicate B2-09,0,0,0,not canonical
+41,B3-03,Cheng 2021,10.1016/j.applthermaleng.2021.116882,cf0322ce-a45f-46f1-a8cb-9dfeb08c255e.pdf,included,12,12,0,complete individual reading
+42,B3-04,Katz 2021,10.1016/j.ijheatmasstransfer.2021.121089,a0a4efb9-e191-4fc2-b675-a86e058e88d1.pdf,included,19,19,0,complete individual reading
+43,B3-05,Celik 2008,10.1115/1.2960953,e8bdc4ba-b2b1-416e-9760-c55903609dcd.pdf,included,4,0,4,outstanding
+44,B3-06,Moffat 1988,,274b1ac7-e984-4785-b187-c4b33352e8b9.pdf,included,15,0,15,outstanding
+45,B3-07,Hou 2018,10.1016/j.enconman.2018.01.051,50bbae93-a073-4fa8-a3c1-890a624cce86.pdf,included,13,0,13,outstanding
+46,B3-08,Quoilin 2011,10.1016/j.apenergy.2011.01.015,5e62fc98-ae74-4faf-aae3-4beb7f8c27b0.pdf,included,8,0,8,outstanding
+47,B3-09,Desideri 2016,10.1016/j.energy.2016.09.004,a81ab31c-38f1-4f5a-901a-fdcfbef6fbbc.pdf,included,13,0,13,outstanding
+48,B3-10,Yu 2015,10.1016/j.energy.2015.02.059,87f4fbc9-0e04-49db-84e1-bb41c8fc6604.pdf,included,11,0,11,outstanding
+49,B3-11,Vivian 2015,10.1016/j.apenergy.2015.07.005,ece36064-6715-4446-b1f6-fd5e348afe93.pdf,included,20,0,20,outstanding
+50,B3-12,Quoilin 2013,10.1016/j.rser.2013.01.028,9b80e51b-76c1-46f9-ad25-664ac361d07c.pdf,included,19,0,19,outstanding
+51,B3-13,Lecompte 2015,10.1016/j.rser.2015.03.089,77bff8cc-aa64-4840-84cd-7d0245dd278f.pdf,included,14,0,14,outstanding
+52,B3-14,Manente 2019,10.1016/j.enconman.2019.111777,0ab99b9d-667b-480e-8c99-3483f9cf59fb.pdf,included,29,0,29,outstanding
+53,B3-15,Chen 2023,10.1016/j.applthermaleng.2023.121295,95b09c96-0d49-445e-b319-180910722451.pdf,included,18,0,18,outstanding
+54,B3-16,Wang 2025 review,10.1016/j.ijheatfluidflow.2025.109874,137491a3-2afc-4876-9ada-de7c5b58397a.pdf,included,16,0,16,outstanding
+55,B3-17,Ahn 2015,10.1016/j.net.2015.06.009,b4cc9a94-dbea-4a87-97dd-3a34f71756b4.pdf,included,15,0,15,outstanding
+56,B3-18,Crespi 2017,10.1016/j.apenergy.2017.02.048,d4e48f68-6584-44fb-b780-3e3be517bbe7.pdf,included,32,0,32,outstanding
+57,B3-19,Bell 2014,10.1021/ie4033999,2b9d022d-8a70-4017-9fcb-98ad2406675e.pdf,included,11,0,11,outstanding
+58,B3-20,Span Wagner 1996,10.1063/1.555991,d6f3c0ff-8760-48ba-a364-ef86c286b551.pdf,included,89,0,89,outstanding
