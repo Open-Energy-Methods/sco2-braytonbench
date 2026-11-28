@@ -1,3 +1,5 @@
+> **Superseded qualification status (28 November 2026):** see [Sets 12–13 individual inspection closure](../Sets_12_13_individual/INDIVIDUAL_INSPECTION.md). This directory preserves the historical partial audit without changing its original content or evidence.
+
 # Set 12 — partial visual qualification
 
 The four original authored text/code/CSV files are byte-identical to the locally verified originals (Git blob hashes matched). The original SHA-256 manifest is preserved as SHA256SUMS.original.txt; it also lists the original PDF, which is not included in this import. The original PDF and ZIP are available in the conversation artifacts but have not been transferred to GitHub.

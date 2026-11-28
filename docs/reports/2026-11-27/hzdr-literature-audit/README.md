@@ -1,3 +1,29 @@
+# HZDR literature audit archive — updated 28 November 2026
+
+**Current checkpoint: 551 / 1,166 pages (47.26%); 36 / 57 engineering publications (63.16%).** Remaining: 615 pages and 21 publications. Sets 1–11 are inherited historical reports (420 pages / 27 publications), not re-certified by the current import. Sets 12–14 add 131 individually inspected page renders and 9 publications, as recorded in the authored audit reports.
+
+## Current audit sets
+
+| Set | Publications | Pages | Numerical checks | Evidence |
+|---|---|---:|---:|---|
+| 12 | Wang 2021; Celik 2008; Moffat 1988 | 47 | 59 | [Individual inspection closure](reading/Sets_12_13_individual/INDIVIDUAL_INSPECTION.md) |
+| 13 | Hou 2018; Quoilin 2011; Desideri 2016 | 34 | 130 | [Combined evidence register](reading/Sets_12_13_individual/page_audit_12_13_individual.csv) |
+| 14 | Yu 2015; Vivian 2015; Quoilin 2013 | 50 | 293 | [Report](reading/Set_14/Set14_report.md), [PDF](reading/Set_14/Audit_Set14.pdf) |
+| **12–14 total** | **9** | **131** | **482** | **401 agreements, 67 derived diagnostics, 14 discrepancy rows** |
+
+Download the exact authored documentation packages: [Sets 12–13 individual inspection](packages/HZDR_Sets12_13_Individual_Inspection.zip), [Sets 12–13 historical overview](packages/HZDR_Sets12_13_Audit.zip), [Set 14](packages/HZDR_Set14_Audit.zip). The individual closure supersedes the earlier Set 12 partial status and the Sets 12–13 contact-sheet overview. Original manifests and file bytes are preserved; read [import verification notes](IMPORT_VERIFICATION_2026-11-28.md) before interpreting the results.
+
+## Historical sets
+
+[Tranche 1](reading/Tranche_01.extracted.txt), [Sets 2–5](reading/Sets_02_05.extracted.txt), [Sets 6–7](reading/Sets_06_07.extracted.txt), [Set 8](reading/Set_08.extracted.txt), [Set 9](reading/Set_09.extracted.txt), [Set 10](reading/Set_10.extracted.txt), [Set 11 transcript](reading/Set_11.reported_transcript.extracted.txt). See [original artifacts pending](ORIGINAL_ARTIFACTS_PENDING.md) for historical originals still unavailable, and manifest parts 1–5 for the earlier extraction history. Historical extracts are not byte-identical to original artifacts.
+
+## Scope and redistribution
+
+This documentation does not establish independent validation of the model, CFD, plant simulation, or experimental results. Individual-page inspection status is taken from the audit reports; the import verified package bytes and reran numerical scripts, not a new visual reading. Publisher PDFs, source-page renders, and private screenshot ZIPs are excluded from this upload. Previous historical text extracts warrant a redistribution-rights review. Do not publish third-party full text or images without rights clearance.
+
+<details>
+<summary>Previous index (historical, superseded status)</summary>
+
 # HZDR literature audit archive — 27 November 2026
 
 Historical research-preparation materials for dynamic sCO2 Brayton cycles and industrial waste-heat recovery. This documentation import is separate from model verification and release gates.
@@ -17,3 +43,5 @@ Recover original Set 11 artifacts, restore cleared authored PDFs, CSVs and execu
 ## Set 12 update — 27 November 2026
 
 [Set 12 partial visual audit](reading/Set_12/README.md) preserves the original authored report, executable verification script, numerical ledger and page register with exact Git blob hashes. All 59 numerical checks were rerun and reproduced the original ledger byte-for-byte. The visual gate remains open; do not increment the historical strict checkpoint. The original PDF/ZIP have not been transferred.
+
+</details>

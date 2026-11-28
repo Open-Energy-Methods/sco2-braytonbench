@@ -1,0 +1,60 @@
+source,anchor,quantity,calculated,published,absolute_tolerance,unit,status,note
+Celik 2008,PDF p2 Table 1,monotonic apparent order,1.537168595,1.53,0.015,,agreement within stated tolerance,Using printed rounded ratios and solution values; extrapolation tolerance accounts for input rounding.
+Celik 2008,PDF p2 Table 1,monotonic extrapolated value,6.168200684,6.1685,0.002,,agreement within stated tolerance,Using printed rounded ratios and solution values; extrapolation tolerance accounts for input rounding.
+Celik 2008,PDF p2 Table 1,monotonic approximate relative error,1.500907142,1.5,0.05,%,agreement within stated tolerance,Using printed rounded ratios and solution values; extrapolation tolerance accounts for input rounding.
+Celik 2008,PDF p2 Table 1,monotonic extrapolated relative error,1.705532772,1.7,0.05,%,agreement within stated tolerance,Using printed rounded ratios and solution values; extrapolation tolerance accounts for input rounding.
+Celik 2008,PDF p2 Table 1,monotonic fine-grid GCI,2.168907392,2.2,0.05,%,agreement within stated tolerance,Using printed rounded ratios and solution values; extrapolation tolerance accounts for input rounding.
+Celik 2008,PDF p2 Table 1,p below 1 apparent order,0.7517439468,0.75,0.015,,agreement within stated tolerance,Using printed rounded ratios and solution values; extrapolation tolerance accounts for input rounding.
+Celik 2008,PDF p2 Table 1,p below 1 extrapolated value,10.88012856,10.8801,0.002,,agreement within stated tolerance,Using printed rounded ratios and solution values; extrapolation tolerance accounts for input rounding.
+Celik 2008,PDF p2 Table 1,p below 1 approximate relative error,0.5839822024,0.6,0.05,%,agreement within stated tolerance,Using printed rounded ratios and solution values; extrapolation tolerance accounts for input rounding.
+Celik 2008,PDF p2 Table 1,p below 1 extrapolated relative error,0.8467598523,0.9,0.05,%,comparison discrepancy,Using printed rounded ratios and solution values; extrapolation tolerance accounts for input rounding.
+Celik 2008,PDF p2 Table 1,p below 1 fine-grid GCI,1.067488883,1.1,0.05,%,agreement within stated tolerance,Using printed rounded ratios and solution values; extrapolation tolerance accounts for input rounding.
+Celik 2008,PDF p2 Table 1,oscillatory apparent order,1.507591117,1.51,0.015,,agreement within stated tolerance,Using printed rounded ratios and solution values; extrapolation tolerance accounts for input rounding.
+Celik 2008,PDF p2 Table 1,oscillatory extrapolated value,6.02687612,6.0269,0.002,,agreement within stated tolerance,Using printed rounded ratios and solution values; extrapolation tolerance accounts for input rounding.
+Celik 2008,PDF p2 Table 1,oscillatory approximate relative error,0.6961793411,0.7,0.05,%,agreement within stated tolerance,Using printed rounded ratios and solution values; extrapolation tolerance accounts for input rounding.
+Celik 2008,PDF p2 Table 1,oscillatory extrapolated relative error,0.3762499779,0.4,0.05,%,agreement within stated tolerance,Using printed rounded ratios and solution values; extrapolation tolerance accounts for input rounding.
+Celik 2008,PDF p2 Table 1,oscillatory fine-grid GCI,0.472088706,0.5,0.05,%,agreement within stated tolerance,Using printed rounded ratios and solution values; extrapolation tolerance accounts for input rounding.
+Celik 2008,PDF p2 Table 1,monotonic r21,1.5,,,,derived diagnostic,2-D equal total area assumption
+Celik 2008,PDF p2 Table 1,monotonic r32,1.333333333,,,,derived diagnostic,2-D equal total area assumption
+Celik 2008,PDF p2 Table 1,other r21,2,,,,derived diagnostic,2-D equal total area assumption
+Celik 2008,PDF p2 Table 1,other r32,2.142857143,,,,derived diagnostic,2-D equal total area assumption
+Moffat 1988,PDF p9 Table 1,df=1 upper sigma/S,31.91015935,31.62,0.37944,,agreement within stated tolerance,"Two-sided 95% chi-square interval; tolerance allows tabulation approximation, not exact agreement."
+Moffat 1988,PDF p9 Table 1,df=1 lower sigma/S,0.4461491849,0.45,0.01,,agreement within stated tolerance,"Two-sided 95% chi-square interval; tolerance allows tabulation approximation, not exact agreement."
+Moffat 1988,PDF p9 Table 1,df=2 upper sigma/S,6.284734696,6.26,0.07511999999999999,,agreement within stated tolerance,"Two-sided 95% chi-square interval; tolerance allows tabulation approximation, not exact agreement."
+Moffat 1988,PDF p9 Table 1,df=2 lower sigma/S,0.5206582667,0.52,0.01,,agreement within stated tolerance,"Two-sided 95% chi-square interval; tolerance allows tabulation approximation, not exact agreement."
+Moffat 1988,PDF p9 Table 1,df=5 upper sigma/S,2.452613989,2.45,0.029400000000000003,,agreement within stated tolerance,"Two-sided 95% chi-square interval; tolerance allows tabulation approximation, not exact agreement."
+Moffat 1988,PDF p9 Table 1,df=5 lower sigma/S,0.6242080023,0.63,0.01,,agreement within stated tolerance,"Two-sided 95% chi-square interval; tolerance allows tabulation approximation, not exact agreement."
+Moffat 1988,PDF p9 Table 1,df=10 upper sigma/S,1.754933547,1.75,0.021,,agreement within stated tolerance,"Two-sided 95% chi-square interval; tolerance allows tabulation approximation, not exact agreement."
+Moffat 1988,PDF p9 Table 1,df=10 lower sigma/S,0.6987170442,0.7,0.01,,agreement within stated tolerance,"Two-sided 95% chi-square interval; tolerance allows tabulation approximation, not exact agreement."
+Moffat 1988,PDF p9 Table 1,df=20 upper sigma/S,1.44406949,1.44,0.01728,,agreement within stated tolerance,"Two-sided 95% chi-square interval; tolerance allows tabulation approximation, not exact agreement."
+Moffat 1988,PDF p9 Table 1,df=20 lower sigma/S,0.7650591375,0.76,0.01,,agreement within stated tolerance,"Two-sided 95% chi-square interval; tolerance allows tabulation approximation, not exact agreement."
+Moffat 1988,PDF p9 Table 1,df=30 upper sigma/S,1.336673357,1.34,0.01608,,agreement within stated tolerance,"Two-sided 95% chi-square interval; tolerance allows tabulation approximation, not exact agreement."
+Moffat 1988,PDF p9 Table 1,df=30 lower sigma/S,0.7991119471,0.8,0.01,,agreement within stated tolerance,"Two-sided 95% chi-square interval; tolerance allows tabulation approximation, not exact agreement."
+Moffat 1988,PDF p9 Table 1,df=40 upper sigma/S,1.279502828,1.28,0.01536,,agreement within stated tolerance,"Two-sided 95% chi-square interval; tolerance allows tabulation approximation, not exact agreement."
+Moffat 1988,PDF p9 Table 1,df=40 lower sigma/S,0.8210128939,0.82,0.01,,agreement within stated tolerance,"Two-sided 95% chi-square interval; tolerance allows tabulation approximation, not exact agreement."
+Moffat 1988,PDF p9 Table 1,df=50 upper sigma/S,1.243078162,1.24,0.01488,,agreement within stated tolerance,"Two-sided 95% chi-square interval; tolerance allows tabulation approximation, not exact agreement."
+Moffat 1988,PDF p9 Table 1,df=50 lower sigma/S,0.8367090873,0.84,0.01008,,agreement within stated tolerance,"Two-sided 95% chi-square interval; tolerance allows tabulation approximation, not exact agreement."
+Moffat 1988,PDF p9 Table 1,df=60 upper sigma/S,1.217435598,1.22,0.01464,,agreement within stated tolerance,"Two-sided 95% chi-square interval; tolerance allows tabulation approximation, not exact agreement."
+Moffat 1988,PDF p9 Table 1,df=60 lower sigma/S,0.8487097389,0.85,0.0102,,agreement within stated tolerance,"Two-sided 95% chi-square interval; tolerance allows tabulation approximation, not exact agreement."
+Moffat 1988,"PDF p2,13","95% two-sided Student t, N=2",12.70620474,,,,derived diagnostic,"Diagnostic: t tends to 1.96, so not always greater than 2."
+Moffat 1988,"PDF p2,13","95% two-sided Student t, N=5",2.776445105,,,,derived diagnostic,"Diagnostic: t tends to 1.96, so not always greater than 2."
+Moffat 1988,"PDF p2,13","95% two-sided Student t, N=10",2.262157163,,,,derived diagnostic,"Diagnostic: t tends to 1.96, so not always greater than 2."
+Moffat 1988,"PDF p2,13","95% two-sided Student t, N=30",2.045229642,,,,derived diagnostic,"Diagnostic: t tends to 1.96, so not always greater than 2."
+Moffat 1988,"PDF p2,13","95% two-sided Student t, N=100",1.984216952,,,,derived diagnostic,"Diagnostic: t tends to 1.96, so not always greater than 2."
+Moffat 1988,"PDF p2,13","95% two-sided Student t, N=1000",1.962341461,,,,derived diagnostic,"Diagnostic: t tends to 1.96, so not always greater than 2."
+Moffat 1988,PDF p3 Eq 4; extension,synthetic deltaT standard uncertainty rho=-1,0.4,,,K,derived diagnostic,Covariance extension; not a published result.
+Moffat 1988,PDF p3 Eq 4; extension,synthetic heat-transfer coefficient relative standard uncertainty rho=-1,4.123105626,,,%,derived diagnostic,Assumes independent 1% heat-input uncertainty and exact area.
+Moffat 1988,PDF p3 Eq 4; extension,synthetic deltaT standard uncertainty rho=0,0.2828427125,,,K,derived diagnostic,Covariance extension; not a published result.
+Moffat 1988,PDF p3 Eq 4; extension,synthetic heat-transfer coefficient relative standard uncertainty rho=0,3,,,%,derived diagnostic,Assumes independent 1% heat-input uncertainty and exact area.
+Moffat 1988,PDF p3 Eq 4; extension,synthetic deltaT standard uncertainty rho=0.5,0.2,,,K,derived diagnostic,Covariance extension; not a published result.
+Moffat 1988,PDF p3 Eq 4; extension,synthetic heat-transfer coefficient relative standard uncertainty rho=0.5,2.236067977,,,%,derived diagnostic,Assumes independent 1% heat-input uncertainty and exact area.
+Moffat 1988,PDF p3 Eq 4; extension,synthetic deltaT standard uncertainty rho=1,0,,,K,derived diagnostic,Covariance extension; not a published result.
+Moffat 1988,PDF p3 Eq 4; extension,synthetic heat-transfer coefficient relative standard uncertainty rho=1,1,,,%,derived diagnostic,Assumes independent 1% heat-input uncertainty and exact area.
+Moffat 1988,PDF p3 sequential perturbation,synthetic h sensitivity central difference for deltaT,-100.040016,,,W/K^2,derived diagnostic,Compare analytic derivative -100 W/K^2; unit area omitted.
+Moffat 1988,PDF p3 sequential perturbation,synthetic h sensitivity analytic,-100,,,W/K^2,derived diagnostic,
+Wang 2021,PDF p23 ORC DRL example,relative tracking-error reduction,91.2037037,,,%,derived diagnostic,Secondary ORC example; not sCO2 experimental validation.
+Wang 2021,PDF p23 ORC DRL example,PID-to-DRL error ratio,11.36842105,,,,derived diagnostic,Secondary ORC example.
+Wang 2021,PDF p11 Eq 41,synthetic excursion-normalized error,15,,,%,derived diagnostic,"Illustrative 3 K residual, 20 K measured excursion; not digitized data."
+Wang 2021,PDF p11 Eq 41,synthetic absolute-temperature relative error,0.9375,,,%,derived diagnostic,Illustrative reference temperature 320 K; different denominator.
+Wang 2021,PDF p1 and 21,difference in printed critical-temperature values,0.2,,,K,derived diagnostic,Internal inconsistency; 31.3 C should not be adopted as physical critical point.
+Moffat 1988,PDF p2,100 kHz readings per millisecond,100,100,0,readings,agreement within stated tolerance,Count agrees; statistical independence does not follow from sample rate alone.

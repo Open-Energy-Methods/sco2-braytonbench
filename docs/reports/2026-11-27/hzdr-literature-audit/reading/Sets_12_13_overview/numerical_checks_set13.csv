@@ -1,0 +1,131 @@
+source,anchor,quantity,calculated,published,absolute_tolerance,unit,status,note
+Hou 2018,p7 Table 9,stream 1 cost flow,0,0,5.00025e-05,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream 2 cost flow,0.34733373,0.3473,0.0002373725,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream 3 cost flow,0.40994862,0.4101,0.0002729875,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream 4 cost flow,0.7564714,0.7564,0.0005760475000000001,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream 5 cost flow,0.22210148,0.2221,0.0002070075,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream 6 cost flow,0.16272624,0.1627,0.0001660025,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream 7 cost flow,0.038915,0.0389,8.04975e-05,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream 8 cost flow,0.00844184,0.0084,5.94525e-05,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream 9 cost flow,0.344696,0.3447,0.00048287250000000003,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream 10 cost flow,0.2764784,0.2764,0.0001580325,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream 11 cost flow,0.3441366,0.3431,0.001235875,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream 12 cost flow,0.4443732,0.4457,0.0015098750000000001,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream 13 cost flow,0.6084847,0.6083,0.0002795575,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream 14 cost flow,0.39783384,0.3977,0.0002024525,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream 15 cost flow,0.29784264,0.2978,0.0001658525,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream 16 cost flow,0.28523446,0.2852,0.0001612375,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream 17 cost flow,9.138e-05,9.8e-05,8.147500000000001e-06,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream 18 cost flow,0.00085202,0.0009,6.48375e-05,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream 19 cost flow,0.01493818,0.0149,6.39575e-05,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream 20 cost flow,0.04856847,0.0486,7.35625e-05,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream 21 cost flow,0.00799575,0.008,6.0242500000000005e-05,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream 22 cost flow,0,0,5.0727500000000005e-05,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream 23 cost flow,0.01230069,0.0123,7.40525e-05,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream 24 cost flow,0,0,5.07325e-05,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream 25 cost flow,0.0096448,0.0096,8.132500000000001e-05,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream WC1 cost flow,0.33489207,0.335,0.0002542425,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream WGT cost flow,0.59553387,0.5958,0.0004099425,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream WC2 cost flow,0.0640233,0.064,7.80475e-05,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream WT1 cost flow,0.2206204,0.2206,0.0001271375,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream Wpu cost flow,0.000582,0.0006,5.98525e-05,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 9,stream WT2 cost flow,0.0422532,0.0423,7.05925e-05,$/s,agreement within stated tolerance,Rounded displayed inputs and cost rate; fuel/cooling zero rates are table assumptions.
+Hou 2018,p7 Table 10,C1 exergy destruction,3488,3488,1.5,kW,agreement within stated tolerance,Three integer rounded inputs.
+Hou 2018,p7 Table 10,C1 product/fuel ratio,91.28239734,91.28,0.007390402486113885,%,agreement within stated tolerance,"Component boundary; overall table sums internal flows, not net cycle efficiency."
+Hou 2018,p7 Table 10,C1 total cost,149.22,149.21,0.015,$/h,agreement within stated tolerance,Two decimal inputs and output.
+Hou 2018,p7 Table 10,C1 exergoeconomic factor,29.53357459,29.53,0.008350757271142869,%,agreement within stated tolerance,Rounded Z and CD; denominator recomputed.
+Hou 2018,p7 Table 10,RE1 exergy destruction,1065,1066,1.5,kW,agreement within stated tolerance,Three integer rounded inputs.
+Hou 2018,p7 Table 10,RE1 product/fuel ratio,87.01377881,87.01,0.01640258391608029,%,agreement within stated tolerance,"Component boundary; overall table sums internal flows, not net cycle efficiency."
+Hou 2018,p7 Table 10,RE1 total cost,40.34,40.34,0.015,$/h,agreement within stated tolerance,Two decimal inputs and output.
+Hou 2018,p7 Table 10,RE1 exergoeconomic factor,31.16013882,31.16,0.01739464551314029,%,agreement within stated tolerance,Rounded Z and CD; denominator recomputed.
+Hou 2018,p7 Table 10,CC exergy destruction,25347,25348,1.5,kW,agreement within stated tolerance,Three integer rounded inputs.
+Hou 2018,p7 Table 10,CC product/fuel ratio,80.47707807,80.48,0.005695043491248271,%,agreement within stated tolerance,"Component boundary; overall table sums internal flows, not net cycle efficiency."
+Hou 2018,p7 Table 10,CC total cost,536.2,536.2,0.015,$/h,agreement within stated tolerance,Two decimal inputs and output.
+Hou 2018,p7 Table 10,CC exergoeconomic factor,1.057441253,1.06,0.005932487877657762,%,agreement within stated tolerance,Rounded Z and CD; denominator recomputed.
+Hou 2018,p7 Table 10,GT1 exergy destruction,2657,2657,1.5,kW,agreement within stated tolerance,Three integer rounded inputs.
+Hou 2018,p7 Table 10,GT1 product/fuel ratio,96.40011923,96.4,0.0063304889017291545,%,agreement within stated tolerance,"Component boundary; overall table sums internal flows, not net cycle efficiency."
+Hou 2018,p7 Table 10,GT1 total cost,290.51,290.51,0.015,$/h,agreement within stated tolerance,Two decimal inputs and output.
+Hou 2018,p7 Table 10,GT1 exergoeconomic factor,76.16949503,76.17,0.006721111149365129,%,agreement within stated tolerance,Rounded Z and CD; denominator recomputed.
+Hou 2018,p7 Table 10,H1 exergy destruction,1599,1599,1.5,kW,agreement within stated tolerance,Three integer rounded inputs.
+Hou 2018,p7 Table 10,H1 product/fuel ratio,90.64912281,90.65,0.010574698757470743,%,agreement within stated tolerance,"Component boundary; overall table sums internal flows, not net cycle efficiency."
+Hou 2018,p7 Table 10,H1 total cost,181.32,181.32,0.015,$/h,agreement within stated tolerance,Two decimal inputs and output.
+Hou 2018,p7 Table 10,H1 exergoeconomic factor,77.00750055,77.01,0.007757555702629588,%,agreement within stated tolerance,Rounded Z and CD; denominator recomputed.
+Hou 2018,p7 Table 10,H2 exergy destruction,1743,1742,1.5,kW,agreement within stated tolerance,Three integer rounded inputs.
+Hou 2018,p7 Table 10,H2 product/fuel ratio,58.58873842,58.6,0.023841480149419,%,agreement within stated tolerance,"Component boundary; overall table sums internal flows, not net cycle efficiency."
+Hou 2018,p7 Table 10,H2 total cost,56.77,56.77,0.015,$/h,agreement within stated tolerance,Two decimal inputs and output.
+Hou 2018,p7 Table 10,H2 exergoeconomic factor,20.01056896,20.01,0.013807468733490254,%,agreement within stated tolerance,Rounded Z and CD; denominator recomputed.
+Hou 2018,p7 Table 10,T1 exergy destruction,1589,1589,1.5,kW,agreement within stated tolerance,Three integer rounded inputs.
+Hou 2018,p7 Table 10,T1 product/fuel ratio,89.69586927,89.69,0.011150769082367448,%,agreement within stated tolerance,"Component boundary; overall table sums internal flows, not net cycle efficiency."
+Hou 2018,p7 Table 10,T1 total cost,114.27,114.27,0.015,$/h,agreement within stated tolerance,Two decimal inputs and output.
+Hou 2018,p7 Table 10,T1 exergoeconomic factor,31.62684869,31.63,0.009375601645229211,%,agreement within stated tolerance,Rounded Z and CD; denominator recomputed.
+Hou 2018,p7 Table 10,RE2 exergy destruction,1847,1847,1.5,kW,agreement within stated tolerance,Three integer rounded inputs.
+Hou 2018,p7 Table 10,RE2 product/fuel ratio,74.76775956,74.77,0.016938503966305803,%,agreement within stated tolerance,"Component boundary; overall table sums internal flows, not net cycle efficiency."
+Hou 2018,p7 Table 10,RE2 total cost,100.34,100.34,0.015,$/h,agreement within stated tolerance,Two decimal inputs and output.
+Hou 2018,p7 Table 10,RE2 exergoeconomic factor,9.517640024,9.52,0.009983057604146525,%,agreement within stated tolerance,Rounded Z and CD; denominator recomputed.
+Hou 2018,p7 Table 10,H3 exergy destruction,230,230,1.5,kW,agreement within stated tolerance,Three integer rounded inputs.
+Hou 2018,p7 Table 10,H3 product/fuel ratio,75.08125677,75.08,0.0998949901199967,%,agreement within stated tolerance,"Component boundary; overall table sums internal flows, not net cycle efficiency."
+Hou 2018,p7 Table 10,H3 total cost,16.65,16.65,0.015,$/h,agreement within stated tolerance,Two decimal inputs and output.
+Hou 2018,p7 Table 10,H3 exergoeconomic factor,32.07207207,32.06,0.03503003003003357,%,agreement within stated tolerance,Rounded Z and CD; denominator recomputed.
+Hou 2018,p7 Table 10,Cooler1 exergy destruction,515,515,1.5,kW,agreement within stated tolerance,Three integer rounded inputs.
+Hou 2018,p7 Table 10,Cooler1 product/fuel ratio,19.65678627,19.68,0.09840888858036678,%,agreement within stated tolerance,"Component boundary; overall table sums internal flows, not net cycle efficiency."
+Hou 2018,p7 Table 10,Cooler1 total cost,38.09,38.1,0.015,$/h,agreement within stated tolerance,Two decimal inputs and output.
+Hou 2018,p7 Table 10,Cooler1 exergoeconomic factor,33.57836703,33.59,0.01812680493568763,%,agreement within stated tolerance,Rounded Z and CD; denominator recomputed.
+Hou 2018,p7 Table 10,C2 exergy destruction,683,684,1.5,kW,agreement within stated tolerance,Three integer rounded inputs.
+Hou 2018,p7 Table 10,C2 product/fuel ratio,82.98455406,82.97,0.027796132311043494,%,agreement within stated tolerance,"Component boundary; overall table sums internal flows, not net cycle efficiency."
+Hou 2018,p7 Table 10,C2 total cost,48.91,48.91,0.015,$/h,agreement within stated tolerance,Two decimal inputs and output.
+Hou 2018,p7 Table 10,C2 exergoeconomic factor,19.70967082,19.71,0.015222858311184525,%,agreement within stated tolerance,Rounded Z and CD; denominator recomputed.
+Hou 2018,p7 Table 10,T2 exergy destruction,486,486,1.5,kW,agreement within stated tolerance,Three integer rounded inputs.
+Hou 2018,p7 Table 10,T2 product/fuel ratio,81.75675676,81.77,0.039119909284171965,%,agreement within stated tolerance,"Component boundary; overall table sums internal flows, not net cycle efficiency."
+Hou 2018,p7 Table 10,T2 total cost,32.68,32.68,0.015,$/h,agreement within stated tolerance,Two decimal inputs and output.
+Hou 2018,p7 Table 10,T2 exergoeconomic factor,18.5128519,18.5,0.02029987760098095,%,agreement within stated tolerance,Rounded Z and CD; denominator recomputed.
+Hou 2018,p7 Table 10,Cooler2 exergy destruction,391,391,1.5,kW,agreement within stated tolerance,Three integer rounded inputs.
+Hou 2018,p7 Table 10,Cooler2 product/fuel ratio,24.51737452,24.55,0.12530664204577235,%,agreement within stated tolerance,"Component boundary; overall table sums internal flows, not net cycle efficiency."
+Hou 2018,p7 Table 10,Cooler2 total cost,27.65,27.65,0.015,$/h,agreement within stated tolerance,Two decimal inputs and output.
+Hou 2018,p7 Table 10,Cooler2 exergoeconomic factor,22.45931284,22.45,0.0230831826401473,%,agreement within stated tolerance,Rounded Z and CD; denominator recomputed.
+Hou 2018,p7 Table 10,Pump exergy destruction,7,7,1.5,kW,agreement within stated tolerance,Three integer rounded inputs.
+Hou 2018,p7 Table 10,Pump product/fuel ratio,76.66666667,76.51,2.999350282485868,%,agreement within stated tolerance,"Component boundary; overall table sums internal flows, not net cycle efficiency."
+Hou 2018,p7 Table 10,Pump total cost,1.15,1.14,0.015,$/h,agreement within stated tolerance,Two decimal inputs and output.
+Hou 2018,p7 Table 10,Pump exergoeconomic factor,57.39130435,57.43,0.4397826086956559,%,agreement within stated tolerance,Rounded Z and CD; denominator recomputed.
+Hou 2018,p7 Table 10,Overall exergy destruction,41648,41648,1.5,kW,agreement within stated tolerance,Three integer rounded inputs.
+Hou 2018,p7 Table 10,Overall product/fuel ratio,86.3311147,86.33,0.005305770122736249,%,agreement within stated tolerance,"Component boundary; overall table sums internal flows, not net cycle efficiency."
+Hou 2018,p7 Table 10,Overall total cost,1634.09,1634.09,0.015,$/h,agreement within stated tolerance,Two decimal inputs and output.
+Hou 2018,p7 Table 10,Overall exergoeconomic factor,31.88074096,31.88,0.005305980698737329,%,agreement within stated tolerance,Rounded Z and CD; denominator recomputed.
+Hou 2018,p7 Table 10,sum of components EF,304692,304692,7.5,kW,agreement within stated tolerance,14 rounded rows plus total.
+Hou 2018,p7 Table 10,sum of components EP,263045,263044,7.5,kW,agreement within stated tolerance,14 rounded rows plus total.
+Hou 2018,p7 Table 10,sum of components ED,41649,41648,7.5,kW,agreement within stated tolerance,14 rounded rows plus total.
+Hou 2018,p7 Table 10,sum of components CD,1113.14,1113.13,0.075,$/h,agreement within stated tolerance,14 rounded rows plus total.
+Hou 2018,p7 Table 10,sum of components Z,520.96,520.96,0.075,$/h,agreement within stated tolerance,14 rounded rows plus total.
+Hou 2018,p7 Table 10,sum of components total cost,1634.09,1634.09,0.075,$/h,agreement within stated tolerance,14 rounded rows plus total.
+Hou 2018,"p5 Eq 8, p7 Table 9",WHR net power,11966,,,kW,derived diagnostic,"Table 9 baseline, not optimized case."
+Hou 2018,"p5 Eq 9, p7 Table 9",whole net power,43106,,,kW,derived diagnostic,Table 9 baseline.
+Hou 2018,"p5 Eq 12, p7 Table 9",WHR exergy efficiency,53.2390105,,,%,derived diagnostic,Exhaust at state 6; baseline.
+Hou 2018,"p5 Eq 13, p7 Table 9",whole net/fuel exergy,50.02204841,,,%,derived diagnostic,Assumes fuel stream 9 as input; not Table 10 internal sum.
+Hou 2018,"p5 Eq 17, p6",capital recovery factor,0.1174596248,,,1/year,derived diagnostic,10% and 20 years.
+Hou 2018,p4 Eq 6,CEPCI escalation 2001 to 2017,1.58248731,,,ratio,derived diagnostic,
+Hou 2018,"p10, p12",cost point B versus conclusion,3.95,3.98,0.01,cent/kWh,comparison discrepancy,Conflicting source statements; not resolved.
+Hou 2018,p10,optimal compressor ratio fraction of upper bound,99.76190476,,,%,derived diagnostic,
+Hou 2018,p10,GT-only exergy efficiency implied by relative gain,53.06105048,,,%,derived diagnostic,"Conditional on gain being relative, not percentage points."
+Quoilin 2011,p5 Eqs 24-26; p7 Table 6,80C overall efficiency,5.425407,5.42,0.008857,%,agreement within stated tolerance,Product of printed cycle and heat-recovery efficiency; two-decimal rounding.
+Quoilin 2011,p5 Eqs 24-26; p7 Table 6,100C overall efficiency,6.3872,6.4,0.0087,%,comparison discrepancy,Product of printed cycle and heat-recovery efficiency; two-decimal rounding.
+Quoilin 2011,p5 Eqs 24-26; p7 Table 6,120C overall efficiency,5.9598,5.97,0.008364,%,comparison discrepancy,Product of printed cycle and heat-recovery efficiency; two-decimal rounding.
+Quoilin 2011,p5 Eqs 24-26; p7 Table 6,optimal overall efficiency,6.570773,6.57,0.008628,%,agreement within stated tolerance,Product of printed cycle and heat-recovery efficiency; two-decimal rounding.
+Quoilin 2011,p5 Eqs 24-26; p7 Table 6,correlated pump overall efficiency,6.393348,6.4,0.008730499999999999,%,agreement within stated tolerance,Product of printed cycle and heat-recovery efficiency; two-decimal rounding.
+Quoilin 2011,p7 Table 6,optimal versus 100C absolute improvement,0.17,,,percentage points,derived diagnostic,
+Quoilin 2011,p7 Table 6,optimal versus 100C relative improvement,2.65625,,,%,derived diagnostic,
+Quoilin 2011,p7 Eq 30,filter response at one time constant,0.6321205588,,,fraction,derived diagnostic,
+Quoilin 2011,p7 Eq 30,filter 95% response time,5.991464547,,,s,derived diagnostic,
+Quoilin 2011,p7 Eq 30,filter cutoff frequency,0.07957747155,,,Hz,derived diagnostic,
+Desideri 2016,p6 Table 1,mass flow expanded uncertainty,0.00162,,,kg/s,derived diagnostic,"Percent of full scale, not percent of reading; upper endpoint used for heat sink full scale."
+Desideri 2016,p6 Table 1,mass flow standard uncertainty,0.00081,,,kg/s,derived diagnostic,Assuming stated k=2 expansion.
+Desideri 2016,p6 Table 1,electrical power expanded uncertainty,0.0346,,,kW,derived diagnostic,"Percent of full scale, not percent of reading; upper endpoint used for heat sink full scale."
+Desideri 2016,p6 Table 1,electrical power standard uncertainty,0.0173,,,kW,derived diagnostic,Assuming stated k=2 expansion.
+Desideri 2016,p6 Table 1,heat sink flow expanded uncertainty,0.2835,,,m3/h,derived diagnostic,"Percent of full scale, not percent of reading; upper endpoint used for heat sink full scale."
+Desideri 2016,p6 Table 1,heat sink flow standard uncertainty,0.14175,,,m3/h,derived diagnostic,Assuming stated k=2 expansion.
+Desideri 2016,p6 Table 1,heat source flow expanded uncertainty,0.144,,,m3/h,derived diagnostic,"Percent of full scale, not percent of reading; upper endpoint used for heat sink full scale."
+Desideri 2016,p6 Table 1,heat source flow standard uncertainty,0.072,,,m3/h,derived diagnostic,Assuming stated k=2 expansion.
+Desideri 2016,p6 Table 1,RTD standard uncertainty,0.1,,,K,derived diagnostic,
+Desideri 2016,p6 Table 1,pressure standard uncertainty,0.008,,,bar,derived diagnostic,
+Desideri 2016,p6 Table 1,relative power uncertainty at 5.5 kW,0.6290909091,,,%,derived diagnostic,"Expanded, excludes pump and other errors."
+Desideri 2016,p6 Table 1,relative power uncertainty at 0.55 kW,6.290909091,,,%,derived diagnostic,Illustrative 90% power reduction; expanded uncertainty.
+Desideri 2016,p11 Eq 28,real-time factor at PCE 100%,1,,,ratio,derived diagnostic,
+Desideri 2016,p11 Eq 28,real-time factor at PCE 110%,1.1,,,ratio,derived diagnostic,"Illustrative approximate Fig. 6c 90-CV value, not digitized."

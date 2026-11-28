@@ -1,0 +1,17 @@
+# HZDR literature audit | Individual-page closure, Sets 12–13
+28 November 2026
+
+## Qualification
+All 81 source-page PNGs (144 dpi) were individually opened and visually reviewed in this pass, including the seven previously opened pages. Source PDF hashes (6/6) and render hashes (81/81) were recomputed against the existing manifest. The updated register has one observation per page; earlier observations are retained in a historical column. Viewer scaling, faded scan text and embedded-image resolution limit fine-detail interpretation. This is an individual-page visual closure, not a claim of independent reproduction of every equation, figure or simulation. No curves were digitized. The prior overview report is preserved as historical evidence; its pending visual status is superseded here.
+
+## Findings and actions
+- Celik: all 4 pages inspected. The near-zero velocity example demonstrates the need for absolute uncertainty. Eq 6 notation differs from Eq 4; Eq A3 requires explicit sign/convergence handling. Confirm against the source before coding.
+- Moffat: all 15 pages inspected. The p6 text says divide by 30, inconsistent with Eq 21 standard error S/sqrt(N). Eq 17 is faded in the scan; Eq 4 supplies the propagation structure. Define conceptual measurand and distinguish repeatability, bias, and covariance.
+- Wang: all 28 pages inspected. Eq 18 needs mass flow to represent power and appropriate signs. Eq 41 normalizes by measured excursion. Verify Table 2 correlation labeling against original references. The CO2 critical-temperature discrepancy, simulated pressure excursion and ORC-only DRL example remain flagged. Separate design from achieved facility performance.
+- Hou: all 13 pages inspected. The integrated-cycle optimization is steady-state. Pressure ratio 4.19 is near its 4.2 upper limit. Heater sign conventions and approach-temperature bounds warrant checking. Retain both electricity costs, 3.95 and 3.98 cents/kWh.
+- Quoilin: all 8 pages inspected. The printed Eq 6 pressure term warrants dimensional review. Pump speed saturation and positive-superheat limits matter. The authors restrict the model to comparative strategy evaluation, not accurate absolute prediction.
+- Desideri: all 13 pages inspected. Measured mass flow is imposed, not independently predicted. Figure 3 caption and plotted marker legend warrant clarification. Full-scale instrument uncertainties, off-design offsets, spatial resolution and density derivative smoothing affect validation. The 20-cell choice is case-specific; cold startup/shutdown and near-critical CO2 are not validated here.
+
+## Numerical evidence and checkpoint
+Prior executed checks: 189 total (133 agreements, 52 derived diagnostics, 4 discrepancies). These counts are retained, not new calculations. The visual inspection raises additional source flags; they are not counted as new numerical checks. No independent dynamic simulation replay was performed.
+Historical checkpoint (not re-audited): 420/1166 pages, 27/57 publications. This pass closes 81 pages and six publications, of which 74 pages were previously outstanding for individual inspection. Combined checkpoint: 501/1166 pages (42.97%), 33/57 publications (57.89%). Remaining: 665 pages, 24 publications. No public repository changes were made. Original page screenshots remain in the separate private archive; no source PDF or screenshot is included in this documentation ZIP.
