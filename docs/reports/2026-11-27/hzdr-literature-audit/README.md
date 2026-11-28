@@ -1,5 +1,34 @@
 # HZDR literature audit archive — updated 28 November 2026
 
+**Current checkpoint: 703 / 1,166 pages (60.29%); 45 / 57 publications (78.95%).** Remaining 463 pages and 12 publications.
+
+[Canonical publication register](registers/canonical_publications.csv) · [Canonical page register](registers/canonical_pages.csv) · [Checkpoint](registers/canonical_checkpoint.json) · [Recovery verification](RECOVERY_VERIFICATION_2026-11-28.md)
+
+## Documentation packages
+
+- [HZDR_Full_Resolution_Reading_Tranche_01.zip](packages/HZDR_Full_Resolution_Reading_Tranche_01.zip)
+- [HZDR_Full_Resolution_Reading_Sets_02_05.zip](packages/HZDR_Full_Resolution_Reading_Sets_02_05.zip)
+- [HZDR_Full_Resolution_Reading_Sets_06_07.zip](packages/HZDR_Full_Resolution_Reading_Sets_06_07.zip)
+- [HZDR_Full_Resolution_Reading_Set_08.zip](packages/HZDR_Full_Resolution_Reading_Set_08.zip)
+- [HZDR_Full_Resolution_Reading_Set_09.zip](packages/HZDR_Full_Resolution_Reading_Set_09.zip)
+- [HZDR_Full_Resolution_Reading_Set_10.zip](packages/HZDR_Full_Resolution_Reading_Set_10.zip)
+- [HZDR_Full_Resolution_Reading_Set_11.zip](packages/HZDR_Full_Resolution_Reading_Set_11.zip)
+- [HZDR_Sets12_13_Individual_Inspection.zip](packages/HZDR_Sets12_13_Individual_Inspection.zip)
+- [HZDR_Set14_Audit.zip](packages/HZDR_Set14_Audit.zip)
+- [HZDR_Set15_Audit.zip](packages/HZDR_Set15_Audit.zip)
+- [HZDR_Set16_Audit.zip](packages/HZDR_Set16_Audit.zip)
+- [HZDR_Set17_Audit.zip](packages/HZDR_Set17_Audit.zip)
+- [HZDR_Consolidated_Audit_Authored_Only.zip](packages/HZDR_Consolidated_Audit_Authored_Only.zip)
+
+The seven historical packages (Sets 1–11) have been recovered exactly and their 360 ledger rows replayed. The earlier Set 11 regenerated ledger and text extracts are historical recovery artifacts, superseded by the original ZIP. Sets 12–17 have 1,018 numerical rows (including 347 for Sets 16–17). Total individual-reading ledger rows through Set 17: 1,378; preliminary audit adds 58 rows but overlaps with later work. No claim of 1,436 independent experiments.
+
+The private consolidated JPEG archive matched 1,189/1,189 hashes including 420/420 historical inspected-page records. Original PNG evidence and publisher material stay private. No new historical visual audit or simulation validation claimed. The original packages and canonical registers are the current reference; prior index below is retained for provenance.
+
+<details>
+<summary>Superseded previous index (through Set 15)</summary>
+
+# HZDR literature audit archive — updated 28 November 2026
+
 **Current checkpoint: 598 / 1,166 pages (51.29%); 39 / 57 engineering publications (68.42%).** Remaining: 568 pages and 18 publications. Sets 1–11 are inherited historical reports (420 pages / 27 publications), not re-certified by the current import. Sets 12–15 add 178 individually inspected page renders and 12 publications, as recorded in the authored audit reports.
 
 ## Current audit sets
@@ -56,3 +85,5 @@ Recover original Set 11 artifacts, restore cleared authored PDFs, CSVs and execu
 [Publication register](registers/canonical_publications.csv) · [Page register](registers/canonical_pages.csv) · [Checkpoint JSON](registers/canonical_checkpoint.json) · [Register methodology](registers/CANONICAL_REGISTER_README.md). All 1,166 canonical page keys are indexed, of which 598 have recorded individual inspections. The 420 historical pages are supported by page-specific report extracts; their original binary audit packages remain pending. [Recovered Set 11 report and script](reading/Set_11/README.md) are preserved with explicit extract provenance.
 
 Set 11 numerical recovery: the recovered script was rerun and regenerated 72 rows matching the historical report's category counts. [Regenerated ledger](reading/Set_11/new_numerical_checks.regenerated.csv) and [new recovery checksums](reading/Set_11/SHA256SUMS.recovery.txt). The original ledger and manifest remain pending; these are newly computed recovery checksums. Sets 11–15 now have runnable scripts and 743 ledger rows in the archive (72 regenerated + 671 original from Sets 12–15).
+
+</details>

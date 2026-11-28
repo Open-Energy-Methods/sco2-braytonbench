@@ -1,3 +1,12 @@
+# Original artifact recovery status — updated 28 November 2026
+
+**Resolved for Sets 1–11:** all seven original documentation ZIPs recovered, verified and uploaded. Original reports, numerical ledgers, scripts and cumulative registers are in these packages. All 420 historical registered JPEG hashes verified privately. The original Set 11 screenshot PNG manifest also verified. Sets 16–17 uploaded and canonical deltas applied. The preliminary consolidated audit's authored-only subset is published; the original mixed-rights archive is kept private.
+
+Remaining older materials outside the reading sets (e.g. separate CoolProp 8, TPMS, CARBOSOLA academic packages) have not been re-imported in this pass. Private source page/lecture figure archives are not uploaded to public GitHub. See [recovery verification](RECOVERY_VERIFICATION_2026-11-28.md).
+
+<details>
+<summary>Earlier inventory (historical, superseded where recovered)</summary>
+
 # Original artifact inventory — pending raw-byte recovery
 
 The following filenames were located in the project Library. The repository currently preserves report text and register text, not the original bytes. Attempts to materialize original archives and reports returned an authorized raw-byte materialization error. No original-file hashes were calculated during this import.
@@ -49,3 +58,5 @@ Archive packages may contain mixed rights. Inspect each member before publicatio
 
 ## Recovery update — 28 November 2026
 All six historical Sets 1–10 ZIPs and the Set 11 PDF/script were retried for raw-byte materialization; all eight attempts were rejected by the authorized access boundary. Set 11's five-page report and complete 54-line script were recovered as text and published in reading/Set_11. No original checksum manifests or exact historical numerical ledgers were recovered in this pass. The historical report extracts contain the page observations and selected numerical checks. Request the six original Sets 1–10 documentation ZIPs and Set 11 documentation ZIP from the earlier chat as ordinary uploads; screenshots should remain private. Set 15 and canonical registers are now published.
+
+</details>
