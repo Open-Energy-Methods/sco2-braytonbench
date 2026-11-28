@@ -1,0 +1,73 @@
+source,page,quantity,formula,calculated,published,unit,status,note
+B2-13,7,Shao pressure,100*(7.81/7.74-1),0.9043927649,0.9,%,agreement,"Table 1, tolerance 0.055 pp (rounding-aware); not new component validation"
+B2-13,7,Yadong temperature,100*(744.92/746.84-1),-0.2570831771,-0.26,%,agreement,"Table 1, tolerance 0.055 pp (rounding-aware); not new component validation"
+B2-13,7,Yadong pressure,100*(7.91/7.94-1),-0.3778337531,-0.38,%,agreement,"Table 1, tolerance 0.055 pp (rounding-aware); not new component validation"
+B2-13,7,Yadong efficiency,100*(90.88/90.45-1),0.4754007739,0.48,%,agreement,"Table 1, tolerance 0.055 pp (rounding-aware); not new component validation"
+B2-13,7,Vilim compressor temperature,100*(601.24/596.97-1),0.7152788247,0.71,%,agreement,"Table 1, tolerance 0.055 pp (rounding-aware); not new component validation"
+B2-13,7,Vilim compressor pressure,100*(11.81/11.94-1),-1.088777219,-1.1,%,agreement,"Table 1, tolerance 0.055 pp (rounding-aware); not new component validation"
+B2-13,7,Vilim compressor efficiency,100*(67.7/66.5-1),1.804511278,1.7,%,comparison discrepancy,"Table 1, tolerance 0.055 pp (rounding-aware); not new component validation"
+B2-13,7,Vilim expander temperature,100*(752.65/749.15-1),0.4671961556,0.47,%,agreement,"Table 1, tolerance 0.055 pp (rounding-aware); not new component validation"
+B2-13,7,Vilim expander pressure,100*(7.94/7.89-1),0.6337135615,0.63,%,agreement,"Table 1, tolerance 0.055 pp (rounding-aware); not new component validation"
+B2-13,7,Vilim expander efficiency,100*(83.9/85-1),-1.294117647,-1.3,%,agreement,"Table 1, tolerance 0.055 pp (rounding-aware); not new component validation"
+B2-13,7,Kus compressor temperature,100*(339.71/338.98-1),0.2153519382,0.22,%,agreement,"Table 1, tolerance 0.055 pp (rounding-aware); not new component validation"
+B2-13,7,Kus compressor pressure,100*(15.4/15.32-1),0.5221932115,0.52,%,agreement,"Table 1, tolerance 0.055 pp (rounding-aware); not new component validation"
+B2-13,7,Kus compressor efficiency,100*(84.1/85-1),-1.058823529,-1.06,%,agreement,"Table 1, tolerance 0.055 pp (rounding-aware); not new component validation"
+B2-13,7,Kus expander temperature,100*(853.12/859.85-1),-0.782694656,-0.78,%,agreement,"Table 1, tolerance 0.055 pp (rounding-aware); not new component validation"
+B2-13,7,Kus expander pressure,100*(8.75/8.82-1),-0.7936507937,-0.79,%,agreement,"Table 1, tolerance 0.055 pp (rounding-aware); not new component validation"
+B2-13,7,Kus expander efficiency,100*(90.01/89.44-1),0.6372987478,0.64,%,agreement,"Table 1, tolerance 0.055 pp (rounding-aware); not new component validation"
+B2-13,9,system pressure ratio,100*(2.45/2.42-1),1.239669421,1.24,%,agreement,"Table 3, numerical reference comparison"
+B2-13,9,system cycle efficiency,100*(45.08/44.35-1),1.645997745,1.65,%,agreement,"Table 3, numerical reference comparison"
+B2-13,9,system net power,100*(50.52/50-1),1.04,1.04,%,agreement,"Table 3, numerical reference comparison"
+B2-13,21,case 1 absolute efficiency gain,41.51-40.32,1.19,,percentage points,derived diagnostic,
+B2-13,21,case 1 relative efficiency gain,100*(41.51/40.32-1),2.951388889,,%,derived diagnostic,
+B2-13,21,case 2 absolute efficiency gain,39.21-37.95,1.26,,percentage points,derived diagnostic,
+B2-13,21,case 2 relative efficiency gain,100*(39.21/37.95-1),3.320158103,,%,derived diagnostic,
+B2-13,21,case 3 absolute efficiency gain,37.42-36.76,0.66,,percentage points,derived diagnostic,
+B2-13,21,case 3 relative efficiency gain,100*(37.42/36.76-1),1.795429815,,%,derived diagnostic,
+B2-13,21,minimum absolute gain,37.42-36.76,0.66,0.66,pp,agreement,Abstract range refers to percentage points
+B2-13,21,maximum absolute gain,39.21-37.95,1.26,1.26,pp,agreement,
+B2-13,9,main compressor flow,150*0.7,105,105,kg/s,agreement,p.17
+B2-13,9,recompressor flow,150*(1-0.7),45,45,kg/s,agreement,p.17
+B2-13,9,implied heat input,13.68/0.4435,30.84554679,,MW,derived diagnostic,
+B2-13,9,implied heat rejected (closed cycle),13.68/0.4435-13.68,17.16554679,,MW,derived diagnostic,Ignoring external parasitics and other heat losses
+B2-13,17,settling time relative increase,100*(61/31-1),96.77419355,,%,derived diagnostic,
+B2-13,17,wall thickness ratio,150/50,3,,ratio,derived diagnostic,
+B2-13,17,TIT ramp duration,(873.15-773.15)/10,10,10,s,agreement,
+B2-13,17,primary heater loss at 50%,0.15*0.5,0.075,,MPa,derived diagnostic,
+B2-13,17,primary heater loss at 150%,0.15*1.5,0.225,,MPa,derived diagnostic,
+B2-13,8,hydraulic diameter semicircle d=2mm,pi*2/(pi+2),1.222030941,,mm,derived diagnostic,
+B2-13,8,wetted perimeter semicircle d=2mm,(pi+2)*2/2,5.141592654,,mm,derived diagnostic,Printed expression uses (pi+2)/pi rather than /2
+B2-13,8,flow area semicircle d=2mm,pi*2**2/8,1.570796327,,mm2,derived diagnostic,Printed expression lacks squared diameter; dimensionally invalid
+B2-13,8,Fanning factor Re=1000,15.78/Re or (1.82*log10(Re)-1.64)^(-2)/4,0.01578,,dimensionless,derived diagnostic,Eq.16 is Fanning pressure-drop form
+B2-13,8,Fanning factor Re=2300,15.78/Re or (1.82*log10(Re)-1.64)^(-2)/4,0.006860869565,,dimensionless,derived diagnostic,Eq.16 is Fanning pressure-drop form
+B2-13,8,Fanning factor Re=5000,15.78/Re or (1.82*log10(Re)-1.64)^(-2)/4,0.009641438315,,dimensionless,derived diagnostic,Eq.16 is Fanning pressure-drop form
+B2-13,8,Fanning factor Re=10000,15.78/Re or (1.82*log10(Re)-1.64)^(-2)/4,0.007859262613,,dimensionless,derived diagnostic,Eq.16 is Fanning pressure-drop form
+B2-02,14,Tang efficiency absolute gain,87.72-82.26,5.46,,pp,derived diagnostic,
+B2-02,14,Tang efficiency relative gain,100*(87.72/82.26-1),6.637490883,,%,derived diagnostic,
+B2-02,14,SNL implied discharge pressure,7.687*1.818,13.974966,,MPa,derived diagnostic,"Table 2 design values, not necessarily measured"
+B2-02,14,KAERI implied discharge pressure,7.94*1.75,13.895,,MPa,derived diagnostic,"Table 2 design values, not necessarily measured"
+B2-02,14,KAIST implied discharge pressure,7.6*1.9,14.44,,MPa,derived diagnostic,"Table 2 design values, not necessarily measured"
+B2-02,14,SRI implied discharge pressure,8.517*1.91,16.26747,,MPa,derived diagnostic,"Table 2 design values, not necessarily measured"
+B2-02,14,CAS implied discharge pressure,8*2.5,20,,MPa,derived diagnostic,"Table 2 design values, not necessarily measured"
+B2-02,14,SMDERI implied discharge pressure,8.3*1.45,12.035,,MPa,derived diagnostic,"Table 2 design values, not necessarily measured"
+B2-02,14,XTPRI implied discharge pressure,8.3*1.99,16.517,,MPa,derived diagnostic,"Table 2 design values, not necessarily measured"
+B2-02,15,SNL implied impeller tip speed,pi*37.36/1000*75000/60,146.7123769,,m/s,derived diagnostic,Tables 2-3 design data
+B2-02,15,CAS implied impeller tip speed,pi*96/1000*40000/60,201.0619298,,m/s,derived diagnostic,Tables 2-3 design data
+B2-02,15,SRI implied impeller tip speed,pi*116/1000*27409/60,166.4752985,,m/s,derived diagnostic,Tables 2-3 design data
+B1R-06,3,high-temperature theoretical heat,918*0.30,275.4,275,TWh,agreement,"Approximate rounded numerical match to abstract, but >270 vs >300 C threshold differs"
+B1R-06,3,high-temperature Carnot potential,279*0.55,153.45,154,TWh,rounding caution,Rounded percentages and approximate narrative
+B1R-06,3,industrial share total final energy,12350*0.259,3198.65,3196,TWh,rounding caution,Percentages rounded
+B1R-06,3,Carnot share total waste heat,100*279/918,30.39215686,,%,derived diagnostic,
+B1R-06,3,industrial exhaust share implied,100*918/3196,28.72340426,29,%,agreement,Nearest whole percent
+B1R-06,4,output implied by source capacity and efficiency,300*0.2,60,50,kW,comparison discrepancy,"If 300 kW is supplied heat and 20% is system efficiency, output is 60 kW; recovery/parasitic basis not specified"
+B1R-06,4,source duty implied by 50 kW and efficiency,50/0.2,250,300,kW,comparison discrepancy,Same inconsistency as preceding check; not a separate independent defect
+B1R-06,4,implied efficiency of 50 kW on 300 kW,100*50/300,16.66666667,20,%,comparison discrepancy,Same statement; possibly approximate sizing
+B1R-06,6,upper end pressure ratio,300/75,4,4,ratio,agreement,
+B1R-06,6,lower end pressure ratio,250/75,3.333333333,,ratio,derived diagnostic,
+B1R-06,9,Echogen ratio of listed ratings,100*8000/33000,24.24242424,,%,derived diagnostic,Not thermal efficiency: source capacity and net-power ratings need not be simultaneous or on same boundary
+B1R-06,9,SNL ratio of listed ratings,100*300/780,38.46153846,,%,derived diagnostic,Not thermal efficiency: source capacity and net-power ratings need not be simultaneous or on same boundary
+B1R-06,9,KAPL ratio of listed ratings,100*100/835,11.9760479,,%,derived diagnostic,Not thermal efficiency: source capacity and net-power ratings need not be simultaneous or on same boundary
+B1R-06,9,KAIST/KAERI ratio of listed ratings,100*300/1300,23.07692308,,%,derived diagnostic,Not thermal efficiency: source capacity and net-power ratings need not be simultaneous or on same boundary
+B1R-06,9,KIER ratio of listed ratings,100*80/611,13.09328969,,%,derived diagnostic,Not thermal efficiency: source capacity and net-power ratings need not be simultaneous or on same boundary
+B1R-06,9,TIT/IAE ratio of listed ratings,100*10/160,6.25,,%,derived diagnostic,Not thermal efficiency: source capacity and net-power ratings need not be simultaneous or on same boundary
+B1R-06,9,BUL ratio of listed ratings,100*50/700,7.142857143,,%,derived diagnostic,Not thermal efficiency: source capacity and net-power ratings need not be simultaneous or on same boundary
