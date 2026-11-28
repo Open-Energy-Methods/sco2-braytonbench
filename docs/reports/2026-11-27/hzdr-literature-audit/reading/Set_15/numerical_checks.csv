@@ -1,0 +1,190 @@
+publication,anchor,quantity,calculated,published,absolute_tolerance,unit,status,note
+Lecompte 2015,p3 Eqs 6-7,100 C maximum cycle efficiency vs grid,0.0560371759134,0.05603717583570679,1e-08,fraction,agreement,"Grid is independently evaluated, not a published number."
+Lecompte 2015,p3 Eq 7,100 C derivative at optimum,0,0,1e-12,1/K,agreement,Analytical stationary point.
+Lecompte 2015,p3 Eqs 4-10,100 C optimum temperature C,60.3986059032,,,,derived diagnostic,
+Lecompte 2015,p3 Eqs 4-10,100 C Carnot thermal efficiency at optimum,0.106127278834,,,,derived diagnostic,
+Lecompte 2015,p3 Eqs 4-10,100 C maximum finite-source cycle efficiency,0.0560371759134,,,,derived diagnostic,
+Lecompte 2015,p3 Eqs 4-10,100 C ideal TLC efficiency at full source temperature,0.107999727578,,,,derived diagnostic,
+Lecompte 2015,p3 Eqs 4-10,100 C heat recovery fraction at optimum,0.528018587957,,,,derived diagnostic,
+Lecompte 2015,p3 Fig 3 and text,100 C transition minus optimum,0.68697637287,0.7,0.15,K,agreement,Interpret transition as equality of source-normalized efficiencies; text uses thermal-efficiency superscript.
+Lecompte 2015,p3 Eqs 6-7,200 C maximum cycle efficiency vs grid,0.114943671951,0.1149436715811895,1e-08,fraction,agreement,"Grid is independently evaluated, not a published number."
+Lecompte 2015,p3 Eq 7,200 C derivative at optimum,0,0,1e-12,1/K,agreement,Analytical stationary point.
+Lecompte 2015,p3 Eqs 4-10,200 C optimum temperature C,102.442428704,,,,derived diagnostic,
+Lecompte 2015,p3 Eqs 4-10,200 C Carnot thermal efficiency at optimum,0.20618740631,,,,derived diagnostic,
+Lecompte 2015,p3 Eqs 4-10,200 C maximum finite-source cycle efficiency,0.114943671951,,,,derived diagnostic,
+Lecompte 2015,p3 Eqs 4-10,200 C ideal TLC efficiency at full source temperature,0.213197913812,,,,derived diagnostic,
+Lecompte 2015,p3 Eqs 4-10,200 C heat recovery fraction at optimum,0.557471835975,,,,derived diagnostic,
+Lecompte 2015,p3 Fig 3 and text,200 C transition minus optimum,3.21562773899,3.3,0.15,K,agreement,Interpret transition as equality of source-normalized efficiencies; text uses thermal-efficiency superscript.
+Lecompte 2015,p12 ref 105,recuperated efficiency gain,29.756097561,,,%,derived diagnostic,"Secondary experiment, relative gain"
+Lecompte 2015,p12 ref 103,mixture 0.7/0.3 gain vs pure,45.4545454545,,,%,derived diagnostic,
+Lecompte 2015,p12 ref 103,mixture 0.9/0.1 gain vs pure,4.54545454545,,,%,derived diagnostic,
+Danieli 2019,Table 2 Eq 35-38,air efficiency identity,0.064848,0.064,0.001,fraction,agreement,Tolerance accommodates three-digit rounding.
+Danieli 2019,Table 2,air absorbed heat,2189.28571429,,,kW,derived diagnostic,
+Danieli 2019,Table 2,air available heat,2835.8623242,,,kW,derived diagnostic,
+Danieli 2019,Table 2 Eq 35-38,standard sCO2 efficiency identity,0.181968,0.182,0.001,fraction,agreement,Tolerance accommodates three-digit rounding.
+Danieli 2019,Table 2,standard sCO2 absorbed heat,1577.45098039,,,kW,derived diagnostic,
+Danieli 2019,Table 2,standard sCO2 available heat,1768.44280313,,,kW,derived diagnostic,
+Danieli 2019,Table 2 Eq 35-38,sCO2+air PH efficiency identity,0.163017,0.163,0.001,fraction,agreement,Tolerance accommodates three-digit rounding.
+Danieli 2019,Table 2,sCO2+air PH absorbed heat,1541.69381107,,,kW,derived diagnostic,
+Danieli 2019,Table 2,sCO2+air PH available heat,2903.37817528,,,kW,derived diagnostic,
+Danieli 2019,Table 2 Eq 35-38,ORC efficiency identity,0.203,0.203,0.001,fraction,agreement,Tolerance accommodates three-digit rounding.
+Danieli 2019,Table 2,ORC absorbed heat,1768.4729064,,,kW,derived diagnostic,
+Danieli 2019,Table 2,ORC available heat,1768.4729064,,,kW,derived diagnostic,
+Danieli 2019,Table 4 Eq 35-38,air efficiency identity,0.10752,0.108,0.001,fraction,agreement,Tolerance accommodates three-digit rounding.
+Danieli 2019,Table 4,air absorbed heat,5000,,,kW,derived diagnostic,
+Danieli 2019,Table 4,air available heat,6510.41666667,,,kW,derived diagnostic,
+Danieli 2019,Table 4 Eq 35-38,standard sCO2 efficiency identity,0.207424,0.207,0.001,fraction,agreement,Tolerance accommodates three-digit rounding.
+Danieli 2019,Table 4,standard sCO2 absorbed heat,3789.28571429,,,kW,derived diagnostic,
+Danieli 2019,Table 4,standard sCO2 available heat,4092.10120333,,,kW,derived diagnostic,
+Danieli 2019,Table 4 Eq 35-38,sCO2+air PH efficiency identity,0.175392,0.175,0.001,fraction,agreement,Tolerance accommodates three-digit rounding.
+Danieli 2019,Table 4,sCO2+air PH absorbed heat,3523.80952381,,,kW,derived diagnostic,
+Danieli 2019,Table 4,sCO2+air PH available heat,6750.59295749,,,kW,derived diagnostic,
+Danieli 2019,Table 4 Eq 35-38,ORC efficiency identity,0.203,0.203,0.001,fraction,agreement,Tolerance accommodates three-digit rounding.
+Danieli 2019,Table 4,ORC absorbed heat,4098.52216749,,,kW,derived diagnostic,
+Danieli 2019,Table 4,ORC available heat,4098.52216749,,,kW,derived diagnostic,
+Danieli 2019,Table 5,air lifetime electricity/available heat,0.0724742117083,0.725,0.0006,fraction,discrepancy,Printed Table 5 air row suspected decimal error.
+Danieli 2019,Table 5,standard sCO2 lifetime electricity/available heat,0.165779869326,0.166,0.0006,fraction,agreement,Printed Table 5 air row suspected decimal error.
+Danieli 2019,Table 5,sCO2+air PH lifetime electricity/available heat,0.147323115749,0.147,0.0006,fraction,agreement,Printed Table 5 air row suspected decimal error.
+Danieli 2019,Table 5,ORC lifetime electricity/available heat,0.187614914111,0.188,0.0006,fraction,agreement,Printed Table 5 air row suspected decimal error.
+Danieli 2019,Table 6,air lifetime electricity/available heat,0.118948941223,0.119,0.0006,fraction,agreement,Printed Table 5 air row suspected decimal error.
+Danieli 2019,Table 6,standard sCO2 lifetime electricity/available heat,0.188604581854,0.189,0.0006,fraction,agreement,Printed Table 5 air row suspected decimal error.
+Danieli 2019,Table 6,sCO2+air PH lifetime electricity/available heat,0.157969602713,0.158,0.0006,fraction,agreement,Printed Table 5 air row suspected decimal error.
+Danieli 2019,Table 6,ORC lifetime electricity/available heat,0.187858130476,0.188,0.0006,fraction,agreement,Printed Table 5 air row suspected decimal error.
+Danieli 2019,"Tables 2,4; p14",air power increase medium vs small,280.641653072,280,2,%,agreement,"Relative growth, not final percent of baseline."
+Danieli 2019,"Tables 2,4; p14",standard sCO2 power increase medium vs small,163.766314481,,2,%,derived diagnostic,"p14 gives a range for the two CO2 cycles, not named individual values."
+Danieli 2019,"Tables 2,4; p14",sCO2+air PH power increase medium vs small,150.158461864,,2,%,derived diagnostic,"p14 gives a range for the two CO2 cycles, not named individual values."
+Danieli 2019,"Tables 2,4; p14",ORC power increase medium vs small,131.754874652,132,2,%,agreement,"Relative growth, not final percent of baseline."
+Danieli 2019,p10 Tables 2 comparison,standard sCO2 PH power gain,47.0789310131,47,1,%,agreement,Relative difference.
+Danieli 2019,p14 conclusion,standard sCO2 PH power gain,47.0789310131,32,1,%,discrepancy,Conclusion swaps ORC and standard sCO2.
+Danieli 2019,p10 Tables 2 comparison,ORC PH power gain,31.8384401114,32,1,%,agreement,Relative difference.
+Danieli 2019,p14 conclusion,ORC PH power gain,31.8384401114,47,1,%,discrepancy,Conclusion swaps ORC and standard sCO2.
+Danieli 2019,p10 Tables 2 comparison,air PH power gain,157.368134856,157,1,%,agreement,Relative difference.
+Danieli 2019,p14 conclusion,air PH power gain,157.368134856,157,1,%,agreement,Conclusion swaps ORC and standard sCO2.
+Danieli 2019,p11 Table 5,ORC PH lifetime electricity gain,29.0740113632,29,1,%,agreement,
+Danieli 2019,p11 Table 5,standard sCO2 PH lifetime electricity gain,46.0744881408,46,1,%,agreement,
+Danieli 2019,p11 Table 5,air PH lifetime electricity gain,107.173642108,107,1,%,agreement,
+Danieli 2019,p12 Table 6,standard sCO2 air lifetime electricity gain,1.91088508402,2,0.2,%,agreement,
+Danieli 2019,p12 Table 6,ORC air lifetime electricity gain,2.31582641107,2.3,0.2,%,agreement,
+Danieli 2019,p10,turbine inlet / compressor inlet pressure,2.62123197903,2.62,0.005,ratio,agreement,
+Danieli 2019,p10-11,air medium/small final power percent,380.641653072,380,1,%,agreement,"As percent of baseline, not growth."
+Danieli 2019,p10,air medium/small growth as printed +380%,280.641653072,380,2,%,discrepancy,
+Danieli 2019,p10,standard sCO2 medium/small final percent,263.766314481,250,2,%,discrepancy,"Text assigns 250% to standard, 263% to PH; table suggests labels reversed."
+Danieli 2019,p11,sCO2+PH medium/small final percent,250.158461864,263,2,%,discrepancy,
+Danieli 2019,p4 Fig 3,air temperature year 1 linear trend,621,621,0.01,C,agreement,Compare with stated linear 45 K rise across 10 years; not correction of source.
+Danieli 2019,p4 Fig 3,air temperature year 2 linear trend,626,626,0.01,C,agreement,Compare with stated linear 45 K rise across 10 years; not correction of source.
+Danieli 2019,p4 Fig 3,air temperature year 3 linear trend,631,631,0.01,C,agreement,Compare with stated linear 45 K rise across 10 years; not correction of source.
+Danieli 2019,p4 Fig 3,air temperature year 4 linear trend,636,636,0.01,C,agreement,Compare with stated linear 45 K rise across 10 years; not correction of source.
+Danieli 2019,p4 Fig 3,air temperature year 5 linear trend,641,641,0.01,C,agreement,Compare with stated linear 45 K rise across 10 years; not correction of source.
+Danieli 2019,p4 Fig 3,air temperature year 6 linear trend,646,646,0.01,C,agreement,Compare with stated linear 45 K rise across 10 years; not correction of source.
+Danieli 2019,p4 Fig 3,air temperature year 7 linear trend,651,671,0.01,C,discrepancy,Compare with stated linear 45 K rise across 10 years; not correction of source.
+Danieli 2019,p4 Fig 3,air temperature year 8 linear trend,656,676,0.01,C,discrepancy,Compare with stated linear 45 K rise across 10 years; not correction of source.
+Danieli 2019,p4 Fig 3,air temperature year 9 linear trend,661,681,0.01,C,discrepancy,Compare with stated linear 45 K rise across 10 years; not correction of source.
+Danieli 2019,p4 Fig 3,air temperature year 10 linear trend,666,686,0.01,C,discrepancy,Compare with stated linear 45 K rise across 10 years; not correction of source.
+Danieli 2019,p4 Fig 3,flue gas flow growth,20.3194888179,20,1,%,agreement,
+Danieli 2019,p13 Fig 9,air cost shares sum,100,100,1,%,agreement,"Checks percentage normalization, not cost model."
+Danieli 2019,p13 Fig 9,standard min cost shares sum,100,100,1,%,agreement,"Checks percentage normalization, not cost model."
+Danieli 2019,p13 Fig 9,standard max cost shares sum,100,100,1,%,agreement,"Checks percentage normalization, not cost model."
+Danieli 2019,p13 Fig 9,PH min cost shares sum,100,100,1,%,agreement,"Checks percentage normalization, not cost model."
+Danieli 2019,p13 Fig 9,PH max cost shares sum,100,100,1,%,agreement,"Checks percentage normalization, not cost model."
+Danieli 2019,p13 Fig 9,ORC cost shares sum,100,100,1,%,agreement,"Checks percentage normalization, not cost model."
+Danieli 2019,p13 Table 8,air small air incentive payback reduction,1.5,,,yr,derived diagnostic,"Derived from published payback, no cashflow data reconstructed."
+Danieli 2019,p13 Table 8,air small electricity incentive payback reduction,1.6,,,yr,derived diagnostic,"Derived from published payback, no cashflow data reconstructed."
+Danieli 2019,p13 Table 8,air medium air incentive payback reduction,0.8,,,yr,derived diagnostic,"Derived from published payback, no cashflow data reconstructed."
+Danieli 2019,p13 Table 8,air medium electricity incentive payback reduction,0.9,,,yr,derived diagnostic,"Derived from published payback, no cashflow data reconstructed."
+Danieli 2019,p13 Table 8,standard min small air incentive payback reduction,1.3,,,yr,derived diagnostic,"Derived from published payback, no cashflow data reconstructed."
+Danieli 2019,p13 Table 8,standard min small electricity incentive payback reduction,1.3,,,yr,derived diagnostic,"Derived from published payback, no cashflow data reconstructed."
+Danieli 2019,p13 Table 8,standard min medium air incentive payback reduction,1,,,yr,derived diagnostic,"Derived from published payback, no cashflow data reconstructed."
+Danieli 2019,p13 Table 8,standard min medium electricity incentive payback reduction,0.9,,,yr,derived diagnostic,"Derived from published payback, no cashflow data reconstructed."
+Danieli 2019,p13 Table 8,standard max small air incentive payback reduction,1.5,,,yr,derived diagnostic,"Derived from published payback, no cashflow data reconstructed."
+Danieli 2019,p13 Table 8,standard max small electricity incentive payback reduction,1.4,,,yr,derived diagnostic,"Derived from published payback, no cashflow data reconstructed."
+Danieli 2019,p13 Table 8,standard max medium air incentive payback reduction,1.1,,,yr,derived diagnostic,"Derived from published payback, no cashflow data reconstructed."
+Danieli 2019,p13 Table 8,standard max medium electricity incentive payback reduction,1,,,yr,derived diagnostic,"Derived from published payback, no cashflow data reconstructed."
+Danieli 2019,p13 Table 8,PH min small air incentive payback reduction,1.2,,,yr,derived diagnostic,"Derived from published payback, no cashflow data reconstructed."
+Danieli 2019,p13 Table 8,PH min small electricity incentive payback reduction,1,,,yr,derived diagnostic,"Derived from published payback, no cashflow data reconstructed."
+Danieli 2019,p13 Table 8,PH min medium air incentive payback reduction,0.9,,,yr,derived diagnostic,"Derived from published payback, no cashflow data reconstructed."
+Danieli 2019,p13 Table 8,PH min medium electricity incentive payback reduction,0.9,,,yr,derived diagnostic,"Derived from published payback, no cashflow data reconstructed."
+Danieli 2019,p13 Table 8,PH max small air incentive payback reduction,1.2,,,yr,derived diagnostic,"Derived from published payback, no cashflow data reconstructed."
+Danieli 2019,p13 Table 8,PH max small electricity incentive payback reduction,1.2,,,yr,derived diagnostic,"Derived from published payback, no cashflow data reconstructed."
+Danieli 2019,p13 Table 8,PH max medium air incentive payback reduction,1,,,yr,derived diagnostic,"Derived from published payback, no cashflow data reconstructed."
+Danieli 2019,p13 Table 8,PH max medium electricity incentive payback reduction,1,,,yr,derived diagnostic,"Derived from published payback, no cashflow data reconstructed."
+Danieli 2019,p13 Table 8,ORC small air incentive payback reduction,1.1,,,yr,derived diagnostic,"Derived from published payback, no cashflow data reconstructed."
+Danieli 2019,p13 Table 8,ORC small electricity incentive payback reduction,1.1,,,yr,derived diagnostic,"Derived from published payback, no cashflow data reconstructed."
+Danieli 2019,p13 Table 8,ORC medium air incentive payback reduction,0.9,,,yr,derived diagnostic,"Derived from published payback, no cashflow data reconstructed."
+Danieli 2019,p13 Table 8,ORC medium electricity incentive payback reduction,0.8,,,yr,derived diagnostic,"Derived from published payback, no cashflow data reconstructed."
+Chen 2023,p11 Table 5,simple relative efficiency error,-0.664680265872,-0.66,0.02,%,agreement,
+Chen 2023,p11 Table 5,recompression relative efficiency error,-1.25506072874,-1.25,0.02,%,agreement,
+Chen 2023,p11 Table 5,reheat relative efficiency error,-2.07684319834,-2.07,0.02,%,agreement,
+Chen 2023,p12 Figs 7-8,simple CIT point 1 relative error,0.0420168067227,,,%,derived diagnostic,
+Chen 2023,p12 Figs 7-8,simple CIT point 2 relative error,-0.425441395448,,,%,derived diagnostic,
+Chen 2023,p12 Figs 7-8,simple CIT point 3 relative error,-0.108061378863,,,%,derived diagnostic,
+Chen 2023,p12 Figs 7-8,simple CIT point 4 relative error,0.618238021638,,,%,derived diagnostic,
+Chen 2023,p12 Figs 7-8,simple CIT point 5 relative error,0.566251415629,,,%,derived diagnostic,
+Chen 2023,p12 Figs 7-8,simple TIT point 1 relative error,3.13888888889,,,%,derived diagnostic,
+Chen 2023,p12 Figs 7-8,simple TIT point 2 relative error,1.325,,,%,derived diagnostic,
+Chen 2023,p12 Figs 7-8,simple TIT point 3 relative error,0.604370060437,,,%,derived diagnostic,
+Chen 2023,p12 Figs 7-8,simple TIT point 4 relative error,0.750386228206,,,%,derived diagnostic,
+Chen 2023,p12 Figs 7-8,simple TIT point 5 relative error,0.0420168067227,,,%,derived diagnostic,
+Chen 2023,p11 text; p12 Figs 7-8,simple TIT max absolute relative error,3.13888888889,3.14,0.02,%,agreement,
+Chen 2023,p12 Figs 7-8,recomp CIT point 1 relative error,-0.101214574899,,,%,derived diagnostic,
+Chen 2023,p12 Figs 7-8,recomp CIT point 2 relative error,-1.7665615142,,,%,derived diagnostic,
+Chen 2023,p12 Figs 7-8,recomp CIT point 3 relative error,-0.0882807327301,,,%,derived diagnostic,
+Chen 2023,p12 Figs 7-8,recomp CIT point 4 relative error,2.30588235294,,,%,derived diagnostic,
+Chen 2023,p12 Figs 7-8,recomp CIT point 5 relative error,1.85929648241,,,%,derived diagnostic,
+Chen 2023,p12 Figs 7-8,recomp TIT point 1 relative error,3.80577427822,,,%,derived diagnostic,
+Chen 2023,p12 Figs 7-8,recomp TIT point 2 relative error,1.92170818505,,,%,derived diagnostic,
+Chen 2023,p12 Figs 7-8,recomp TIT point 3 relative error,0.931677018634,,,%,derived diagnostic,
+Chen 2023,p12 Figs 7-8,recomp TIT point 4 relative error,0.569740451572,,,%,derived diagnostic,
+Chen 2023,p12 Figs 7-8,recomp TIT point 5 relative error,-0.101214574899,,,%,derived diagnostic,
+Chen 2023,p11 text; p12 Figs 7-8,recomp TIT max absolute relative error,3.80577427822,3.81,0.02,%,agreement,
+Chen 2023,p10 Eq 1.34,source exergy at assumed ambient 25 C,17.5284995939,17.521,0.01,MW,agreement,Ambient assumption explicitly made; printed excerpt does not specify T0.
+Chen 2023,p10 Eq 1.34,ambient inferred from reported exergy,25.0980031417,,,C,derived diagnostic,
+Chen 2023,p13 Table 11 Eq 1.36,simple exergy efficiency,0.340391530164,0.34,0.0006,fraction,agreement,
+Chen 2023,p15-17,simple cost at 478 C,3.912601,,,$/GJ,derived diagnostic,
+Chen 2023,p16-17,simple cost at half gas flow,5.448947,,,$/GJ,derived diagnostic,
+Chen 2023,p13 Fig 9,simple product-exergy cost unit conversion,10.7604,,,$/MWh,derived diagnostic,"Dimensional conversion, not a claim of LCOE."
+Chen 2023,p13 Table 11 Eq 1.36,recomp exergy efficiency,0.332286969922,0.332,0.0006,fraction,agreement,
+Chen 2023,p15-17,recomp cost at 478 C,5.253006,,,$/GJ,derived diagnostic,
+Chen 2023,p16-17,recomp cost at half gas flow,6.355008,,,$/GJ,derived diagnostic,
+Chen 2023,p13 Fig 9,recomp product-exergy cost unit conversion,14.0184,,,$/MWh,derived diagnostic,"Dimensional conversion, not a claim of LCOE."
+Chen 2023,p13 Table 11 Eq 1.36,intercool exergy efficiency,0.406141201986,0.406,0.0006,fraction,agreement,
+Chen 2023,p15-17,intercool cost at 478 C,3.584784,,,$/GJ,derived diagnostic,
+Chen 2023,p16-17,intercool cost at half gas flow,6.613872,6.614,0.004,$/GJ,agreement,
+Chen 2023,p13 Fig 9,intercool product-exergy cost unit conversion,9.8064,,,$/MWh,derived diagnostic,"Dimensional conversion, not a claim of LCOE."
+Chen 2023,p13 Table 11 Eq 1.36,reheat exergy efficiency,0.290679755722,0.291,0.0006,fraction,agreement,
+Chen 2023,p15-17,reheat cost at 478 C,3.80021,,,$/GJ,derived diagnostic,
+Chen 2023,p16-17,reheat cost at half gas flow,4.67335,,,$/GJ,derived diagnostic,
+Chen 2023,p13 Fig 9,reheat product-exergy cost unit conversion,10.548,,,$/MWh,derived diagnostic,"Dimensional conversion, not a claim of LCOE."
+Chen 2023,p8 Eq 1.19,compressor map normalization at design,1.00295681763,1,0.002,ratio,discrepancy,
+Chen 2023,p8 Eq 1.24,turbine map normalization at design,0.999998801905,1,0.002,ratio,agreement,
+Chen 2023,p8 Eq 1.20,head coefficient continuity at surge join,0.479231457031,0.4815,0.002,ratio,discrepancy,
+Chen 2023,p9 Eq 1.26,equal hot/cold flow scale 0.5,0.574349177499,,,UA/UA_design,derived diagnostic,
+Chen 2023,p9 Eq 1.27,pressure drop scale 0.5,0.297301778751,,,dp/dp_design,derived diagnostic,
+Chen 2023,p9 Eq 1.26,equal hot/cold flow scale 0.55,0.619855061154,,,UA/UA_design,derived diagnostic,
+Chen 2023,p9 Eq 1.27,pressure drop scale 0.55,0.351264860652,,,dp/dp_design,derived diagnostic,
+Chen 2023,p9 Eq 1.26,equal hot/cold flow scale 0.7,0.75175864665,,,UA/UA_design,derived diagnostic,
+Chen 2023,p9 Eq 1.27,pressure drop scale 0.7,0.535699905825,,,dp/dp_design,derived diagnostic,
+Chen 2023,p9 Eq 1.26,equal hot/cold flow scale 0.85,0.878082133497,,,UA/UA_design,derived diagnostic,
+Chen 2023,p9 Eq 1.27,pressure drop scale 0.85,0.752459483284,,,dp/dp_design,derived diagnostic,
+Chen 2023,p9 Eq 1.26,equal hot/cold flow scale 1,1,,,UA/UA_design,derived diagnostic,
+Chen 2023,p9 Eq 1.27,pressure drop scale 1,1,,,dp/dp_design,derived diagnostic,
+Chen 2023,p8 Eq 1.13 lower branch,"Cr=0.2, eps=0.2 printed NTU",-0.228276144968,,,dimensionless,derived diagnostic,Negative NTU is nonphysical; missing leading minus sign suspected.
+Chen 2023,p8 Eq 1.13 lower branch,"Cr=0.2, eps=0.2 sign-corrected NTU",0.228276144968,,,dimensionless,derived diagnostic,"Proposed correction, not source reproduction."
+Chen 2023,p8 Eq 1.13 lower branch,"Cr=0.2, eps=0.4 printed NTU",-0.538845540798,,,dimensionless,derived diagnostic,Negative NTU is nonphysical; missing leading minus sign suspected.
+Chen 2023,p8 Eq 1.13 lower branch,"Cr=0.2, eps=0.4 sign-corrected NTU",0.538845540798,,,dimensionless,derived diagnostic,"Proposed correction, not source reproduction."
+Chen 2023,p8 Eq 1.13 lower branch,"Cr=0.2, eps=0.6 printed NTU",-1.01216101343,,,dimensionless,derived diagnostic,Negative NTU is nonphysical; missing leading minus sign suspected.
+Chen 2023,p8 Eq 1.13 lower branch,"Cr=0.2, eps=0.6 sign-corrected NTU",1.01216101343,,,dimensionless,derived diagnostic,"Proposed correction, not source reproduction."
+Chen 2023,p8 Eq 1.13 lower branch,"Cr=0.5, eps=0.2 printed NTU",-0.236602835215,,,dimensionless,derived diagnostic,Negative NTU is nonphysical; missing leading minus sign suspected.
+Chen 2023,p8 Eq 1.13 lower branch,"Cr=0.5, eps=0.2 sign-corrected NTU",0.236602835215,,,dimensionless,derived diagnostic,"Proposed correction, not source reproduction."
+Chen 2023,p8 Eq 1.13 lower branch,"Cr=0.5, eps=0.4 printed NTU",-0.589850648177,,,dimensionless,derived diagnostic,Negative NTU is nonphysical; missing leading minus sign suspected.
+Chen 2023,p8 Eq 1.13 lower branch,"Cr=0.5, eps=0.4 sign-corrected NTU",0.589850648177,,,dimensionless,derived diagnostic,"Proposed correction, not source reproduction."
+Chen 2023,p8 Eq 1.13 lower branch,"Cr=0.5, eps=0.6 printed NTU",-1.2255150327,,,dimensionless,derived diagnostic,Negative NTU is nonphysical; missing leading minus sign suspected.
+Chen 2023,p8 Eq 1.13 lower branch,"Cr=0.5, eps=0.6 sign-corrected NTU",1.2255150327,,,dimensionless,derived diagnostic,"Proposed correction, not source reproduction."
+Chen 2023,p8 Eq 1.13 lower branch,"Cr=0.9, eps=0.2 printed NTU",-0.249089537861,,,dimensionless,derived diagnostic,Negative NTU is nonphysical; missing leading minus sign suspected.
+Chen 2023,p8 Eq 1.13 lower branch,"Cr=0.9, eps=0.2 sign-corrected NTU",0.249089537861,,,dimensionless,derived diagnostic,"Proposed correction, not source reproduction."
+Chen 2023,p8 Eq 1.13 lower branch,"Cr=0.9, eps=0.4 printed NTU",-0.684122711494,,,dimensionless,derived diagnostic,Negative NTU is nonphysical; missing leading minus sign suspected.
+Chen 2023,p8 Eq 1.13 lower branch,"Cr=0.9, eps=0.4 sign-corrected NTU",0.684122711494,,,dimensionless,derived diagnostic,"Proposed correction, not source reproduction."
+Chen 2023,p8 Eq 1.13 lower branch,"Cr=0.9, eps=0.6 printed NTU",-1.93448643633,,,dimensionless,derived diagnostic,Negative NTU is nonphysical; missing leading minus sign suspected.
+Chen 2023,p8 Eq 1.13 lower branch,"Cr=0.9, eps=0.6 sign-corrected NTU",1.93448643633,,,dimensionless,derived diagnostic,"Proposed correction, not source reproduction."
+Chen 2023,p11 Eq 1.43,capital recovery factor,0.13387878004,,,1/yr,derived diagnostic,
+Chen 2023,p16-17,55% gas mass flow threshold,34.925,,,kg/s,derived diagnostic,
+Chen 2023,p16,50% gas mass flow,31.75,31.75,0,kg/s,agreement,

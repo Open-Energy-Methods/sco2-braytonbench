@@ -1,6 +1,6 @@
 # HZDR literature audit archive — updated 28 November 2026
 
-**Current checkpoint: 551 / 1,166 pages (47.26%); 36 / 57 engineering publications (63.16%).** Remaining: 615 pages and 21 publications. Sets 1–11 are inherited historical reports (420 pages / 27 publications), not re-certified by the current import. Sets 12–14 add 131 individually inspected page renders and 9 publications, as recorded in the authored audit reports.
+**Current checkpoint: 598 / 1,166 pages (51.29%); 39 / 57 engineering publications (68.42%).** Remaining: 568 pages and 18 publications. Sets 1–11 are inherited historical reports (420 pages / 27 publications), not re-certified by the current import. Sets 12–15 add 178 individually inspected page renders and 12 publications, as recorded in the authored audit reports.
 
 ## Current audit sets
 
@@ -9,7 +9,8 @@
 | 12 | Wang 2021; Celik 2008; Moffat 1988 | 47 | 59 | [Individual inspection closure](reading/Sets_12_13_individual/INDIVIDUAL_INSPECTION.md) |
 | 13 | Hou 2018; Quoilin 2011; Desideri 2016 | 34 | 130 | [Combined evidence register](reading/Sets_12_13_individual/page_audit_12_13_individual.csv) |
 | 14 | Yu 2015; Vivian 2015; Quoilin 2013 | 50 | 293 | [Report](reading/Set_14/Set14_report.md), [PDF](reading/Set_14/Audit_Set14.pdf) |
-| **12–14 total** | **9** | **131** | **482** | **401 agreements, 67 derived diagnostics, 14 discrepancy rows** |
+| 15 | Lecompte 2015; Danieli 2019; Chen 2023 | 47 | 189 | [Report](reading/Set_15/Set15_report.md), [PDF](reading/Set_15/Audit_Set15.pdf) |
+| **12–15 total** | **12** | **178** | **671** | **461 agreements, 184 derived diagnostics, 26 discrepancy rows** |
 
 Download the exact authored documentation packages: [Sets 12–13 individual inspection](packages/HZDR_Sets12_13_Individual_Inspection.zip), [Sets 12–13 historical overview](packages/HZDR_Sets12_13_Audit.zip), [Set 14](packages/HZDR_Set14_Audit.zip). The individual closure supersedes the earlier Set 12 partial status and the Sets 12–13 contact-sheet overview. Original manifests and file bytes are preserved; read [import verification notes](IMPORT_VERIFICATION_2026-11-28.md) before interpreting the results.
 
@@ -45,3 +46,7 @@ Recover original Set 11 artifacts, restore cleared authored PDFs, CSVs and execu
 [Set 12 partial visual audit](reading/Set_12/README.md) preserves the original authored report, executable verification script, numerical ledger and page register with exact Git blob hashes. All 59 numerical checks were rerun and reproduced the original ledger byte-for-byte. The visual gate remains open; do not increment the historical strict checkpoint. The original PDF/ZIP have not been transferred.
 
 </details>
+
+
+## Set 15 import
+[Original Set 15 ZIP](packages/HZDR_Set15_Audit.zip). All seven internal SHA-256 entries passed and the verification script reproduced all 189 ledger rows byte-for-byte. The [source mapping](registers/source_mapping.verified.json) records all 59 source files with original and renamed filenames, actual SHA-256 and page counts cross-checked against the supplied Odysseus register. The 59 files total 1,189 pages including two excluded records. No source papers or images are published.
