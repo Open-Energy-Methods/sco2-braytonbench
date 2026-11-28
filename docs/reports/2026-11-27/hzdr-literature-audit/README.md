@@ -1,3 +1,21 @@
+# HZDR literature audit archive — through Set 20
+
+**Current checkpoint: 904 / 1,166 pages (77.53%); 50 / 57 publications (87.72%).** Remaining: 262 pages and seven publications.
+
+[Canonical publication register](registers/canonical_publications.csv) · [Canonical page register](registers/canonical_pages.csv) · [Checkpoint](registers/canonical_checkpoint.json) · [Sets 18–20 verification](registers/sets18_20_verification.json)
+
+| Set | Publications | Pages | Numerical records | Package |
+|---|---:|---:|---:|---|
+| 18 | 3 | 53 | 110 | [ZIP](packages/HZDR_Set18_Audit.zip) |
+| 19 | 1 | 47 | 119 | [ZIP](packages/HZDR_Set19_Audit.zip) |
+| 20 | 1 | 101 | 109 | [ZIP](packages/HZDR_Set20_Audit.zip) |
+| Total increment | 5 | 201 | 338 | |
+
+All three original documentation ZIPs passed their internal manifests, and the numerical scripts reproduced 338 ledger rows byte-for-byte. All 201 private page image checksums matched. Set 20 is the Wright et al. 2010 Sandia technical report SAND2010-0171. Its 101 regenerated image hashes matched the original render manifest. No raw time-series or REFPROP simulation reproduced. All Set 20 pages individually reviewed; viewer may rescale. The cumulative individual-reading numerical ledger count is 1,716, plus 58 overlapping preliminary records. These are not independent experimental tests. Source PDFs and screenshot archives remain private. No simulation code or qualification gates changed.
+
+<details>
+<summary>Previous index and original documentation packages through Set 17</summary>
+
 # HZDR literature audit archive — updated 28 November 2026
 
 **Current checkpoint: 703 / 1,166 pages (60.29%); 45 / 57 publications (78.95%).** Remaining 463 pages and 12 publications.
@@ -85,5 +103,7 @@ Recover original Set 11 artifacts, restore cleared authored PDFs, CSVs and execu
 [Publication register](registers/canonical_publications.csv) · [Page register](registers/canonical_pages.csv) · [Checkpoint JSON](registers/canonical_checkpoint.json) · [Register methodology](registers/CANONICAL_REGISTER_README.md). All 1,166 canonical page keys are indexed, of which 598 have recorded individual inspections. The 420 historical pages are supported by page-specific report extracts; their original binary audit packages remain pending. [Recovered Set 11 report and script](reading/Set_11/README.md) are preserved with explicit extract provenance.
 
 Set 11 numerical recovery: the recovered script was rerun and regenerated 72 rows matching the historical report's category counts. [Regenerated ledger](reading/Set_11/new_numerical_checks.regenerated.csv) and [new recovery checksums](reading/Set_11/SHA256SUMS.recovery.txt). The original ledger and manifest remain pending; these are newly computed recovery checksums. Sets 11–15 now have runnable scripts and 743 ledger rows in the archive (72 regenerated + 671 original from Sets 12–15).
+
+</details>
 
 </details>

@@ -4,13 +4,13 @@
   "source_pages": 1189,
   "canonical_publications": 57,
   "canonical_pages": 1166,
-  "completed_publications": 45,
-  "inspected_pages": 703,
-  "remaining_publications": 12,
-  "remaining_pages": 463,
+  "completed_publications": 50,
+  "inspected_pages": 904,
+  "remaining_publications": 7,
+  "remaining_pages": 262,
   "historical_pages": 420,
   "historical_pages_with_hash_from_extract": 280,
-  "manifest_verified_authored_pages": 283,
+  "manifest_verified_authored_pages": 484,
   "groups": {
     "1": {
       "publications": 5,
@@ -56,6 +56,18 @@
       "publications": 3,
       "pages": 55
     },
+    "18": {
+      "publications": 3,
+      "pages": 53
+    },
+    "19": {
+      "publications": 1,
+      "pages": 47
+    },
+    "20": {
+      "publications": 1,
+      "pages": 101
+    },
     "6–7": {
       "publications": 3,
       "pages": 58
@@ -65,8 +77,8 @@
       "pages": 122
     },
     "outstanding": {
-      "publications": 12,
-      "pages": 463
+      "publications": 7,
+      "pages": 262
     }
   },
   "excluded": [
@@ -85,5 +97,8 @@
   "original_historical_documentation_archives_recovered": 7,
   "historical_numerical_rows_replayed": 360,
   "sets_12_17_numerical_rows": 1018,
-  "preliminary_numerical_rows": 58
+  "preliminary_numerical_rows": 58,
+  "sets_12_20_numerical_rows": 1356,
+  "sets_1_20_numerical_rows": 1716,
+  "sets_18_20_numerical_rows_replayed": 338
 }

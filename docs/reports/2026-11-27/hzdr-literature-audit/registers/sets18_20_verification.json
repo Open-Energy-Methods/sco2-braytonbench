@@ -1,0 +1,41 @@
+[
+  {
+    "set": 18,
+    "filename": "HZDR_Set18_Audit.zip",
+    "sha256": "cc3d183a815458a8b314a2306fbbca4d140dad90abca94cbca1bf9af874a3026",
+    "git_blob_sha": "b5517a30653b387904504486bf1ce4f4dbdf8f4e",
+    "bytes": 83715,
+    "internal_manifest_entries": 10,
+    "pages": 53,
+    "numerical_rows": 110,
+    "private_page_hashes_verified": 53,
+    "private_archive_sha256": "fcab40dcbe2f6c42b0732fb280972a6a55ba5b547b23ffec38c4da9931d91fb2",
+    "numeric_replay": "byte-identical"
+  },
+  {
+    "set": 19,
+    "filename": "HZDR_Set19_Audit.zip",
+    "sha256": "ac9124d705cb19b470a1824e48e767ac2746d0d2fe8954df06bd0c2b91f6e11b",
+    "git_blob_sha": "2ba6e8839bd51dcc6a1452f98f1f3ed1307906ed",
+    "bytes": 78701,
+    "internal_manifest_entries": 10,
+    "pages": 47,
+    "numerical_rows": 119,
+    "private_page_hashes_verified": 47,
+    "private_archive_sha256": "d7c1f31bc729efd050cd5ab6ae38d2114573f95b19f9bcdc9c7d3b236f3a693b",
+    "numeric_replay": "byte-identical"
+  },
+  {
+    "set": 20,
+    "filename": "HZDR_Set20_Audit.zip",
+    "sha256": "bfe734330caf0bbb4cab7f4451a2220df2586fa90aafc041b318665ac38b400e",
+    "git_blob_sha": "6b4a47f97e97ef91539deea98b0b618190c8d382",
+    "bytes": 52462,
+    "internal_manifest_entries": 11,
+    "pages": 101,
+    "numerical_rows": 109,
+    "private_page_hashes_verified": 101,
+    "private_archive_sha256": "be8a2639137c5aad591740e599bae979ef0076e1441b9515ff3c012d5f1f354d",
+    "numeric_replay": "byte-identical"
+  }
+]
