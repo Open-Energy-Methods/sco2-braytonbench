@@ -45,3 +45,7 @@ The following filenames were located in the project Library. The repository curr
 - HZDR_Paper_Illustrated_Evidence_Atlas.pdf
 
 Archive packages may contain mixed rights. Inspect each member before publication. Recover and upload the author's original reports and executable verification scripts and ledgers separately, after verifying source rights and hashes.
+
+
+## Recovery update — 28 November 2026
+All six historical Sets 1–10 ZIPs and the Set 11 PDF/script were retried for raw-byte materialization; all eight attempts were rejected by the authorized access boundary. Set 11's five-page report and complete 54-line script were recovered as text and published in reading/Set_11. No original checksum manifests or exact historical numerical ledgers were recovered in this pass. The historical report extracts contain the page observations and selected numerical checks. Request the six original Sets 1–10 documentation ZIPs and Set 11 documentation ZIP from the earlier chat as ordinary uploads; screenshots should remain private. Set 15 and canonical registers are now published.

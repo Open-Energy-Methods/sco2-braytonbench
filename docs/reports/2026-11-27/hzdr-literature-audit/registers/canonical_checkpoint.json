@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-28",
+  "source_files": 59,
+  "source_pages": 1189,
+  "canonical_publications": 57,
+  "canonical_pages": 1166,
+  "completed_publications": 39,
+  "inspected_pages": 598,
+  "remaining_publications": 18,
+  "remaining_pages": 568,
+  "historical_pages": 420,
+  "historical_pages_with_hash_from_extract": 280,
+  "manifest_verified_authored_pages": 178,
+  "groups": {
+    "1": {
+      "publications": 5,
+      "pages": 61
+    },
+    "8": {
+      "publications": 3,
+      "pages": 36
+    },
+    "9": {
+      "publications": 3,
+      "pages": 43
+    },
+    "10": {
+      "publications": 3,
+      "pages": 43
+    },
+    "11": {
+      "publications": 3,
+      "pages": 57
+    },
+    "12": {
+      "publications": 3,
+      "pages": 47
+    },
+    "13": {
+      "publications": 3,
+      "pages": 34
+    },
+    "14": {
+      "publications": 3,
+      "pages": 50
+    },
+    "15": {
+      "publications": 3,
+      "pages": 47
+    },
+    "6–7": {
+      "publications": 3,
+      "pages": 58
+    },
+    "2–5": {
+      "publications": 7,
+      "pages": 122
+    },
+    "outstanding": {
+      "publications": 18,
+      "pages": 568
+    }
+  },
+  "excluded": [
+    {
+      "id": "B1R-18",
+      "reason": "unrelated philosophy",
+      "pages": 11
+    },
+    {
+      "id": "B3-02",
+      "reason": "duplicate B2-09",
+      "pages": 12
+    }
+  ]
+}

@@ -50,3 +50,7 @@ Recover original Set 11 artifacts, restore cleared authored PDFs, CSVs and execu
 
 ## Set 15 import
 [Original Set 15 ZIP](packages/HZDR_Set15_Audit.zip). All seven internal SHA-256 entries passed and the verification script reproduced all 189 ledger rows byte-for-byte. The [source mapping](registers/source_mapping.verified.json) records all 59 source files with original and renamed filenames, actual SHA-256 and page counts cross-checked against the supplied Odysseus register. The 59 files total 1,189 pages including two excluded records. No source papers or images are published.
+
+
+## Canonical consolidation — 28 November 2026
+[Publication register](registers/canonical_publications.csv) · [Page register](registers/canonical_pages.csv) · [Checkpoint JSON](registers/canonical_checkpoint.json) · [Register methodology](registers/CANONICAL_REGISTER_README.md). All 1,166 canonical page keys are indexed, of which 598 have recorded individual inspections. The 420 historical pages are supported by page-specific report extracts; their original binary audit packages remain pending. [Recovered Set 11 report and script](reading/Set_11/README.md) are preserved with explicit extract provenance.

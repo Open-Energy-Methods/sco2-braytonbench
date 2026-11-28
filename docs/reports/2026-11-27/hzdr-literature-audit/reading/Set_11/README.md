@@ -1,0 +1,3 @@
+# Set 11 recovery
+
+The complete five-page original report was located in the other conversation's indexed Library and its text was recovered; all 57 page-specific observations are present. The 54-line original Python script was also recovered as text, saved as `reproduce_set11.recovered.py`. Raw-byte materialization of both failed, so the original manifest and ledger cannot be compared. No claim of byte-identical script recovery or rerun is made. The report records 72 historical checks; original ZIP, ledger, page screenshots and checksum manifest still need recovery. The transcript remains in the historical archive.

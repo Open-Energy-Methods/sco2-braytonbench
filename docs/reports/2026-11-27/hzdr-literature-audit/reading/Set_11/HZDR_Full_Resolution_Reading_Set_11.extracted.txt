@@ -1,0 +1,276 @@
+Source: HZDR_Full_Resolution_Reading_Set_11.pdf
+Representation: complete five-page report text extract, not byte-identical PDF.
+
+<PARSED TEXT FOR PAGE: 1 / 5>
+ Full-resolution scientific reading: Set 11
+ sCO2 waste-heat recovery | Off-design dynamics, compressors and industrial screening
+ 27 November 2026 | HZDR research preparation | Internal academic audit
+
+ Abstract
+ Three source PDFs (57 pages) were rendered at 144 dpi and individually examined. The audit records 72
+ executable arithmetic, dimensional and analytical checks: 26 agreements, 40 derived diagnostics, four
+ comparison discrepancies and two rounding cautions. The four comparison rows represent two underlying
+ issues, one of which may reflect tabulated rounding. Cumulative coverage is 420/1,166 canonical relevant
+ pages and 27/57 publication records. No new CFD, REFPROP or CoolProp execution, nor a complete
+ dynamic model reproduction, is claimed.
+
+ 1. Kang et al. (2026): off-design dynamics
+ The recompression design uses 150 kg/s, 305 K and 7.5 MPa at the main compressor inlet, 873.15 K at the
+ expander inlet, pressure ratio 3 and main compressor fraction 0.7. The 105/45 kg/s branch flows reproduce
+ (Table 4 and p.17). Net power 13.68 MW and efficiency 44.35% imply 30.85 MW external heat input.
+ These are model outputs. Table 3 compares with a literature numerical system; Figure 8 explicitly
+ compares with literature simulation data. Table 1 recalculations broadly reproduce, except Vilim
+ compressor efficiency gives 1.805% versus the printed 1.7%; unrounded values may explain this.
+ The PCHE uses straight semicircular channels, uniform flow distribution and negligible transverse wall
+ resistance. The authors report time-step independence when reducing dt from 0.01 to 0.001 s and use at
+ least 20 control volumes (p.8). The stated sensitivity checks are not a complete discretization-uncertainty
+ study. Equation 16 and the factor in Eq.18 are Fanning convention despite the Darcy label; Gnielinski uses
+ f/2 consistently with Fanning. The printed wetted perimeter is (pi+2)d/pi, instead of (pi+2)d/2, and the
+ printed flow area pi*d/8 lacks the second power of diameter. The correct semicircular area is pi*d^2/8 and
+ hydraulic diameter pi*d/(pi+2).
+ Equation C1 is visually malformed; Eq.C3 reverses the conventional positive cold-side maximum heat
+ uptake. Table A1 has overlapping loss formulas. These issues require consultation of primary
+ loss-correlation references or the executable model rather than silently correcting the paper. Data are
+ available on request.
+
+   Off-design case                           Baseline / optimized           Gain (pp)         Relative gain
+                                                                                              (%)
+
+   8.1 MPa compressor inlet                  40.32 / 41.51%                 1.19              2.95
+
+   310 K / 823.15 K TIT                      37.95 / 39.21%                 1.26              3.32
+
+   310 K / 773.15 K TIT                      36.76 / 37.42%                 0.66              1.80
+
+ Wall thickness of 50% and 150% gives reported stabilization at 31 and 61 s, respectively. Unchanged
+ steady-state performance depends on neglecting transverse conductive resistance. The primary heater is
+ 0D; a prescribed expander inlet-temperature ramp does not model the complete dynamic coupling to a
+ finite external heat source. At 873.15 K, maximum efficiency occurs at PR 3 and maximum power at PR
+ 3.5 (p.16). These support distinct optimization objectives, not a finite-source cycle reproduction.
+
+
+
+
+HZDR literature audit | Set 11                                                                                 1
+<PARSED TEXT FOR PAGE: 2 / 5>
+ 2. Liu et al. (2024): compressor review
+ The review incorrectly equates zero compressibility factor Z=p/(rho R T) with incompressibility (p.2).
+ Isothermal compressibility is (1/rho)*(partial rho/partial p at T), a separate derivative property. Near the
+ critical point a dense fluid can have very high compressibility. Equation 2 on p.5 correctly states
+ h0=h_limit+V_limit^2/2, consistent with Kim (2026) and the earlier audit of Zhu (2023). AMC near 0.6
+ and y+ of 20-50 are reference-dependent recommendations, not universal limits; the latter specifically
+ assumes an extended wall function. The specific-speed convention requires explicit angular-speed units.
+ Tables 2-3 provide design parameters, while Figs.32-36 summarize separately reported experimental
+ performance and stability evidence. The design outlet-pressure and tip-speed estimates in the ledger are
+ derived quantities rather than measured maps. Figure 11 uses kJ/kg, i.e. specific work, despite its power
+ caption. Figure 16 changes speed as well as inlet temperature; it is not an isolated temperature sensitivity.
+ In the reviewed evidence, post-test images do not establish long-term condensation durability, and the
+ authors explicitly identify lack of internal condensed-liquid imaging and long-duration validation. The
+ foreign-object damage in Fig.37 is attributed to welding debris, not condensation.
+
+ 3. Marchionni et al. (2020): industrial WHR screening
+ Figure 1 gives 12,350 TWh EU-28 final energy, 3,196 TWh industrial final energy, 918 TWh theoretical
+ WHR, and 279 TWh Carnot-based potential. Thirty percent of 918 is 275.4 TWh, and 55% of 279 is
+ 153.45 TWh. The abstract uses a >300 C boundary while Fig.1 high-temperature class uses >270 C; the
+ figure labels final rather than primary energy. These historical values should not be interpreted as current
+ annual estimates. The technology map (Fig.2) is preliminary screening guidance; its range limits are not
+ fundamental physical boundaries.
+ Page 4 associates a 50 kWe unit with a 300 kW heat source and 20% efficiency, which implies 60 kW
+ rather than 50 kW if all three share a boundary. An omitted recovery factor, parasitic consumption or
+ approximate sizing could explain this, but the article does not specify the reconciliation. The Table 5
+ net-power/source-capacity ratios in the ledger are rating ratios only, not measured efficiencies. The 700
+ kW Brunel source capacity in Table 5 is not identical to the 830 kW equipment rating in Bianchi (2019).
+ Figure 4 illustrates reversible isothermal work (integral v dp), not the adiabatic compressor model used in
+ most Brayton analyses. Table 4 materials data at 200 bar and minimum 3,000 h are screening evidence, not
+ life certification.
+
+ 4. Research decisions and limitations
+ Use real-fluid property derivatives, explicitly distinguish Fanning and Darcy conventions, validate
+ heat-exchanger geometry expressions dimensionally, separate calibrated numerical comparisons from
+ independent experimental validation and account for external-source and wall dynamics. Preserve original
+ data and treat inferred corrections as hypotheses. No new EOS execution, complete MATLAB
+ implementation, primary-data regression or full model reproduction was performed. The screenshots are
+ for private study and provenance; only Marchionni explicitly declares CC BY 4.0 in this set, subject to
+ third-party exceptions. Remaining scope: 746 canonical pages, 30 publication records.
+
+ References
+ [1] Kang H. et al. Applied Thermal Engineering 301 (2026), 131639. DOI
+ 10.1016/j.applthermaleng.2026.131639.
+ [2] Liu Y. et al. Energy 297 (2024), 131288. DOI 10.1016/j.energy.2024.131288.
+ [3] Marchionni M., Bianchi G., Tassou S.A. SN Applied Sciences 2 (2020), 611. DOI
+ 10.1007/s42452-020-2116-6.
+
+
+
+
+HZDR literature audit | Set 11                                                                                   2
+<PARSED TEXT FOR PAGE: 3 / 5>
+ Appendix A. Individual-page scientific observations
+ B2-13 | Kang 2026
+ p. 1: Abstract. 1D split-recompression model; improvements of 0.66-1.26% are absolute percentage points (Table 5). No
+ original experimental system campaign reported.
+ p. 2: Nomenclature; Fig. 1 description. Pr is mislabeled Planck number instead of Prandtl; x is MC branch flow fraction.
+ Recompression mitigates temperature-profile mismatch rather than necessarily maximizing finite-source recovery.
+ p. 3: Figs. 1-2; introduction. Flow split follows LTR hot side and rejoins after LTR cold side. Mean-line compressor
+ geometry with distinct velocity triangles. Model claims emphasize coupled component sizing and thermal inertia.
+ p. 4: Fig. 3; Eqs. 1-3. Design and off-design procedures iterate speed to match pressure ratio. Specific speed uses angular
+ speed 2piN/60 for rpm, so dimensional consistency requires SI specific enthalpy and volumetric flow.
+ p. 5: Fig. 4; Eqs. 4-6. Euler work and compressor loss categories; efficiency includes parasitic losses in denominator.
+ Expander geometry and steady velocity triangles; no explicit shaft acceleration equation here.
+ p. 6: Figs. 5-7; Eqs. 7-10. Counterflow semicircular straight-channel PCHE; fixed geometry and iteration through
+ component models. Expander loss formulation; assumed target pressure ratio and imposed temperature boundaries.
+ p. 7: Tables 1-2; Fig. 8; Eqs. 11-14. Six literature component cases, some missing outputs; recalculated deviations from
+ rounded table. PCHE comparison is against literature simulations, not own measurements. Fluid flow assumed uniform
+ and wall temperature uniform through thickness; temperature/cp approximation needs real-fluid conservation audit.
+ p. 8: Fig. 9; Eqs. 15-19. Wall heat-capacity equation; dt=0.001 s and at least 20 cells per authors' sensitivity test. Eq.16
+ pressure loss is Fanning form, despite Darcy label. Printed flow area lacks squared diameter and wetted perimeter
+ denominator is inconsistent with semicircle geometry. This is not proof of an erroneous code implementation.
+ p. 9: Fig. 10; Tables 3-4; Eqs. 20-22. 13.68 MW, 44.35% reference case implies heat input 30.85 MW. System
+ comparison with another numerical 50 MW study, not plant measurement. Flow split 0.7 at 150 kg/s gives 105 and 45
+ kg/s.
+ p. 10: Figs. 11-12. Temperature sweep predicts falling net power and efficiency with increasing compressor inlet
+ temperature. Blue legends in power plots say expander efficiency while axis is MW; heat absorption axis reports energy
+ (J), not rate. Treat as labeling cautions.
+ p. 11: Figs. 13-14; validation discussion. Peak cp shown around 7.52 MPa at 305 K; REFPROP 10.0 supplies properties.
+ Numerical results stabilize above ~7.7 MPa for chosen cases, not universal safe threshold. Literature component and
+ PCHE checks do not validate entire dynamic cycle.
+ p. 12: Figs. 15-16. Efficiency and net power pressure sweeps; plot axes magnify small efficiency changes. Power plots
+ repeat efficiency legend despite MW axes; heat absorption labels use J.
+ p. 13: Fig. 17; section 3.1. At PR=2, temperature increase raises modeled turbine work but efficiency eventually falls.
+ Text gives minimum RC power 4.13 MW at 304 K while Fig.12 red curve appears near 3.5 MW; plotted reading
+ approximate, requires clarification.
+ p. 14: Fig. 18; Fig. 14 discussion. At PR=4, turbine efficiency rises with TIT. Text identifies cp peak near 177 kJ/(kg K)
+ and 7.52 MPa, a specific REFPROP path; equivalent flow/speed correlations are modeling choices, not universal
+ near-critical similarity.
+ p. 15: Fig. 19; section 3.1. Pressure ratio sweeps show different net-work and cycle-efficiency optima. At high TIT power
+ still increases over sampled PR range; peak beyond range is inference. Heat absorption change printed in kJ whereas
+ power comparison requires rate or time basis.
+ p. 16: Fig. 20. At 873.15 K, reported efficiency maximum 44.35% at PR 3 versus power maximum 14.45 MW at PR 3.5.
+ Turbomachinery efficiencies peak near design; no finite waste-heat source imposed in this sweep.
+ p. 17: Fig. 21; section 3.2. 50%-150% wall thickness changes stabilization time from 31 to 61 s. Thermal resistance is
+ neglected, so unchanged steady state is conditional. Primary heater is 0D; external heat source and heater inertia are not
+ fully resolved. 10 K/s temperature ramp lasts 10 s.
+ p. 18: Fig. 22; section 3.3. MC and RC load changes with split fraction; optimization variables include imposed TIT and
+ PR/SR. No actuator dynamics or independently measured control response shown.
+ p. 19: Figs. 23-25. Wall thickness changes power overshoot and efficiency response; primary heater pressure-drop sweep
+ is relative to 0.15 MPa. Fig.23 stabilizes near 43.55% under the stated changed TIT, not necessarily Table 4 design
+ condition.
+ p. 20: Figs. 26-27. Turbine work declines with primary heater pressure drop. Prescribed TIT ramp begins at t=10 s; system
+ reported stabilized at about t=49 s, not 49 s after ramp ends. MC efficiency plot axis unnecessarily extends to 2; legend
+ and heat-duty units need care.
+
+
+
+HZDR literature audit | Set 11                                                                                                  3
+<PARSED TEXT FOR PAGE: 4 / 5>
+ p. 21: Table 5; conclusion; Appendix A. Three off-design optimization gains: 1.19, 1.26, 0.66 percentage points.
+ Cold/warm/hot starts, load-following and faults reserved for future research. Slip and internal/parasitic losses begin
+ Appendix A.
+ p. 22: Table A1; Eqs. A4-A5. Detailed compressor loss formulas; typesetting overlap around blade friction and wake
+ mixing makes exact transcription unsafe from the page alone. Original loss references needed before reproduction.
+ p. 23: Table B1; Eqs. C1-C3; data availability. Eq.C1 denominator visually malformed; Eq.C3 cold-side maximum duty
+ has opposite sign to conventional positive heat uptake. Expander loss correlations are empirical. Data available on
+ request; no raw model provided.
+ p. 24: References. Key primary sources for mean-line loss models and PCHE verification: refs.11,14,18,20,33-36;
+ reference listing itself is not new validation.
+
+ B2-02 | Liu 2024
+ p. 1: Abstract. Secondary review of compression, near-critical risks, modeling and prototypes. Historical status as of 2024,
+ not a current census.
+ p. 2: Figs. 1-2; sections 2.1-2.2. Z=0 is incorrectly equated with incompressibility. Isothermal compressibility is a
+ derivative, not p/(rhoRT). Critical temperature 31.2 C is an approximation; near-critical density and phase maps
+ informative but not an operating certificate.
+ p. 3: Fig. 3; section 2.3. Intercooling, reheating and recompression compared. Lower compression work near critical
+ region comes with phase and control risks; recompressor risk usually lower, not universally absent.
+ p. 4: Figs. 4-6. Technology efficiency map reused from Ahn; unlike-for-like cycle boundaries and temperature ranges.
+ Isentropic enthalpy differences explain compression advantage; metastability schematic distinguishes equilibrium and
+ delayed condensation.
+ p. 5: Figs. 7-8; Eqs. 1-3. Acceleration margin defined with saturation-path sound speed and h0=hlimit+Vlimit^2/2,
+ supporting Kim's factor of two. Balje map is a preliminary design guide, not measured map of arbitrary CO2 compressor.
+ p. 6: Fig. 9; Table 1; Eqs. 4-5. Review recommends AMC ~0.6 based on source; not universal. Specific speed equation N
+ convention not specified beyond rotational speed; use angular speed and unit conversion consistent with chosen Balje
+ map. Loss categories include inducer, impeller, diffuser, volute.
+ p. 7: Figs. 10-11; Eq. 6. KAIST map comparison shows loss model selection can substantially affect efficiency. Fig.11
+ title says power but colorbar kJ/kg is specific work. Recommended y+ range 20-50 explicitly uses extended wall function;
+ not universal for wall-resolved SST.
+ p. 8: Figs. 12-14; boundary conditions. Secondary CFD phase contours and compressor map. Outlet mass-flow boundary
+ may ease steady convergence; not proof of physical surge onset. Fig.14 co-varies cooler flow and operating conditions.
+ p. 9: Figs. 15-17; property tables. RGP interpolation should be verified particularly around near-critical gradients;
+ suggested range 3-30 MPa, -23.15 to 176.85 C, 200-400 points is reference-specific. Fig.16 varies speed and inlet
+ temperature simultaneously, so not isolated temperature test.
+ p. 10: Figs. 18-20. Numerically predicted phase regions depend on inlet state, leading edge and mass flow. Liquid-inlet
+ cavitation differs from vapor condensation. Normalized two-phase volume not direct measurement of droplets.
+ p. 11: Figs. 21-23. Secondary CFD evidence: improved impeller geometry reduces phase-change zones; wetness fraction
+ changes with span and inlet temperature. IGV maps also change operating range; performance not isolated from
+ speed/flow.
+ p. 12: Figs. 24-26; section 4.2. Actual Sandia/KAERI prototype illustrations from other publications. Surge to rotating
+ stall transition depends on fluid density and circuit inertia. Condensation simulations should not be treated as in-machine
+ imaging.
+ p. 13: Figs. 27-29. KAIST magnetic-bearing system has high-frequency pressure measurements; SRI and CAS hardware
+ illustrations. Figure 19 caption assigns regions and flow rates ambiguously; read original reference for
+ geometry/conditions.
+ p. 14: Figs. 30-31; Table 2. Prototype table gives design conditions, not all measured. Tang efficiency gain 82.26 to
+ 87.72% is 5.46 pp. SRI 27,409 rpm is below 30,000 rpm; no conflict with most machines above 30,000 rpm. STEP
+ commissioning statement historical.
+ p. 15: Table 3; Figs. 32-33. Geometry and speed permit tip speed estimates for SNL, CAS, SRI; not local relative Mach.
+ Sandia test efficiency 60-70% most conditions. KAERI measured 83.7%; design target and measured performance
+ separate.
+ p. 16: Figs. 34-36. CAS design versus measured efficiency map at 31,000 rpm. Short-duration smooth post-test impeller
+ does not establish lifetime. KAIST stability boundaries are experimentally distinguished; not general map for other
+ compressors.
+
+
+
+HZDR literature audit | Set 11                                                                                                  4
+<PARSED TEXT FOR PAGE: 5 / 5>
+ p. 17: Fig. 37; conclusions. Damage attributed to foreign welding debris, not condensation. Authors note no
+ in-compressor condensed-liquid imaging or long-duration validation in reviewed evidence. Future directions:
+ condensation, dynamics, scale-up, coupled regulation. Data on request.
+ p. 18: References 1-52. Earlier reviews and coupled system applications; Fig.4 comparison provenance is Ahn reference
+ 4. No new primary experimental results on this page.
+ p. 19: References 53-100. Waste-heat models, Sandia report ref.77, nonequilibrium nozzle studies refs.79-80, Monje
+ acceleration/design refs.83-85; relevant follow-up if validating model independently.
+ p. 20: References 101-136. Ref.115 Span-Wagner; ref.130 Zhu compressor; refs.118/119 stability and anti-surge; ref.135
+ STEP report. Primary references remain separate records, not independent new experiments in this review.
+
+ B1R-06 | Marchionni 2020
+ p. 1: Abstract. Historical EU industrial waste-heat estimate and preliminary screening map; 275 TWh high-temperature
+ figure. Brunel facility experience, not demonstration of rated power. Open access.
+ p. 2: Sections 1-2. Distinguishes exhaust/effluent recovery from irreversible dissipation. Source temperature, temporal
+ profile, composition and financial feasibility determine choice. Intro 100/300 C classification differs from Figure 1
+ 100/270 C classification.
+ p. 3: Figs. 1-2; section 2.1. EU-28 final energy 12,350 TWh, industry 3,196, WHR 918, Carnot estimate 279 TWh.
+ Rounded 30% gives 275.4 TWh and 55% of 279 gives 153.45. Map is preliminary overlap guide; text calls industry share
+ primary while figure labels final.
+ p. 4: Section 2.2; section 3. 50 kWe minimum, 300 kW source and 20% efficiency do not form a consistent direct energy
+ balance absent recovery/parasitic adjustment (60 kW implied). Temperature thresholds and 'only option' beyond 700 C are
+ conditional historical guidance, not hard thermodynamic limits.
+ p. 5: Figs. 3-5. Simple recuperated Brayton T-s schematic; isothermal compression area integral v dp differs from
+ adiabatic compressor work. Text calls 31.5 C critical, whereas p.4 gives 31.1 C; interpret as near-critical illustrative
+ isotherm. Cp peak is pressure-dependent.
+ p. 6: Sections 3-4.2. Typical 75/250-300 bar gives PR 3.33-4. Pressure drop erodes cycle PR; compactness, sealing,
+ bearings and corrosion constrain viability. Near-critical sensor accuracy matters; 80% exchanger cost estimate is cited, not
+ universal.
+ p. 7: Tables 1-2; section 4.2.1. Prototype design and rated net-power figures include different machine boundaries.
+ Primary heater must accommodate exhaust pressure-loss limit and corrosion; S&T and microtube designs. BUL 50 kW
+ remains design rating in cited work.
+ p. 8: Table 3; sections 4.2.2-4.3. Historical $/(kW/K) costs with different service conditions cannot be compared as
+ current bids. PCHE up to 1000 bar and FPHE 250 bar are cited limits, not certification. Material oxidation, carburization,
+ metal dusting depend on temperature and environment.
+ p. 9: Tables 4-5. Material screening at 200 bar and at least 3000 h; not life certification. Facility ratings have distinct
+ source capacities, not proven simultaneous heat duty/net output; ratios must not be called measured efficiency. BUL
+ source 700 kW versus 830 kW heater equipment rating in Bianchi 2019; boundaries need clarification.
+ p. 10: Conclusion; licence. Screening recommendation above 400 C and 300 kW-30 MW; not universal. Research
+ priorities: exchanger cost/scale, turbomachinery losses, near-critical control and high-temperature materials. CC BY 4.0
+ unless third-party credit excludes it.
+ p. 11: References 16-50. Primary waste heat technology selection, combined cycles and turbine design sources. Reference
+ 43 is the Sandia report; secondary reuse does not create independent evidence.
+ p. 12: References 51-83. Bearings, seals, real-fluid compressors, transient operation and heat exchanger references. Ref.68
+ is Marchionni 2019 PCHE already in corpus.
+ p. 13: References 84-87. KAPL, KIER, HeRo and CVR facility sources; no new numerical evidence on final reference
+ page.
+
+
+
+
+HZDR literature audit | Set 11                                                                                                  5
