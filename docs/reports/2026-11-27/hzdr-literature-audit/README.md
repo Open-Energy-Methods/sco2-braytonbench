@@ -1,3 +1,14 @@
+# HZDR complete literature audit and synthesis
+
+**57/57 publications, 1,166/1,166 canonical pages, 2,608 numerical ledger records.**
+
+[Consolidated literature review](Literature_Review.md) · [Download complete synthesis package (PDF, DOCX, Markdown, CSVs)](packages/HZDR_Final_Literature_Synthesis.zip) · [Publication-to-model traceability](registers/publication_model_traceability.csv) · [Proposed benchmark requirements](registers/benchmark_requirements.csv) · [Numerical discrepancy register](registers/numerical_discrepancies.csv) · [Package integrity verification](registers/package_verification.csv)
+
+The 57 publications inform 21 proposed model requirements. Of 2,608 numerical records, 1,320 agreements, 1,128 derived diagnostics, 101 discrepancy flags, 36 other cautions and 23 historical unclassified records are retained. These are ledger classifications, not independent experiments or confirmed source errors. The synthesis is a critical review of the supplied corpus, not a new systematic literature search or a qualified simulation release. All 18 authoritative packages match the Git object hashes. Source PDFs and private screenshots remain private.
+
+<details>
+<summary>Audit index through Set 23</summary>
+
 # HZDR literature audit archive — through Set 23
 
 **Final page-reading checkpoint: 1,166 / 1,166 pages; 57 / 57 engineering publications.** No outstanding canonical pages.
@@ -121,6 +132,8 @@ Recover original Set 11 artifacts, restore cleared authored PDFs, CSVs and execu
 [Publication register](registers/canonical_publications.csv) · [Page register](registers/canonical_pages.csv) · [Checkpoint JSON](registers/canonical_checkpoint.json) · [Register methodology](registers/CANONICAL_REGISTER_README.md). All 1,166 canonical page keys are indexed, of which 598 have recorded individual inspections. The 420 historical pages are supported by page-specific report extracts; their original binary audit packages remain pending. [Recovered Set 11 report and script](reading/Set_11/README.md) are preserved with explicit extract provenance.
 
 Set 11 numerical recovery: the recovered script was rerun and regenerated 72 rows matching the historical report's category counts. [Regenerated ledger](reading/Set_11/new_numerical_checks.regenerated.csv) and [new recovery checksums](reading/Set_11/SHA256SUMS.recovery.txt). The original ledger and manifest remain pending; these are newly computed recovery checksums. Sets 11–15 now have runnable scripts and 743 ledger rows in the archive (72 regenerated + 671 original from Sets 12–15).
+
+</details>
 
 </details>
 
