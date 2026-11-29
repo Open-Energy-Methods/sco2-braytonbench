@@ -1,0 +1,52 @@
+[
+  {
+    "set": 21,
+    "filename": "HZDR_Set21_Audit.zip",
+    "git_blob_sha": "b65ec74afd5d1eb2ea147e5faf069f1ce9d64f6b",
+    "sha256": "d3c8d5aca9bcc495175e38e5c3a129d45b2209c6d3a1776baaf0cfea3ff9467f",
+    "bytes": 92650,
+    "pages": 89,
+    "manifest_entries": 10,
+    "numerical_records": 506,
+    "status_counts": {
+      "agreement": 360,
+      "derived": 146
+    },
+    "prior_replay_reported": true,
+    "private_image_hash_matches": 89
+  },
+  {
+    "set": 22,
+    "filename": "HZDR_Set22_Audit.zip",
+    "git_blob_sha": "a829e4d4326e13ca6485c3beac682d7f9475c1fe",
+    "sha256": "e1af829fa5df5577a419746ed31d1ec3ebfbdea2ac63faf8538a4b243e0566ca",
+    "bytes": 91695,
+    "pages": 93,
+    "manifest_entries": 10,
+    "numerical_records": 154,
+    "status_counts": {
+      "agrees": 14,
+      "investigate": 9,
+      "derived": 131
+    },
+    "prior_replay_reported": true,
+    "private_image_hash_matches": 93
+  },
+  {
+    "set": 23,
+    "filename": "HZDR_Set23_Audit.zip",
+    "git_blob_sha": "0a90fbd58aa2bdbab68020d126b5dbb2ea793dd0",
+    "sha256": "4f00f68642b158b6451660cb70133abf8eef40556a2e6260424755bc965866ab",
+    "bytes": 88624,
+    "pages": 80,
+    "manifest_entries": 10,
+    "numerical_records": 232,
+    "status_counts": {
+      "agrees": 174,
+      "derived": 54,
+      "investigate": 4
+    },
+    "prior_replay_reported": true,
+    "private_image_hash_matches": 80
+  }
+]
